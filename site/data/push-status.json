@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-11-28",
+    "generated_at": "2026-11-29",
     "site": "https://opc-story.top"
   },
   "progress": {
     "sitemap_total": 120,
-    "pushed_total": 30,
-    "pending_total": 90,
+    "pushed_total": 41,
+    "pending_total": 80,
     "invalid_total": 0,
     "daily_limit": 10,
-    "days_left": 9,
-    "percent": 25
+    "days_left": 8,
+    "percent": 34.2
   },
   "daily": [
     {
       "date": "2026-11-26",
-      "count": 10
+      "count": 11
     },
     {
       "date": "2026-11-27",
@@ -24,18 +24,22 @@
     {
       "date": "2026-11-28",
       "count": 10
+    },
+    {
+      "date": "2026-11-29",
+      "count": 10
     }
   ],
   "next_batch": [
-    "https://opc-story.top/report/aiclient-2-api/",
-    "https://opc-story.top/report/anhui-xiaomujiang/",
-    "https://opc-story.top/report/avante-nvim/",
-    "https://opc-story.top/report/baidaizi/",
-    "https://opc-story.top/report/bibigpt/",
-    "https://opc-story.top/report/bob-translate/",
-    "https://opc-story.top/report/buzhengjing-yaojie/",
-    "https://opc-story.top/report/caileme/",
-    "https://opc-story.top/report/caiyanguess/",
-    "https://opc-story.top/report/chat-memo/"
+    "https://opc-story.top/report/chatgpt-on-wechat/",
+    "https://opc-story.top/report/chatgptbox/",
+    "https://opc-story.top/report/chatnio/",
+    "https://opc-story.top/report/chatwise/",
+    "https://opc-story.top/report/chenyuming/",
+    "https://opc-story.top/report/cherry-studio/",
+    "https://opc-story.top/report/chongsheng-tanglang/",
+    "https://opc-story.top/report/claude-code-router/",
+    "https://opc-story.top/report/fapei-bianguan/",
+    "https://opc-story.top/report/gongchun/"
   ]
 }

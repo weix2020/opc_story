@@ -29,7 +29,18 @@
     "https://opc-story.top/report/umi-ocr/",
     "https://opc-story.top/report/wall-ball-bag/",
     "https://opc-story.top/report/xu-fei-manju/",
-    "https://opc-story.top/report/yizhang-panda/"
+    "https://opc-story.top/report/yizhang-panda/",
+    "https://opc-story.top/all",
+    "https://opc-story.top/report/aiclient-2-api/",
+    "https://opc-story.top/report/anhui-xiaomujiang/",
+    "https://opc-story.top/report/avante-nvim/",
+    "https://opc-story.top/report/baidaizi/",
+    "https://opc-story.top/report/bibigpt/",
+    "https://opc-story.top/report/bob-translate/",
+    "https://opc-story.top/report/buzhengjing-yaojie/",
+    "https://opc-story.top/report/caileme/",
+    "https://opc-story.top/report/caiyanguess/",
+    "https://opc-story.top/report/chat-memo/"
   ],
   "dates": {
     "2026-11-26": [
@@ -42,7 +53,8 @@
       "https://opc-story.top/report/bettafish/",
       "https://opc-story.top/report/chaishao-kuajing/",
       "https://opc-story.top/report/chali-na/",
-      "https://opc-story.top/report/conghua-touyan/"
+      "https://opc-story.top/report/conghua-touyan/",
+      "https://opc-story.top/all"
     ],
     "2026-11-27": [
       "https://opc-story.top/report/guixu/",
@@ -67,6 +79,18 @@
       "https://opc-story.top/report/wall-ball-bag/",
       "https://opc-story.top/report/xu-fei-manju/",
       "https://opc-story.top/report/yizhang-panda/"
+    ],
+    "2026-11-29": [
+      "https://opc-story.top/report/aiclient-2-api/",
+      "https://opc-story.top/report/anhui-xiaomujiang/",
+      "https://opc-story.top/report/avante-nvim/",
+      "https://opc-story.top/report/baidaizi/",
+      "https://opc-story.top/report/bibigpt/",
+      "https://opc-story.top/report/bob-translate/",
+      "https://opc-story.top/report/buzhengjing-yaojie/",
+      "https://opc-story.top/report/caileme/",
+      "https://opc-story.top/report/caiyanguess/",
+      "https://opc-story.top/report/chat-memo/"
     ]
   },
   "invalid": []
