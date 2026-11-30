@@ -137,6 +137,7 @@ code{background:#f0f3f7;padding:1px 5px;border-radius:3px;font-size:13px}
     <a href="/data/cases.json">案例数据集 · 结构化 JSON</a>
     <a href="/data/sources.json">信源台账 · 1,247 条信源元数据</a>
     <a href="/insights/">数据洞察 · 赛道分布与核验强度</a>
+    <a href="/updates/">近期动态 · 110 例的 2026 年 11 月进展</a>
     <a href="/method/">信源核验标准 · 五步流程与三种核验等级</a>
     <a href="/about/">关于本站 · 我们是谁、数据从哪来</a>
   </div>
@@ -156,7 +157,7 @@ code{background:#f0f3f7;padding:1px 5px;border-radius:3px;font-size:13px}
   function kindOf(u) {
     if (u.indexOf('/report/') >= 0) return '案例报告';
     if (/\/(what-is-opc|method|data-notes|about|contact|privacy)\/$/.test(u)) return '说明页';
-    if (/\/(insights)\/$/.test(u)) return '数据页';
+    if (/\/(insights|updates)\/$/.test(u)) return '数据页';
     if (/\/$/.test(u) || /\/all\/$/.test(u)) return '核心页';
     return '其它';
   }

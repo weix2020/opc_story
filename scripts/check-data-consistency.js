@@ -368,7 +368,7 @@ function main() {
   // 7.9 近期动态与案例一一对应
   {
     const UPDATES_FILE = path.join(ROOT, 'site/data/updates.json');
-    const UPDATES_SOURCE_FILE = path.join(ROOT, 'site/data/updates-source.json');
+    const UPDATES_PAGE = path.join(ROOT, 'site/updates/index.html');
     if (fs.existsSync(UPDATES_FILE)) {
       const upd = JSON.parse(fs.readFileSync(UPDATES_FILE, 'utf8'));
       const list = upd.updates || [];
@@ -390,12 +390,28 @@ function main() {
         if (!u.headline || !u.detail) err(u.slug, 'updates', '缺少 headline 或 detail');
       });
 
-      /* 每个案例都应有一条近期动态，否则洞察页的动态数与案例数对不上 */
+      /* 每个案例都应有一条近期动态，否则动态数与案例数对不上 */
       cases.forEach(function (c) {
         if (!updSlugs.has(c.slug)) err(c.slug, 'updates', '案例缺少近期动态条目');
       });
       if (upd.meta && upd.meta.count !== list.length) {
         err('*', 'updates', '近期动态 meta.count=' + upd.meta.count + '，实际条数=' + list.length);
+      }
+
+      /* 独立页必须存在并被 sitemap 收录 */
+      if (!fs.existsSync(UPDATES_PAGE)) {
+        err('*', 'updates', '缺少近期动态独立页 site/updates/index.html');
+      } else {
+        const pageHtml = fs.readFileSync(UPDATES_PAGE, 'utf8');
+        const can = pageHtml.match(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/i);
+        if (!can) err('*', 'updates', '近期动态页缺少 canonical');
+        else if (can[1] !== 'https://opc-story.top/updates/') {
+          err('*', 'updates', '近期动态页 canonical 不正确：' + can[1]);
+        }
+      }
+      const sitemapText = fs.existsSync(SITEMAP_FILE) ? fs.readFileSync(SITEMAP_FILE, 'utf8') : '';
+      if (sitemapText.indexOf('<loc>https://opc-story.top/updates/</loc>') < 0) {
+        err('*', 'updates', 'sitemap.xml 未收录 /updates/ 页面');
       }
     } else {
       warn('*', 'updates', '未找到 site/data/updates.json，跳过近期动态校验（运行 node scripts/build-updates.js 生成）');

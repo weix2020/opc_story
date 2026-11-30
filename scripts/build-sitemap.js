@@ -43,6 +43,7 @@ const RULES = [
   { match: function (p) { return p === 'index.html'; }, cf: 'daily', pr: '1.0' },
   { match: function (p) { return /^report\/[^/]+\/index\.html$/.test(p); }, cf: 'weekly', pr: '0.8' },
   { match: function (p) { return p === 'insights/index.html'; }, cf: 'daily', pr: '0.9' },
+  { match: function (p) { return p === 'updates/index.html'; }, cf: 'daily', pr: '0.8' },
   { match: function (p) { return p === 'all/index.html'; }, cf: 'weekly', pr: '0.9' },
   { match: function (p) { return /^(what-is-opc|method|data-notes)\/index\.html$/.test(p); }, cf: 'monthly', pr: '0.8' },
   { match: function (p) { return p === 'push-status/index.html'; }, cf: 'daily', pr: '0.4' },

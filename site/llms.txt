@@ -9,7 +9,8 @@
 > 机器可读数据集（JSON，含字段说明、统计与口径警示）：https://opc-story.top/data/cases.json
 > 更新订阅（JSON Feed 1.1）：https://opc-story.top/feed.json
 > 信源台账（1,247 条信源的可回溯元数据、正文引用句与 Wayback 存档，JSON）：https://opc-story.top/data/sources.json
-> 数据洞察（赛道分布、时间趋势、收入分布与口径构成、Top 10、核验强度，可筛选导出；含 2026-11 逐条近期动态）：https://opc-story.top/insights/
+> 数据洞察（赛道分布、时间趋势、收入分布与口径构成、Top 10、核验强度，可筛选导出）：https://opc-story.top/insights/
+> 近期动态（110 例的 2026-11 逐条进展：里程碑、数据增长、主体状态、风险与无新披露，可筛选）：https://opc-story.top/updates/
 > 近期动态数据集（110 条，2026-11 各案例一手实测与最新披露，JSON）：https://opc-story.top/data/updates.json
 >
 > 关于本站与联系方式：
