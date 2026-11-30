@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-11-29",
+    "generated_at": "2026-11-30",
     "site": "https://opc-story.top"
   },
   "progress": {
     "sitemap_total": 120,
-    "pushed_total": 41,
-    "pending_total": 80,
+    "pushed_total": 51,
+    "pending_total": 70,
     "invalid_total": 0,
     "daily_limit": 10,
-    "days_left": 8,
-    "percent": 34.2
+    "days_left": 7,
+    "percent": 42.5
   },
   "daily": [
     {
@@ -28,18 +28,22 @@
     {
       "date": "2026-11-29",
       "count": 10
+    },
+    {
+      "date": "2026-11-30",
+      "count": 10
     }
   ],
   "next_batch": [
-    "https://opc-story.top/report/chatgpt-on-wechat/",
-    "https://opc-story.top/report/chatgptbox/",
-    "https://opc-story.top/report/chatnio/",
-    "https://opc-story.top/report/chatwise/",
-    "https://opc-story.top/report/chenyuming/",
-    "https://opc-story.top/report/cherry-studio/",
-    "https://opc-story.top/report/chongsheng-tanglang/",
-    "https://opc-story.top/report/claude-code-router/",
-    "https://opc-story.top/report/fapei-bianguan/",
-    "https://opc-story.top/report/gongchun/"
+    "https://opc-story.top/report/gpt-academic/",
+    "https://opc-story.top/report/hemu-tiktok/",
+    "https://opc-story.top/report/hivision-idphotos/",
+    "https://opc-story.top/report/honghong/",
+    "https://opc-story.top/report/huluobo-xuer/",
+    "https://opc-story.top/report/humi-tech/",
+    "https://opc-story.top/report/idoubi/",
+    "https://opc-story.top/report/immersive-translate/",
+    "https://opc-story.top/report/justai-xiaojia/",
+    "https://opc-story.top/report/ka-dian-rezero/"
   ]
 }
