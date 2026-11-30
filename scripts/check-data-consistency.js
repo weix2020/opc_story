@@ -274,6 +274,18 @@ function main() {
       err('*', 'push-status', '已推(' + prog.pushed_total + ') + 待推(' + prog.pending_total +
         ') + 非法(' + prog.invalid_total + ') ≠ 总数(' + prog.sitemap_total + ')');
     }
+
+    /* 推送状态里若残留已不在 sitemap 中的 URL（站点改过 URL 结构时的退役地址），
+       这些地址既不会被再次推送，也会让进度口径对不上 */
+    const STATE_FILE = path.join(ROOT, '.baidu-push-state.json');
+    if (fs.existsSync(STATE_FILE)) {
+      const st = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
+      const stale = (st.pushed || []).filter(function (u) { return sitemapUrls.indexOf(u) < 0; });
+      if (stale.length) {
+        err('*', 'push-status', '推送状态中残留 ' + stale.length +
+          ' 个已不在 sitemap 的 URL（如 ' + stale[0] + '），请运行 node scripts/baidu-push-mark.js --rename <旧URL> <新URL> 迁移');
+      }
+    }
     /* 进度页本身必须被 sitemap 收录，否则不会被推送给百度 */
     if (sitemapUrls.indexOf('https://opc-story.top/push-status/') < 0) {
       err('*', 'push-status', 'sitemap.xml 未收录 /push-status/ 页面');

@@ -15,6 +15,8 @@
 'use strict';
 
 const fs = require('fs');
+const path = require('path');
+const shared = require('./lib/baidu-shared');
 
 function readState(file) {
   if (!fs.existsSync(file)) return { pushed: [], dates: {}, invalid: [] };
@@ -70,14 +72,22 @@ function main() {
   const other = readState(otherFile);
   const merged = merge(base, other);
 
-  fs.writeFileSync(otherFile, JSON.stringify(merged, null, 2) + '\n');
+  /* 剔除已不在 sitemap 中的 URL：站点改过 URL 结构后，仓库与缓存里都会
+     残留已退役的旧地址（如 /all → /all/ 之前的 https://opc-story.top/all）。
+     它们既不会再被推送，又会让「已推 + 待推 ≠ sitemap 总数」，
+     一致性检查因此长期失败。 */
+  const pruned = shared.pruneState(merged);
+  const dropped = merged.pushed.length - pruned.pushed.length;
 
-  const changed = merged.pushed.length !== other.pushed.length ||
-    merged.invalid.length !== other.invalid.length;
+  fs.writeFileSync(otherFile, JSON.stringify(pruned, null, 2) + '\n');
+
+  const changed = pruned.pushed.length !== other.pushed.length ||
+    pruned.invalid.length !== other.invalid.length;
   console.log(
-    '状态合并完成：已推 ' + merged.pushed.length + ' 条' +
+    '状态合并完成：已推 ' + pruned.pushed.length + ' 条' +
     '（基准 ' + base.pushed.length + '，另一份 ' + other.pushed.length + '）' +
-    '，非法 ' + merged.invalid.length + ' 条' +
+    '，非法 ' + pruned.invalid.length + ' 条' +
+    (dropped ? '，清理退役 URL ' + dropped + ' 条' : '') +
     (changed ? '（有合并，状态已更新）' : '（无变化）')
   );
 }

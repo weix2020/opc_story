@@ -57,7 +57,7 @@ function prioritize(urls, xml) {
   const isCore = function (u) {
     return [
       SITE_URL + '/',
-      SITE_URL + '/all',
+      SITE_URL + '/all/',
       SITE_URL + '/insights/',
     ].indexOf(u) >= 0;
   };
@@ -103,11 +103,47 @@ function loadState() {
 }
 
 function saveState(state) {
-  fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2) + '\n');
+  fs.writeFileSync(STATE_FILE, JSON.stringify(pruneState(state), null, 2) + '\n');
+}
+
+/**
+ * 剔除已不在 sitemap 中的 URL。
+ *
+ * 站点改过 URL 结构时（如 /all → /all/），状态文件里会残留旧地址。
+ * 这些地址已失效（线上 308 到新地址），既不会被再次推送，也不该再计入进度。
+ * 若不清掉，状态文件与 Actions cache 会在每次合并时把它们带回来，
+ * 导致「已推 + 待推 ≠ sitemap 总数」，一致性检查长期失败。
+ */
+function pruneState(state) {
+  let all;
+  try {
+    all = readSitemap();
+  } catch (e) {
+    return state; /* sitemap 不可用时不改动状态 */
+  }
+  const keep = function (u) { return all.indexOf(u) >= 0; };
+  const pruned = {
+    pushed: (state.pushed || []).filter(keep),
+    dates: {},
+    invalid: (state.invalid || []).filter(keep),
+  };
+  Object.keys(state.dates || {}).forEach(function (d) {
+    const list = (state.dates[d] || []).filter(keep);
+    if (list.length) pruned.dates[d] = list;
+  });
+  return pruned;
 }
 
 /**
  * 计算推送进度快照。
+ *
+ * 「已推 / 待推 / 非法」三个数必须与 sitemap 总数自洽：
+ *   已推 + 待推 + 非法 = sitemap 总数
+ * 待推是按 sitemap 逐条比对得出的，因此已推与非法也必须限定在 sitemap 内统计。
+ * 站点改过 URL 结构后（如 /all → /all/），状态文件里会残留已退役的旧地址：
+ * 它不在 sitemap 中、也不会再被推送，若把它计入「已推」，
+ * 三个数相加就会超出总数，一致性检查随即失败。
+ *
  * @param {object} state  推送状态
  * @param {string} xml    sitemap 原文
  * @returns {object} 进度数据
@@ -121,24 +157,35 @@ function computeProgress(state, xml) {
     return !pushedSet.has(u) && !invalidSet.has(u);
   });
 
+  /* 只统计仍在 sitemap 内的记录 */
+  const pushedTotal = ordered.filter(function (u) { return pushedSet.has(u); }).length;
+  const invalidTotal = ordered.filter(function (u) {
+    return invalidSet.has(u) && !pushedSet.has(u);
+  }).length;
+
   const t = today();
   const pushedToday = (state.dates[t] || []).length;
   const remainingQuota = Math.max(0, DAILY_LIMIT - pushedToday);
 
-  /* 按日统计历史推送量（只保留有记录的日期，按日期升序） */
+  /* 按日统计历史推送量（只保留有记录的日期，按日期升序）
+     同样只计仍在 sitemap 内的 URL，保证各日之和等于已推总数 */
   const daily = Object.keys(state.dates)
-    .filter(function (d) { return (state.dates[d] || []).length > 0; })
     .sort()
-    .map(function (d) { return { date: d, count: state.dates[d].length }; });
+    .map(function (d) {
+      const list = state.dates[d] || [];
+      const inSitemap = list.filter(function (u) { return all.indexOf(u) >= 0; });
+      return { date: d, count: inSitemap.length };
+    })
+    .filter(function (d) { return d.count > 0; });
 
   /* 预计还需多少天推完（按每日配额推算） */
   const daysLeft = Math.ceil(pending.length / DAILY_LIMIT);
 
   return {
     sitemap_total: all.length,
-    pushed_total: state.pushed.length,
+    pushed_total: pushedTotal,
     pending_total: pending.length,
-    invalid_total: (state.invalid || []).length,
+    invalid_total: invalidTotal,
     daily_limit: DAILY_LIMIT,
     pushed_today: pushedToday,
     remaining_quota: remainingQuota,
@@ -162,6 +209,7 @@ module.exports = {
   prioritize: prioritize,
   loadState: loadState,
   saveState: saveState,
+  pruneState: pruneState,
   emptyState: emptyState,
   computeProgress: computeProgress,
 };

@@ -99,7 +99,16 @@ function loadMeta() {
 
 function saveMeta(meta) {
   fs.mkdirSync(path.dirname(META_FILE), { recursive: true });
-  const body = { meta: { generated_at: new Date().toISOString().slice(0, 10) }, pages: meta };
+  let generatedAt = new Date().toISOString().slice(0, 10);
+  /* 页面指纹没变时保留原日期，避免每次重建都产生一处无意义的时间戳差异 */
+  try {
+    const prev = JSON.parse(fs.readFileSync(META_FILE, 'utf8'));
+    if (prev && prev.meta && prev.meta.generated_at &&
+        JSON.stringify(prev.pages) === JSON.stringify(meta)) {
+      generatedAt = prev.meta.generated_at;
+    }
+  } catch (e) { /* 旧文件缺失或损坏时按新内容写入 */ }
+  const body = { meta: { generated_at: generatedAt }, pages: meta };
   fs.writeFileSync(META_FILE, JSON.stringify(body, null, 2) + '\n');
 }
 

@@ -5,17 +5,17 @@
   },
   "progress": {
     "sitemap_total": 120,
-    "pushed_total": 51,
+    "pushed_total": 50,
     "pending_total": 70,
     "invalid_total": 0,
     "daily_limit": 10,
     "days_left": 7,
-    "percent": 42.5
+    "percent": 41.7
   },
   "daily": [
     {
       "date": "2026-11-26",
-      "count": 11
+      "count": 10
     },
     {
       "date": "2026-11-27",
