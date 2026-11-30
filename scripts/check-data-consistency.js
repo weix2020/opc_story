@@ -365,6 +365,43 @@ function main() {
     }
   }
 
+  // 7.9 近期动态与案例一一对应
+  {
+    const UPDATES_FILE = path.join(ROOT, 'site/data/updates.json');
+    const UPDATES_SOURCE_FILE = path.join(ROOT, 'site/data/updates-source.json');
+    if (fs.existsSync(UPDATES_FILE)) {
+      const upd = JSON.parse(fs.readFileSync(UPDATES_FILE, 'utf8'));
+      const list = upd.updates || [];
+      const dataSlugs2 = new Set(cases.map(function (c) { return c.slug; }));
+      const updSlugs = new Set();
+
+      list.forEach(function (u) {
+        if (updSlugs.has(u.slug)) err(u.slug, 'updates', '近期动态中 slug 重复');
+        updSlugs.add(u.slug);
+        if (!dataSlugs2.has(u.slug)) {
+          err(u.slug, 'updates', '近期动态对应不到案例：' + u.slug);
+          return;
+        }
+        const c = cases.filter(function (x) { return x.slug === u.slug; })[0];
+        if (c.name !== u.name) err(u.slug, 'updates', '近期动态的项目名与 cases.json 不一致：' + u.name + ' vs ' + c.name);
+        if (c.url !== u.url) err(u.slug, 'updates', '近期动态的报告地址与 cases.json 不一致：' + u.url);
+        if (c.track !== u.track) err(u.slug, 'updates', '近期动态的赛道与 cases.json 不一致：' + u.track + ' vs ' + c.track);
+        if (!/^\d{4}-\d{2}(-\d{2})?$/.test(u.date)) err(u.slug, 'updates', '日期格式异常：' + u.date);
+        if (!u.headline || !u.detail) err(u.slug, 'updates', '缺少 headline 或 detail');
+      });
+
+      /* 每个案例都应有一条近期动态，否则洞察页的动态数与案例数对不上 */
+      cases.forEach(function (c) {
+        if (!updSlugs.has(c.slug)) err(c.slug, 'updates', '案例缺少近期动态条目');
+      });
+      if (upd.meta && upd.meta.count !== list.length) {
+        err('*', 'updates', '近期动态 meta.count=' + upd.meta.count + '，实际条数=' + list.length);
+      }
+    } else {
+      warn('*', 'updates', '未找到 site/data/updates.json，跳过近期动态校验（运行 node scripts/build-updates.js 生成）');
+    }
+  }
+
   // 8. 汇总输出
   const byCheck = function (list) {
     const m = {};
