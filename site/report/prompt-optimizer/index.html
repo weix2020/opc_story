@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深度案例 · Prompt Optimizer 提示词优化器 —— linshenkx 的一人多端全栈开源工具 · OPC Story</title>
+<link rel="icon" href="../../favicon.svg">
+<meta property="og:title" content="深度案例 · Prompt Optimizer 提示词优化器">
+<meta property="og:image" content="https://opc-story.top/og/prompt-optimizer.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="深度案例 · Prompt Optimizer 提示词优化器">
+<meta name="description" content="Prompt Optimizer（提示词优化器）深度案例报告：2020 届 Java 大数据出身的个人开发者 linshenkx（化名且炼时光）独立开发的 AI 提示词优化与对比测试工具，Web/桌面/Chrome 插件/Docker/MCP 五种形态，GitHub 星标 42,925（2026-12-01 API 实测），Ko-fi 赞助制、无收入披露。5 条信源逐条核验。">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang SC","Microsoft YaHei","Source Han Sans CN",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#fafbfc;color:#2c3e50;line-height:1.75;font-size:15px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px 80px}
+.hero{background:linear-gradient(135deg,#0a1f3d 0%,#1e3a5f 55%,#c9a961 100%);color:#fff;padding:64px 24px 56px;text-align:center}
+.hero-inner{max-width:1080px;margin:0 auto}
+.hero .meta{font-size:12.5px;letter-spacing:2.5px;text-transform:uppercase;opacity:.82;margin-bottom:20px}
+.hero h1{font-size:42px;font-weight:800;letter-spacing:1px;line-height:1.25;margin-bottom:14px}
+.hero h2{font-size:18px;font-weight:400;opacity:.9;letter-spacing:.5px;margin-bottom:26px;line-height:1.6}
+.tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.tag{border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:5px 16px;font-size:12.5px;opacity:.95}
+.statbar{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#e3e8ef;border-bottom:1px solid #e3e8ef}
+.stat{background:#fff;padding:22px 18px;text-align:center}
+.stat .v{font-size:29px;font-weight:800;letter-spacing:.5px;line-height:1.2}
+.stat .k{font-size:12.5px;color:#6b7a8c;margin-top:7px;letter-spacing:.3px}
+.v.up{color:#c0392b}.v.down{color:#27ae60}.v.neutral{color:#c9a961}
+.toc{background:#f4f6f9;border:1px solid #e3e8ef;border-radius:6px;padding:26px 30px;margin:36px 0 44px}
+.toc h3{font-size:13px;letter-spacing:2px;color:#8b97a6;margin-bottom:16px;font-weight:600}
+.toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}
+.toc a{color:#1e3a5f;text-decoration:none;font-size:14.5px;display:flex;gap:10px;align-items:baseline}
+.toc a:hover{color:#c9a961}
+.toc .num{font-weight:800;color:#c9a961;font-size:15px;min-width:22px}
+section{margin-bottom:52px;scroll-margin-top:16px}
+.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:22px;padding-bottom:14px;border-bottom:2px solid #1e3a5f}
+.badge{width:38px;height:38px;border-radius:50%;background:#1e3a5f;color:#c9a961;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.sec-head h3{font-size:24px;font-weight:800;color:#1e3a5f;letter-spacing:.5px}
+.sec-head .en{font-size:12px;color:#a0acba;margin-left:auto;text-transform:uppercase;letter-spacing:1.5px}
+p{margin-bottom:13px}
+.lead{font-size:15.5px;color:#4a5b6e}
+.card{background:#fff;border:1px solid #e3e8ef;border-left:4px solid #c9a961;border-radius:4px;padding:18px 20px;margin-bottom:14px;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(30,58,95,.09)}
+.card.red{border-left-color:#c0392b}.card.blue{border-left-color:#2980b9}
+.card .ct{font-weight:700;color:#1e3a5f;font-size:15.5px;margin-bottom:7px}
+.card .cb{font-size:14px;color:#4a5b6e}
+.card .cm{font-size:12.5px;color:#8b97a6;margin-top:6px}
+.tw{overflow-x:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+thead th{background:#1e3a5f;color:#fff;padding:11px 13px;text-align:left;font-weight:600;font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tbody td{padding:10px 13px;border-bottom:1px solid #edf0f4;color:#3c4c5e}
+tbody tr:nth-child(even){background:#f7f9fb}
+tbody tr:hover{background:#eef2f7}
+.hl{color:#c0392b;font-weight:700}.pos{color:#27ae60;font-weight:700}
+.tl{margin:20px 0 20px 36px;padding-left:26px;border-left:2px solid rgba(201,169,97,.35)}
+.tl .node{position:relative;margin-bottom:20px}
+.tl .node:before{content:"";position:absolute;left:-30px;top:6px;width:11px;height:11px;border-radius:50%;background:#c9a961;border:2px solid #fff;box-shadow:0 0 0 2px #c9a961}
+.tl .dt{font-size:12.5px;color:#c9a961;font-weight:700;letter-spacing:.5px}
+.tl .tx{font-size:14.5px;color:#3c4c5e;font-weight:600;margin:2px 0 3px}
+.tl .td{font-size:13.5px;color:#6b7a8c}
+.box{border-radius:4px;padding:17px 20px;margin:18px 0;border-left:4px solid;font-size:14.5px}
+.box .bt{font-weight:800;margin-bottom:7px;font-size:15px}
+.box.risk{background:#fdf1f0;border-left-color:#c0392b}.box.risk .bt{color:#c0392b}
+.box.insight{background:#f0f7fb;border-left-color:#2980b9}.box.insight .bt{color:#1e6ba8}
+.box.note{background:#fdf9ef;border-left-color:#c9a961}.box.note .bt{color:#9a7b28}
+sup.cite{display:inline-block;font-family:Georgia,"Times New Roman",serif;font-size:11px;font-weight:700;padding:1px 5px;border:0;border-radius:3px;margin-left:2px;cursor:pointer;vertical-align:super;text-decoration:none;line-height:1.4;transition:filter .15s ease}
+sup.cite.verified{background:#e6f4ec;color:#1e7a3c}
+sup.cite.cross{background:#e8f1fb;color:#1e6ba8}
+sup.cite.partial{background:#fdf3e0;color:#a67c14}
+sup.cite:hover{filter:brightness(.94)}
+a.cref{font-family:Georgia,serif;font-weight:700;font-size:13px;text-decoration:none;transition:filter .15s ease}
+a.cref:hover{filter:brightness(.88)}
+a.cref.verified{color:#1e7a3c}
+a.cref.cross{color:#1e6ba8}
+a.cref.partial{color:#a67c14}
+.src{border:1px solid #e3e8ef;border-left:4px solid #c9a961;border-radius:4px;padding:16px 18px;margin-bottom:12px;background:#fff;list-style:none;scroll-margin-top:16px}
+.src:target{background:#fdf9ef;border-left-color:#c9a961}
+.src .sh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:7px}
+.src .idx{font-family:Georgia,serif;font-weight:700;font-size:12.5px;padding:2px 8px;border-radius:3px;color:#fff}
+.src .idx.verified{background:#27ae60}.src .idx.cross{background:#2980b9}.src .idx.partial{background:#c9a961}
+.src .st{font-size:11.5px;border-radius:3px;padding:2px 7px;border:1px solid #d5dce5;color:#6b7a8c}
+.src .rt{font-size:11.5px;border-radius:3px;padding:2px 7px;background:#f0f3f7;color:#1e3a5f;font-weight:700}
+.src .ti{font-weight:700;color:#1e3a5f;font-size:14.5px;margin-bottom:6px}
+.src .mt{font-size:13px;color:#6b7a8c;line-height:1.7}
+.src .mt b{color:#4a5b6e}
+.src .mt a{color:#2980b9;word-break:break-all;text-decoration:none}
+.src .mt a:hover{text-decoration:underline}
+.src .note{font-size:12.5px;color:#8b97a6;margin-top:6px;font-style:italic}
+.ref-summary{background:#f4f6f9;border-radius:4px;padding:16px 20px;margin-top:18px;font-size:13.5px;color:#4a5b6e;line-height:1.9}
+ul.bl{list-style:none;margin:12px 0}
+ul.bl li{position:relative;padding-left:20px;margin-bottom:9px;font-size:14.5px;color:#3c4c5e}
+ul.bl li:before{content:"▪";position:absolute;left:2px;color:#c9a961;font-size:13px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.crumb{font-size:13px;color:#8b97a6;margin:26px 0 0}
+.crumb a{color:#2980b9;text-decoration:none}
+footer{border-top:2px solid #1e3a5f;margin-top:56px;padding-top:26px;text-align:center;color:#8b97a6;font-size:12.5px;line-height:2}
+footer .fin{font-size:14px;color:#6b7a8c;margin-bottom:12px}
+@media(max-width:768px){
+.wrap{padding:0 16px 60px}
+.hero{padding:44px 18px 40px}
+.hero h1{font-size:28px}
+.hero h2{font-size:15px}
+.statbar{grid-template-columns:repeat(2,1fr)}
+.stat .v{font-size:23px}
+.toc-grid{grid-template-columns:1fr}
+.sec-head h3{font-size:20px}
+.two{grid-template-columns:1fr}
+table{font-size:13px}
+thead th,tbody td{padding:8px 10px}
+}
+</style>
+<link rel="canonical" href="https://opc-story.top/report/prompt-optimizer/">
+<meta name="robots" content="index,follow">
+<meta property="og:url" content="https://opc-story.top/report/prompt-optimizer/">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://opc-story.top/og/prompt-optimizer.jpg">
+<meta name="twitter:image:alt" content="深度案例 · Prompt Optimizer 提示词优化器">
+<script type="application/ld+json">
+{"@type":"Article","@context":"https://schema.org","headline":"深度案例 · Prompt Optimizer 提示词优化器 —— linshenkx 的一人多端全栈开源工具 · OPC Story","description":"Prompt Optimizer（提示词优化器）深度案例报告：2020 届 Java 大数据出身的个人开发者 linshenkx（化名且炼时光）独立开发的 AI 提示词优化与对比测试工具，GitHub 星标 42,925（2026-12-01 API 实测），Ko-fi 赞助制、无收入披露。5 条信源逐条核验。","inLanguage":"zh-CN","author":{"@type":"Person","name":"OPC Story"},"publisher":{"@type":"Organization","name":"OPC Story","url":"https://opc-story.top/"},"mainEntityOfPage":"https://opc-story.top/report/prompt-optimizer/","datePublished":"2025-02-12","dateModified":"2026-12-01","articleSection":"开发者工具"}
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X58DBX1NCM"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "G-X58DBX1NCM");
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"案例墙","item":"https://opc-story.top/"},{"@type":"ListItem","position":2,"name":"全部案例","item":"https://opc-story.top/all/"},{"@type":"ListItem","position":3,"name":"Prompt Optimizer 提示词优化器","item":"https://opc-story.top/report/prompt-optimizer/"}]}</script>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="meta">OPC STORY · DEEP CASE REPORT · 2026</div>
+    <h1>Prompt Optimizer 提示词优化器 深度案例报告</h1>
+    <h2>化名「且炼时光」的个人开发者 linshenkx：把提示词工程做成一键优化 + 对比测试的多端工具<br>Web / 桌面 / Chrome 插件 / Docker / MCP 五种形态 —— GitHub 42,925★ · 5 条信源逐条核验</h2>
+    <div class="tags">
+      <span class="tag">开源型 OPC</span>
+      <span class="tag">提示词工程</span>
+      <span class="tag">一人全栈多端</span>
+      <span class="tag">信源核验报告</span>
+    </div>
+  </div>
+</div>
+
+<div class="statbar">
+  <div class="stat"><div class="v up">42,925</div><div class="k">GitHub 星标（2026-12-01 API 实测）</div></div>
+  <div class="stat"><div class="v up">4,818</div><div class="k">GitHub Fork（同日 API 实测）</div></div>
+  <div class="stat"><div class="v neutral">5 种</div><div class="k">使用形态：Web/桌面/Chrome/Docker/MCP</div></div>
+  <div class="stat"><div class="v neutral">1,065</div><div class="k">作者提交次数（contributors API 实测）</div></div>
+</div>
+
+<div class="wrap">
+  <div class="box insight" id="takeaways">
+    <div class="bt">可引用要点</div>
+    <ul class="bl">
+      <li><b>主体</b>：Prompt Optimizer（提示词优化器），开发者 linshenkx（化名「且炼时光」，2020 届毕业、Java 大数据出身），赛道为开发者工具，时间锚点 2025-02-12<a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-3">[3]</a>。</li>
+      <li><b>产品</b>：AI 提示词优化与对比测试工具——一键优化 system/user prompt，优化结果与原版在同一模型上对比验证，支持评估模式与图文模式；一套代码覆盖 Web、桌面（Win/mac/Linux）、Chrome 插件、Docker、MCP Server 五种形态<a class="cref verified" href="#ref-2">[2]</a><a class="cref partial" href="#ref-4">[4]</a>。</li>
+      <li><b>结果</b>：GitHub 42,925★ / 4,818 fork（2026-12-01 API 实测）；第三方评测 2026-10 时点 36.2K★<a class="cref verified" href="#ref-1">[1]</a><a class="cref partial" href="#ref-4">[4]</a>。</li>
+      <li><b>商业化</b>：免费 + Ko-fi 赞助制，<b>无收入披露</b><a class="cref verified" href="#ref-2">[2]</a>。</li>
+      <li><b>差异点</b>：案例库此前没有「提示词工程」赛道；本案是「一人全栈、一套代码多端复用」的典型样本（作者 1,065 次提交 vs 第二名 66 次）。</li>
+    </ul>
+    <div style="font-size:12.5px;color:#8b97a6;margin-top:8px">数据口径：本报告基于 5 条公开信源（核验等级 cross），GitHub 数据为 API 一手实测。引用请注明来源与口径。</div>
+  </div>
+
+<div class="crumb"><a href="../../index.html">← 返回「国内 AI 一人公司案例墙」</a></div>
+
+<div class="toc">
+  <h3>CONTENTS · 目录</h3>
+  <div class="toc-grid">
+    <a href="#sec-1"><span class="num">壹</span>案例档案</a>
+    <a href="#sec-2"><span class="num">贰</span>来龙去脉 · 时间线</a>
+    <a href="#sec-3"><span class="num">叁</span>创业路径复盘</a>
+    <a href="#sec-4"><span class="num">肆</span>产品与商业模式</a>
+    <a href="#sec-5"><span class="num">伍</span>数据表现</a>
+    <a href="#sec-6"><span class="num">陆</span>同期同类案例横向对标</a>
+    <a href="#sec-7"><span class="num">柒</span>七维深度分析</a>
+    <a href="#sec-8"><span class="num">捌</span>争议与不确定性</a>
+    <a href="#sec-9"><span class="num">捌·附</span>资料来源与事实核查</a>
+  </div>
+</div>
+
+<section id="sec-1">
+  <div class="sec-head"><div class="badge">壹</div><h3>案例档案</h3><span class="en">Case Profile</span></div>
+  <p class="lead">Prompt Optimizer 是一个开源 AI 提示词优化工具：输入粗糙的 prompt，由模型重写为「更清晰的指令、更明确的结构、补上你忘了写的约束」，再把原版与优化版投喂给同一模型对比输出，用「看得见的提升」替代「凭感觉改」<a class="cref partial" href="#ref-4">[4]</a>。它支持 system prompt 与 user prompt 两种模式、多轮迭代优化、单结果评分与双结果对比评估，并延伸出文生图/图生图的 prompt 工作流<a class="cref verified" href="#ref-2">[2]</a><a class="cref partial" href="#ref-4">[4]</a>。仓库创建于 2025-02-12（GitHub API 实测），约 22 个月获 42,925★，是案例墙首个「提示词工程」赛道的纯个人开源样本。</p>
+  <div class="two">
+    <div class="card"><div class="ct">项目</div><div class="cb">TypeScript monorepo 架构，五种使用形态共享一套核心：在线版 prompt.always200.com（纯前端、数据存浏览器、请求直连用户自配的模型服务商）、桌面应用（GitHub Releases 分发 Win/macOS/Linux）、Chrome 插件（Chrome Web Store 上架）、Docker 镜像（linshen/prompt-optimizer，内置 MCP Server）、MCP 接入 Claude Desktop 等客户端<a class="cref verified" href="#ref-2">[2]</a>。另设 Prompt Garden 提示词花园（发现/导入/收藏）与双语文档站<a class="cref verified" href="#ref-2">[2]</a>。</div><div class="cm">信源：<a class="cref verified" href="#ref-2">[2]</a></div></div>
+    <div class="card"><div class="ct">开发者</div><div class="cb">linshenkx，化名「且炼时光」，个人博客格言「韶华未褪，且炼时光」；第三方开发者目录 EveryDev.ai 依据其 About 页核实：2020 届毕业生，主攻 Java 大数据开发（Hadoop/Spark/Flink、Kubernetes、Docker），偏好独立设计与实现<a class="cref cross" href="#ref-3">[3]</a>。<b>真名未公开</b>，未检索到实名报道。</div><div class="cm">信源：<a class="cref cross" href="#ref-3">[3]</a></div></div>
+    <div class="card blue"><div class="ct">成功迹象（时点值）</div><div class="cb">GitHub 42,925★ / 4,818 fork（2026-12-01 API 实测）<a class="cref verified" href="#ref-1">[1]</a>；第三方评测 2026-10-03 时点 36.2K★ / 4,182 fork，安全扫描「safe」<a class="cref partial" href="#ref-4">[4]</a>；EveryDev.ai 记录最新版本 v2.11.11（2026-10-09）持续迭代<a class="cref cross" href="#ref-3">[3]</a>。</div><div class="cm">信源：<a class="cref verified" href="#ref-1">[1]</a> <a class="cref partial" href="#ref-4">[4]</a> <a class="cref cross" href="#ref-3">[3]</a></div></div>
+    <div class="card blue"><div class="ct">在案例墙中的位置</div><div class="cb">案例库的「开发者工具」案例集中于模型路由（claude-code-router）、舆情分析（BettaFish）、信息聚合（TrendRadar）等「围绕模型做基础设施」的方向；本案是第一个直接优化「人与模型对话界面」本身——prompt——的工具，且以「一套代码 × 五种形态」的多端复用为工程签名（分析判断）。</div><div class="cm">信源：<a class="cref verified" href="#ref-2">[2]</a></div></div>
+  </div>
+</section>
+
+<section id="sec-2">
+  <div class="sec-head"><div class="badge">贰</div><h3>来龙去脉 · 时间线</h3><span class="en">Timeline</span></div>
+  <div class="tl">
+    <div class="node"><div class="dt">2025-02-12</div><div class="tx">仓库创建（GitHub API 实测）</div><div class="td">time_anchor 即仓库首发日；作者此前以个人博客「且炼时光」积累 Java 大数据与运维技术笔记<a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-3">[3]</a>。</div></div>
+    <div class="node"><div class="dt">2025 年</div><div class="tx">v2.x 快速迭代：收藏体系与多端铺开</div><div class="td">2025-01-19 v2.1.0 重构收藏管理、独立标签系统（EveryDev.ai 记录）；Web、桌面、Chrome 插件、Docker 各形态陆续发布，形成「一套核心、五端复用」格局<a class="cref cross" href="#ref-3">[3]</a><a class="cref verified" href="#ref-2">[2]</a>。</div></div>
+    <div class="node"><div class="dt">2026-05</div><div class="tx">v2.10.x：Prompt Garden 与远程备份</div><div class="td">2.10.0 引入 Prompt Garden 发现/导入/收藏流程、标准化提示词模型与会话结构；2.10.1 上线双语 MkDocs 文档站；2.11.0 增加部署感知的远程备份与 OpenAI 多图编辑<a class="cref cross" href="#ref-3">[3]</a>。</div></div>
+    <div class="node"><div class="dt">2026-10-03</div><div class="tx">第三方评测：36.2K★ 时点，安全扫描通过</div><div class="td">MrTechKing 评测口径「约 36,000 stars、36.2K」；评测同时指出自部署实例默认无登录，需设置 ACCESS_PASSWORD<a class="cref partial" href="#ref-4">[4]</a>。</div></div>
+    <div class="node"><div class="dt">2026-10-09</div><div class="tx">v2.11.11 发布</div><div class="td">评估模型优先级修复、特性模型备份/恢复、大图处理与首用引导优化（EveryDev.ai 记录）<a class="cref cross" href="#ref-3">[3]</a>。</div></div>
+    <div class="node"><div class="dt">2026-12-01</div><div class="tx">本报告实测：42,925★ / 4,818 fork</div><div class="td">contributors 端点实测：linshenkx 1,065 次提交、第二名 hexart 66 次——一人主导度 94%<a class="cref verified" href="#ref-1">[1]</a>。</div></div>
+  </div>
+</section>
+
+<section id="sec-3">
+  <div class="sec-head"><div class="badge">叁</div><h3>创业路径复盘</h3><span class="en">Key Turns</span></div>
+  <div class="card"><div class="ct">转折一：切「提示词优化」这个当时无人做重的赛道</div><div class="cb">2025 年初，AI 工具链的热点在模型路由与 Agent 框架，「提示词」还停留在社区发帖分享的阶段。Prompt Optimizer 把它做成了结构化工具：优化、评估、测试、版本化、复用——第三方目录将其定位概括为「开源多平台提示词工作台（prompt workbench），而非只是一个提示词润色网页」<a class="cref cross" href="#ref-3">[3]</a><a class="cref partial" href="#ref-4">[4]</a>。</div></div>
+  <div class="card"><div class="ct">转折二：用「对比测试」建立专业信任</div><div class="cb">与「一键美化 prompt」的轻工具不同，本项目把「优化是否真的有效」做成闭环：原版与优化版跑同一模型、同题对比，评估模式可对单结果打分或双结果比较，评估驱动的重写支持多轮迭代——这是其从「小工具」跃升为「工作台」的关键机制<a class="cref verified" href="#ref-2">[2]</a><a class="cref partial" href="#ref-4">[4]</a>。</div></div>
+  <div class="card"><div class="ct">转折三：一套代码吃下五种形态</div><div class="cb">Web 版零安装、桌面版解决浏览器 CORS 限制、Chrome 插件随处唤起、Docker 一条命令自部署、MCP Server 让 Claude Desktop 直接调用——README 明确各形态分工（「所有 Web 版本均为纯前端应用，受浏览器 CORS 限制；只有桌面版或 API 代理能解决 CORS 问题」）。多端不是堆功能，而是对「提示词发生在哪里」的完整覆盖<a class="cref verified" href="#ref-2">[2]</a>。</div></div>
+  <div class="card"><div class="ct">转折四：数据资产化——从工具到「提示词资产库」</div><div class="cb">v2.10 系列把提示词沉淀为可管理的资产：标准化提示词模型与会话结构、Prompt Garden 花园（发现/导入/收藏码）、完整备份与恢复、部署感知的远程备份——工具的护城河从「优化算法」转向「用户积累的提示词资产与使用历史」<a class="cref cross" href="#ref-3">[3]</a>。</div></div>
+</section>
+
+<section id="sec-4">
+  <div class="sec-head"><div class="badge">肆</div><h3>产品与商业模式</h3><span class="en">Product &amp; Business</span></div>
+  <div class="tw">
+  <table>
+    <thead><tr><th>维度</th><th>机制与事实</th><th>信源</th></tr></thead>
+    <tbody>
+      <tr><td><b>核心功能</b></td><td>一键多轮 prompt 优化（system/user 双模式）；单结果评分、双结果对比与评估驱动重写；文生图/图生图/多图工作流；模板、本地文件与 Prompt Garden 导入码四种 prompt 来源；多轮对话与工具调用实验</td><td><a class="cref verified" href="#ref-2">[2]</a><a class="cref partial" href="#ref-4">[4]</a></td></tr>
+      <tr><td><b>模型接入</b></td><td>OpenAI、Gemini、DeepSeek、Grok、智谱、SiliconFlow、MiniMax 及任意 OpenAI 兼容端点（含本地 Ollama）；数据存浏览器、请求直连用户自配服务商——纯客户端架构，无中间服务器</td><td><a class="cref verified" href="#ref-2">[2]</a><a class="cref partial" href="#ref-4">[4]</a></td></tr>
+      <tr><td><b>五种形态</b></td><td>在线版（prompt.always200.com）/ 桌面应用（Win/mac/Linux）/ Chrome 插件（Chrome Web Store 上架<a class="cref partial" href="#ref-5">[5]</a>）/ Docker（linshen/prompt-optimizer）/ MCP Server（Docker 内自动启动，/mcp 路径，支持 Claude Desktop 等 MCP 客户端）</td><td><a class="cref verified" href="#ref-2">[2]</a></td></tr>
+      <tr><td><b>部署与隐私</b></td><td>Vercel、Cloudflare Pages 一键部署指南齐备；自部署可设 ACCESS_PASSWORD；第三方安全扫描结论 safe（2026-10-03）但提示「经 VITE_ 变量预置的 API Key 页面可见」——私密部署需自行加固</td><td><a class="cref verified" href="#ref-2">[2]</a><a class="cref partial" href="#ref-4">[4]</a></td></tr>
+      <tr><td><b>商业模式</b></td><td><span class="hl">免费 + Ko-fi 赞助制，无收入披露</span>：README 顶部挂「💖 Support（ko-fi.com/linshenkx）」；在线版免费、自部署免费，无订阅或按量付费设计；EveryDev.ai 口径「AGPL-3.0 许可 + 自愿支持/捐赠链接，未描述任何订阅或用量付费计划」</td><td><a class="cref verified" href="#ref-2">[2]</a><a class="cref cross" href="#ref-3">[3]</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="box insight">
+    <div class="bt">💡 商业模式小结：捐赠制开源的天花板与底气</div>
+    Prompt Optimizer 变现设计极轻：唯一收入通道是 Ko-fi 捐赠，金额未披露。其底气在于零边际成本的纯客户端架构——没有服务器账单，就没有生存压力；42.9K 星标带来的开发者影响力与个人品牌（且炼时光博客）是比现金流更主要的回报形态。代价是：无收入也就无验证，「提示词工作台」的需求深度完全由星标与社区活跃度代理（分析判断）。
+  </div>
+</section>
+
+<section id="sec-5">
+  <div class="sec-head"><div class="badge">伍</div><h3>数据表现</h3><span class="en">Metrics</span></div>
+  <div class="tw">
+  <table>
+    <thead><tr><th>指标</th><th>数值</th><th>时点 / 口径</th><th>信源</th></tr></thead>
+    <tbody>
+      <tr><td>GitHub 星标</td><td class="hl">42,925（forks 4,818）</td><td>2026-12-01（GitHub API 一手实测）</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+      <tr><td>星标（第三方时点）</td><td>36.2K / 4,182 fork</td><td>2026-10-03（MrTechKing 评测）</td><td><a class="cref partial" href="#ref-4">[4]</a></td></tr>
+      <tr><td>仓库创建</td><td>2025-02-12</td><td>GitHub API 实测</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+      <tr><td>最新版本</td><td>v2.11.11（2026-10-09）</td><td>EveryDev.ai 记录（转述 GitHub）</td><td><a class="cref cross" href="#ref-3">[3]</a></td></tr>
+      <tr><td>贡献者结构</td><td class="hl">linshenkx 1,065 次提交；第二名 hexart 66 次</td><td>2026-12-01 contributors API 实测</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+      <tr><td>使用形态</td><td>Web / 桌面 / Chrome 插件 / Docker / MCP 五种</td><td>README 当前版</td><td><a class="cref verified" href="#ref-2">[2]</a></td></tr>
+      <tr><td>许可</td><td>AGPL-3.0（LICENSE 附项目声明，GitHub API 识别为 Other）</td><td>2026-12-01 LICENSE 文件实测</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="box note">
+    <div class="bt">📌 数据口径说明</div>
+    ① 星标为时点值：42,925 为 2026-12-01 API 实测，评测口径 36.2K 为 2026-10-03 时点，两者相隔两个月属正常增长；② 许可标识：LICENSE 文件为 AGPL-3.0 加项目声明头，GitHub API 许可字段因此识别为 Other/NOASSERTION——以 LICENSE 文件实际内容为准；③ 用户量、Chrome 插件安装量、Ko-fi 捐赠额均无公开数据——本项目无任何运营指标披露。
+  </div>
+</section>
+
+<section id="sec-6">
+  <div class="sec-head"><div class="badge">陆</div><h3>同期同类案例横向对标</h3><span class="en">Peer Benchmark</span></div>
+  <p class="lead">将 Prompt Optimizer 放入案例墙「开源开发者工具」坐标系（对标数据均为案例墙既有核验值，时点见各案例卡片）：</p>
+  <div class="tw">
+  <table>
+    <thead><tr><th>对标项目</th><th>开发者</th><th>形态</th><th>星标（时点值）</th><th>变现路径</th></tr></thead>
+    <tbody>
+      <tr><td><b>Prompt Optimizer（本案）</b></td><td>linshenkx（且炼时光）</td><td>提示词优化与对比测试，五端复用</td><td class="hl">42,925★（2026-12-01 实测）</td><td>Ko-fi 捐赠制，无收入披露</td></tr>
+      <tr><td>claude-code-router</td><td>musistudio</td><td>Claude Code 多模型路由网关</td><td>38.1k★（2026-11 实测）</td><td>厂商赞助生态（12 家赞助位）</td></tr>
+      <tr><td>avante.nvim + openai-translator</td><td>yetone</td><td>Neovim AI 编程插件 + 划词翻译</td><td>avante.nvim 17.8k★</td><td>开源影响力型</td></tr>
+      <tr><td>cherry-studio</td><td>个人开发者</td><td>多模型桌面客户端</td><td>案例墙收录</td><td>客户端工具型</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>差异在<b>工程形态与变现深度</b>：claude-code-router 以「厂商赞助生态」走通了生态位收租，本案与 avante.nvim 一样停留在捐赠制——但本案的独特性是「一人全栈多端」：1,065 次提交、5 种形态、Web/桌面/插件/Docker/MCP 全部由一人维护，是案例墙中「个人工程带宽」最完整的展示样本。赛道上，它是唯一的「提示词工程」入口，向上衔接模型、向下服务所有 AI 使用者，介于开发者工具与大众工具之间（分析判断）<a class="cref verified" href="#ref-2">[2]</a><a class="cref verified" href="#ref-1">[1]</a>。</p>
+</section>
+
+<section id="sec-7">
+  <div class="sec-head"><div class="badge">柒</div><h3>七维深度分析</h3><span class="en">Seven Dimensions</span></div>
+  <div class="tw">
+  <table>
+    <thead><tr><th>维度</th><th>分析</th><th>信源</th></tr></thead>
+    <tbody>
+      <tr><td><b>1. 产品功能</b></td><td>优化 + 评估 + 测试 + 资产化四层闭环：一键优化解决「写得糙」，对比测试解决「有没有用」，Prompt Garden 与备份体系解决「留不留得住」——功能面完整覆盖提示词生命周期</td><td><a class="cref verified" href="#ref-2">[2]</a><a class="cref cross" href="#ref-3">[3]</a></td></tr>
+      <tr><td><b>2. 面向客群</b></td><td>EveryDev.ai 归纳五类目标用户：AI 重度使用者与提示词工程师、实验 LLM 的开发者与技术团队、文本/图像模型用户、需要本地私有化提示词工具的开发者、MCP 兼容应用用户——客群横跨专业与大众</td><td><a class="cref cross" href="#ref-3">[3]</a></td></tr>
+      <tr><td><b>3. 解决痛点</b></td><td>提示词质量直接决定模型产出，但多数用户「凭感觉改」；本项目用「同模型对比验证」把优化效果变成可见证据——痛点具体、验证直接，是其星标转化率高的产品基础<a class="cref partial" href="#ref-4">[4]</a></td><td><a class="cref partial" href="#ref-4">[4]</a></td></tr>
+      <tr><td><b>4. 商业模式</b></td><td>免费 + Ko-fi 捐赠，<b>无收入披露</b>；纯客户端架构零边际成本，无生存压力也无营收验证；GitHub API 许可字段为 Other（LICENSE 实为 AGPL-3.0 + 声明）——copyleft 许可为其未来商业化保留约束权</td><td><a class="cref verified" href="#ref-2">[2]</a><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+      <tr><td><b>5. 融资进展</b></td><td>未检索到任何融资信息；亦未检索到厂商赞助位（对比 claude-code-router 的 12 家）——影响力变现尚未启动，项目处于「纯作品期」</td><td><a class="cref verified" href="#ref-2">[2]</a></td></tr>
+      <tr><td><b>6. 市场评价</b></td><td>正面：第三方评测安全扫描通过、双语文档完善、被第三方目录收录并跟踪版本动态<a class="cref cross" href="#ref-3">[3]</a><a class="cref partial" href="#ref-4">[4]</a>；需留意：自部署默认无登录、预置 Key 页面可见的安全提示——隐私敏感用户需自行加固<a class="cref partial" href="#ref-4">[4]</a></td><td>见左列</td></tr>
+      <tr><td class="hl"><b>7. 风险</b></td><td>① 赛道挤压：模型厂商把 prompt 优化内化进官方工具（如各家的 playground 与自动优化），独立工具的价值窗口收窄（分析判断）；② 一人维护：1,065 次提交占绝对主导，巴士系数为 1<a class="cref verified" href="#ref-1">[1]</a>；③ 捐赠制收入不可预测，难以支撑全职化承诺；④ 提示词工程的「方法论贬值」风险——模型能力升级会削弱手写 prompt 的收益空间（分析判断）</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="sec-8">
+  <div class="sec-head"><div class="badge">捌</div><h3>争议与不确定性</h3><span class="en">Open Questions</span></div>
+  <div class="box risk">
+    <div class="bt">⚠️ 四处留白（截至 2026-12-01 检索）</div>
+    ① <b>营收零披露</b>：Ko-fi 捐赠金额、捐赠人数无公开数据，「赞助制」仅有通道、无规模；② <b>开发者身份留白</b>：linshenkx 真名、雇佣状态、是否全职开发均未公开，身份信息（2020 届、Java 大数据）全部出自第三方目录对其博客 About 页的转述<a class="cref cross" href="#ref-3">[3]</a>；③ <b>运营指标留白</b>：Chrome 插件安装量、在线版访问量、MCP 使用量均无公开数据（Chrome 商店页本次直连未返回内容，无法实测安装数）；④ <b>评测口径依赖</b>：36.2K★ 出自第三方评测而非独立监测，仅作量级互证。
+  </div>
+  <div class="card"><div class="ct">安全提示的边界</div><div class="cb">第三方评测在给出「safe」结论的同时明确提示：自部署实例默认无登录（需设 ACCESS_PASSWORD），经 VITE_ 变量预置的 API Key 任何能打开页面的人都可读取<a class="cref partial" href="#ref-4">[4]</a>。README 对 Web 版 CORS 限制与桌面版差异亦有明确说明<a class="cref verified" href="#ref-2">[2]</a>——工具本身透明，但「零配置即用」与「私密部署」之间的差距需要用户自行弥合。</div><div class="cm">信源：<a class="cref partial" href="#ref-4">[4]</a> <a class="cref verified" href="#ref-2">[2]</a></div></div>
+  <div class="card green"><div class="ct">本案的样本价值</div><div class="cb">Prompt Optimizer 是「一人全栈」的教科书样本：Java 大数据出身的开发者把个人工程习惯（标准化、版本化、备份、多端）完整迁移到开源产品上，用 22 个月做出 5 种形态、42.9K 星标。它对 OPC 的启示在于：<b>选一个巨头懒得做重、用户每天要用的小工具，把工程质量做成产品差异</b>；同时它的留白同样有样本意义——捐赠制开源的天花板（无收入披露、无赞助生态、无融资）说明「作品型开源」离「生意」还有最后一公里。</div><div class="cm">信源：<a class="cref cross" href="#ref-3">[3]</a> <a class="cref verified" href="#ref-1">[1]</a></div></div>
+</section>
+
+<section id="sec-9">
+  <div class="sec-head"><div class="badge">捌·附</div><h3>资料来源与事实核查</h3><span class="en">Sources &amp; Fact-check</span></div>
+  <p class="lead">共 5 条信源，编号与文末清单一致：绿 = 已核验（一手），蓝 = 多源印证，黄 = 部分映证（转述/快照）。</p>
+  <ul>
+  <li id="ref-1" class="src"><div class="sh"><span class="idx verified">[1]</span><span class="rt">A-</span><span class="st">一手数据（GitHub API）</span></div><div class="ti">GitHub API：linshenkx/prompt-optimizer 仓库元数据、contributors 与 LICENSE</div><div class="mt"><b>来源：</b>api.github.com　<b>实测时点：</b>2026-12-01<br><a href="https://api.github.com/repos/linshenkx/prompt-optimizer" target="_blank" rel="noopener">https://api.github.com/repos/linshenkx/prompt-optimizer</a></div><div class="note">事实核查：stargazers_count 42,925、forks_count 4,820、created_at 2025-02-12、license 字段 NOASSERTION；contributors 端点实测 linshenkx 1,065 次、第二名 hexart 66 次；LICENSE 文件实测为 AGPL-3.0 附项目声明（故 API 识别为 Other）。星标数为时点值会随时间变动。</div></li>
+  <li id="ref-2" class="src"><div class="sh"><span class="idx verified">[2]</span><span class="rt">A</span><span class="st">GitHub 一手（README）</span></div><div class="ti">prompt-optimizer 仓库 README（main 分支）：功能、五形态、模型接入与 Ko-fi 支持区</div><div class="mt"><b>来源：</b>GitHub API readme 端点（raw.githubusercontent.com）　<b>核验时点：</b>2026-12-01<br><a href="https://github.com/linshenkx/prompt-optimizer" target="_blank" rel="noopener">https://github.com/linshenkx/prompt-optimizer</a></div><div class="note">事实核查：全文回溯完成。「支持 Web 应用、桌面应用、Chrome 插件、Docker 部署四种使用方式」+ MCP 协议支持（接入 Claude Desktop 等）、Chrome Web Store 插件页与 Docker 镜像 linshen/prompt-optimizer、Ko-fi 支持链接（ko-fi.com/linshenkx）、模型服务商清单（OpenAI/Gemini/DeepSeek/Grok/智谱/SiliconFlow/MiniMax）、Prompt Garden、桌面版 CORS 说明均出自此一手文档。</div></li>
+  <li id="ref-3" class="src"><div class="sh"><span class="idx cross">[3]</span><span class="rt">B</span><span class="st">第三方开发者目录（身份页）</span></div><div class="ti">且炼时光（linshenkx）开发者档案（EveryDev.ai）</div><div class="mt"><b>来源：</b>everydev.ai　<b>核验时点：</b>2026-12-01<br><a href="https://www.everydev.ai/developers/linshenkx" target="_blank" rel="noopener">https://www.everydev.ai/developers/linshenkx</a></div><div class="note">事实核查：全文回溯完成。「2020 届毕业生、主攻 Java 大数据开发、偏好独立设计与实现」出自其对作者 About 页的转述；博客格言「韶华未褪，且炼时光」、v2.1.0（2025-01-19）至 v2.11.11（2026-10-09）版本轨迹、「开源多平台提示词工作台」定位、AGPL-3.0 + 自愿捐赠链接（无订阅付费计划）均出自此页；身份信息为第三方转述口径，按 cross 处理。</div></li>
+  <li id="ref-4" class="src"><div class="sh"><span class="idx partial">[4]</span><span class="rt">C</span><span class="st">第三方评测</span></div><div class="ti">Prompt Optimizer: Rewrite and Test Prompts for Better AI Output（MrTechKing）</div><div class="mt"><b>来源：</b>mrtechking.com　<b>发布日期：</b>2026-10-03<br><a href="https://www.mrtechking.com/prompt-optimizer-github/" target="_blank" rel="noopener">https://www.mrtechking.com/prompt-optimizer-github/</a></div><div class="note">事实核查：全文回溯完成。「Stars: 36.2K、Forks: 4,182」（2026-10-03 时点）、四形态+Docker 内置 MCP Server 描述、自部署默认无登录与预置 Key 可见的安全提示、安全扫描 safe 结论均出自此稿；星标口径为第三方快照，按 partial 处理。</div></li>
+  <li id="ref-5" class="src"><div class="sh"><span class="idx partial">[5]</span><span class="rt">C</span><span class="st">厂商商店页</span></div><div class="ti">Prompt Optimizer（提示词优化器）Chrome Web Store 插件页</div><div class="mt"><b>来源：</b>Chrome Web Store　<b>核验方式：</b>本次直连未返回内容；经 README 徽章外链核验上架与地址<br><a href="https://chromewebstore.google.com/detail/prompt-optimizer/cakkkhboolfnadechdlgdcnjammejlna" target="_blank" rel="noopener">https://chromewebstore.google.com/detail/prompt-optimizer/cakkkhboolfnadechdlgdcnjammejlna</a></div><div class="note">事实核查：插件存在性与商店地址经 README「Chrome Users」徽章与正文外链双重指向核验；安装量因商店页直连受限未实测，如实标注。按 partial 处理。</div></li>
+  </ul>
+  <div class="ref-summary">
+    <b>事实核查小结</b>：共 5 条信源，实质独立 4 个；已核验 2 条（[1][2]）、多源印证 1 条（[3]）、部分映证 2 条（[4][5]）。评级：A 级 1、A- 级 1、B 级 1、C 级 2。GitHub 星标、fork、创建日期、贡献者结构、许可文件均为 2026-12-01 API 一手实测。开发者身份信息出自第三方目录转述（未检索到实名报道）；营收、用户量、插件安装量为公开信息留白，未做任何推测性补写。核验受限：Chrome Web Store 页面直连无返回（已标注核验方式）；其余 4 条直连可达。
+  </div>
+</section>
+
+</div>
+
+<section id="related">
+  <div class="sec-head"><div class="badge">◎</div><h3>相关案例</h3><span class="en">RELATED CASES</span></div>
+  <div class="two">
+    <a class="card" href="../../report/claude-code-router/" style="text-decoration:none;color:inherit;display:block">
+      <div class="ct">claude-code-router</div>
+      <div class="cm">musistudio · 开源路由网关，厂商赞助生态</div>
+    </a>
+    <a class="card" href="../../report/cherry-studio/" style="text-decoration:none;color:inherit;display:block">
+      <div class="ct">Cherry Studio</div>
+      <div class="cm">多模型桌面客户端方向对照</div>
+    </a>
+    <a class="card" href="../../report/avante-nvim/" style="text-decoration:none;color:inherit;display:block">
+      <div class="ct">openai-translator + avante.nvim</div>
+      <div class="cm">yetone · 插件形态的开源工具样本</div>
+    </a>
+    <a class="card" href="../../report/gpt-academic/" style="text-decoration:none;color:inherit;display:block">
+      <div class="ct">GPT-Academic</div>
+      <div class="cm">学术场景的多模型工具箱对照</div>
+    </a>
+  </div>
+</section>
+
+<footer><a href="../../about/">关于本站</a> · <a href="../../updates/">近期动态</a> · <a href="../../push-status/">收录进度</a> · <a href="../../contact/">联系我们</a> · <a href="../../privacy/">隐私政策</a><br>
+  <div class="fin">— 本报告为公开资料整理型案例研究，全部结论标注信源与核验等级 —</div>
+  <a href="../../index.html" style="color:#2980b9">← 返回「国内 AI 一人公司案例墙」</a><br>
+  数据检索截止：2026-11 · GitHub 星标为 2026-12-01 实测时点值会随时间变动，<b>本报告不构成投资建议</b>。引用请以信源链接的原始内容为准。
+</footer>
+
+</body>
+</html>

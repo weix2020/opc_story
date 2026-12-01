@@ -14,7 +14,7 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const SITE = path.join(ROOT, 'site');
-const TODAY = '2026-11-24';
+const TODAY = '2026-12-01';
 
 const casesData = JSON.parse(fs.readFileSync(path.join(SITE, 'data/cases.json'), 'utf8'));
 const biData = JSON.parse(fs.readFileSync(path.join(SITE, 'data/bi.json'), 'utf8'));

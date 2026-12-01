@@ -4,13 +4,13 @@
     "site": "https://opc-story.top"
   },
   "progress": {
-    "sitemap_total": 121,
+    "sitemap_total": 131,
     "pushed_total": 60,
-    "pending_total": 61,
+    "pending_total": 71,
     "invalid_total": 0,
     "daily_limit": 10,
-    "days_left": 7,
-    "percent": 49.6
+    "days_left": 8,
+    "percent": 45.8
   },
   "daily": [
     {
@@ -39,15 +39,15 @@
     }
   ],
   "next_batch": [
-    "https://opc-story.top/report/knock-ai/",
-    "https://opc-story.top/report/kuge-kanworld/",
-    "https://opc-story.top/report/late-ming-reborn/",
-    "https://opc-story.top/report/leadmore-ai/",
-    "https://opc-story.top/report/lsaiah-music/",
-    "https://opc-story.top/report/meiju-wuyu/",
-    "https://opc-story.top/report/min-denghua/",
-    "https://opc-story.top/report/moneyprinter-turbo/",
-    "https://opc-story.top/report/mumu-ainovel/",
-    "https://opc-story.top/report/new-api/"
+    "https://opc-story.top/report/aiwok-wedding/",
+    "https://opc-story.top/report/gaoming/",
+    "https://opc-story.top/report/jiyucheng-apps/",
+    "https://opc-story.top/report/lu-guozong/",
+    "https://opc-story.top/report/prompt-optimizer/",
+    "https://opc-story.top/report/trend-radar/",
+    "https://opc-story.top/report/weclone/",
+    "https://opc-story.top/report/wosheng-vocu/",
+    "https://opc-story.top/report/xiaozhi-esp32/",
+    "https://opc-story.top/report/yao-zhenguo/"
   ]
 }

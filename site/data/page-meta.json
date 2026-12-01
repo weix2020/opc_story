@@ -1,43 +1,43 @@
 {
   "meta": {
-    "generated_at": "2026-11-30"
+    "generated_at": "2026-12-01"
   },
   "pages": {
     "about/index.html": {
-      "fingerprint": "5f64901837df7e32",
-      "lastmod": "2026-11-26"
+      "fingerprint": "09216c90ebd4d0e3",
+      "lastmod": "2026-12-01"
     },
     "all/index.html": {
-      "fingerprint": "937e06e220701acb",
-      "lastmod": "2026-11-28"
+      "fingerprint": "19f113f3daa5d086",
+      "lastmod": "2026-12-01"
     },
     "contact/index.html": {
       "fingerprint": "f25e909c4b75f8de",
       "lastmod": "2026-11-26"
     },
     "data-notes/index.html": {
-      "fingerprint": "09b218a6871b0331",
-      "lastmod": "2026-11-21"
+      "fingerprint": "4aa7e58a06ba4475",
+      "lastmod": "2026-12-01"
     },
     "index.html": {
-      "fingerprint": "584423dd93befe5c",
-      "lastmod": "2026-11-27"
+      "fingerprint": "b0e061cb2a79c710",
+      "lastmod": "2026-12-01"
     },
     "insights/index.html": {
-      "fingerprint": "8dd1725f5bcd98b2",
-      "lastmod": "2026-11-30"
+      "fingerprint": "8b5d9bdb8fcce852",
+      "lastmod": "2026-12-01"
     },
     "method/index.html": {
-      "fingerprint": "ec198f0d49867f13",
-      "lastmod": "2026-11-21"
+      "fingerprint": "aa7d7f9b5c72b1fe",
+      "lastmod": "2026-12-01"
     },
     "privacy/index.html": {
       "fingerprint": "16f24e8059a04270",
       "lastmod": "2026-11-26"
     },
     "push-status/index.html": {
-      "fingerprint": "7fdd69c0e81a49fd",
-      "lastmod": "2026-11-27"
+      "fingerprint": "3fbac549b1cc4332",
+      "lastmod": "2026-12-01"
     },
     "report/aichu-dai/index.html": {
       "fingerprint": "3a6fc208a7a4470c",
@@ -480,12 +480,52 @@
       "lastmod": "2026-11-30"
     },
     "what-is-opc/index.html": {
-      "fingerprint": "6d0f3229846cd0e6",
-      "lastmod": "2026-11-21"
+      "fingerprint": "0036c518c1d17ab2",
+      "lastmod": "2026-12-01"
     },
     "updates/index.html": {
-      "fingerprint": "ed7862220109f4f5",
-      "lastmod": "2026-11-30"
+      "fingerprint": "74951990abb7e632",
+      "lastmod": "2026-12-01"
+    },
+    "report/aiwok-wedding/index.html": {
+      "fingerprint": "fbc81be4e42cdd7d",
+      "lastmod": "2026-12-01"
+    },
+    "report/gaoming/index.html": {
+      "fingerprint": "ba70907196d04eb4",
+      "lastmod": "2026-12-01"
+    },
+    "report/jiyucheng-apps/index.html": {
+      "fingerprint": "6113b1c520063872",
+      "lastmod": "2026-12-01"
+    },
+    "report/lu-guozong/index.html": {
+      "fingerprint": "2c77a6ba36149f8b",
+      "lastmod": "2026-12-01"
+    },
+    "report/prompt-optimizer/index.html": {
+      "fingerprint": "08c0efbca667e948",
+      "lastmod": "2026-12-01"
+    },
+    "report/trend-radar/index.html": {
+      "fingerprint": "75ee7c5a42e3e5f8",
+      "lastmod": "2026-12-01"
+    },
+    "report/weclone/index.html": {
+      "fingerprint": "d87067eafeb558e2",
+      "lastmod": "2026-12-01"
+    },
+    "report/wosheng-vocu/index.html": {
+      "fingerprint": "e48a2a3e7024e963",
+      "lastmod": "2026-12-01"
+    },
+    "report/xiaozhi-esp32/index.html": {
+      "fingerprint": "e15324afbb1e511f",
+      "lastmod": "2026-12-01"
+    },
+    "report/yao-zhenguo/index.html": {
+      "fingerprint": "ade051845a022618",
+      "lastmod": "2026-12-01"
     }
   }
 }

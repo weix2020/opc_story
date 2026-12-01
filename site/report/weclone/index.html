@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深度案例 · WeClone 微信数字分身 —— 用你的聊天记录训练「像你本人」的 AI · OPC Story</title>
+<link rel="icon" href="../../favicon.svg">
+<meta property="og:title" content="深度案例 · WeClone 微信数字分身">
+<meta property="og:image" content="https://opc-story.top/og/weclone.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="深度案例 · WeClone 微信数字分身">
+<meta name="description" content="WeClone 深度案例报告：开发者 xming521 的开源项目，用微信聊天记录 + 语音消息微调大模型（LLM 微调 + Spark-TTS 声音克隆）做「像你本人」的数字分身，含数据导出→预处理→训练→部署全链路与隐私过滤，GitHub 星标 18,446（2026-12-01 API 实测），无收入披露。5 条信源逐条核验。">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang SC","Microsoft YaHei","Source Han Sans CN",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#fafbfc;color:#2c3e50;line-height:1.75;font-size:15px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px 80px}
+.hero{background:linear-gradient(135deg,#0a1f3d 0%,#1e3a5f 55%,#c9a961 100%);color:#fff;padding:64px 24px 56px;text-align:center}
+.hero-inner{max-width:1080px;margin:0 auto}
+.hero .meta{font-size:12.5px;letter-spacing:2.5px;text-transform:uppercase;opacity:.82;margin-bottom:20px}
+.hero h1{font-size:42px;font-weight:800;letter-spacing:1px;line-height:1.25;margin-bottom:14px}
+.hero h2{font-size:18px;font-weight:400;opacity:.9;letter-spacing:.5px;margin-bottom:26px;line-height:1.6}
+.tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.tag{border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:5px 16px;font-size:12.5px;opacity:.95}
+.statbar{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#e3e8ef;border-bottom:1px solid #e3e8ef}
+.stat{background:#fff;padding:22px 18px;text-align:center}
+.stat .v{font-size:29px;font-weight:800;letter-spacing:.5px;line-height:1.2}
+.stat .k{font-size:12.5px;color:#6b7a8c;margin-top:7px;letter-spacing:.3px}
+.v.up{color:#c0392b}.v.down{color:#27ae60}.v.neutral{color:#c9a961}
+.toc{background:#f4f6f9;border:1px solid #e3e8ef;border-radius:6px;padding:26px 30px;margin:36px 0 44px}
+.toc h3{font-size:13px;letter-spacing:2px;color:#8b97a6;margin-bottom:16px;font-weight:600}
+.toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}
+.toc a{color:#1e3a5f;text-decoration:none;font-size:14.5px;display:flex;gap:10px;align-items:baseline}
+.toc a:hover{color:#c9a961}
+.toc .num{font-weight:800;color:#c9a961;font-size:15px;min-width:22px}
+section{margin-bottom:52px;scroll-margin-top:16px}
+.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:22px;padding-bottom:14px;border-bottom:2px solid #1e3a5f}
+.badge{width:38px;height:38px;border-radius:50%;background:#1e3a5f;color:#c9a961;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.sec-head h3{font-size:24px;font-weight:800;color:#1e3a5f;letter-spacing:.5px}
+.sec-head .en{font-size:12px;color:#a0acba;margin-left:auto;text-transform:uppercase;letter-spacing:1.5px}
+p{margin-bottom:13px}
+.lead{font-size:15.5px;color:#4a5b6e}
+.card{background:#fff;border:1px solid #e3e8ef;border-left:4px solid #c9a961;border-radius:4px;padding:18px 20px;margin-bottom:14px;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(30,58,95,.09)}
+.card.red{border-left-color:#c0392b}.card.blue{border-left-color:#2980b9}
+.card .ct{font-weight:700;color:#1e3a5f;font-size:15.5px;margin-bottom:7px}
+.card .cb{font-size:14px;color:#4a5b6e}
+.card .cm{font-size:12.5px;color:#8b97a6;margin-top:6px}
+.tw{overflow-x:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+thead th{background:#1e3a5f;color:#fff;padding:11px 13px;text-align:left;font-weight:600;font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tbody td{padding:10px 13px;border-bottom:1px solid #edf0f4;color:#3c4c5e}
+tbody tr:nth-child(even){background:#f7f9fb}
+tbody tr:hover{background:#eef2f7}
+.hl{color:#c0392b;font-weight:700}.pos{color:#27ae60;font-weight:700}
+.tl{margin:20px 0 20px 36px;padding-left:26px;border-left:2px solid rgba(201,169,97,.35)}
+.tl .node{position:relative;margin-bottom:20px}
+.tl .node:before{content:"";position:absolute;left:-30px;top:6px;width:11px;height:11px;border-radius:50%;background:#c9a961;border:2px solid #fff;box-shadow:0 0 0 2px #c9a961}
+.tl .dt{font-size:12.5px;color:#c9a961;font-weight:700;letter-spacing:.5px}
+.tl .tx{font-size:14.5px;color:#3c4c5e;font-weight:600;margin:2px 0 3px}
+.tl .td{font-size:13.5px;color:#6b7a8c}
+.box{border-radius:4px;padding:17px 20px;margin:18px 0;border-left:4px solid;font-size:14.5px}
+.box .bt{font-weight:800;margin-bottom:7px;font-size:15px}
+.box.risk{background:#fdf1f0;border-left-color:#c0392b}.box.risk .bt{color:#c0392b}
+.box.insight{background:#f0f7fb;border-left-color:#2980b9}.box.insight .bt{color:#1e6ba8}
+.box.note{background:#fdf9ef;border-left-color:#c9a961}.box.note .bt{color:#9a7b28}
+sup.cite{display:inline-block;font-family:Georgia,"Times New Roman",serif;font-size:11px;font-weight:700;padding:1px 5px;border:0;border-radius:3px;margin-left:2px;cursor:pointer;vertical-align:super;text-decoration:none;line-height:1.4;transition:filter .15s ease}
+sup.cite.verified{background:#e6f4ec;color:#1e7a3c}
+sup.cite.cross{background:#e8f1fb;color:#1e6ba8}
+sup.cite.partial{background:#fdf3e0;color:#a67c14}
+sup.cite:hover{filter:brightness(.94)}
+a.cref{font-family:Georgia,serif;font-weight:700;font-size:13px;text-decoration:none;transition:filter .15s ease}
+a.cref:hover{filter:brightness(.88)}
+a.cref.verified{color:#1e7a3c}
+a.cref.cross{color:#1e6ba8}
+a.cref.partial{color:#a67c14}
+.src{border:1px solid #e3e8ef;border-left:4px solid #c9a961;border-radius:4px;padding:16px 18px;margin-bottom:12px;background:#fff;list-style:none;scroll-margin-top:16px}
+.src:target{background:#fdf9ef;border-left-color:#c9a961}
+.src .sh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:7px}
+.src .idx{font-family:Georgia,serif;font-weight:700;font-size:12.5px;padding:2px 8px;border-radius:3px;color:#fff}
+.src .idx.verified{background:#27ae60}.src .idx.cross{background:#2980b9}.src .idx.partial{background:#c9a961}
+.src .st{font-size:11.5px;border-radius:3px;padding:2px 7px;border:1px solid #d5dce5;color:#6b7a8c}
+.src .rt{font-size:11.5px;border-radius:3px;padding:2px 7px;background:#f0f3f7;color:#1e3a5f;font-weight:700}
+.src .ti{font-weight:700;color:#1e3a5f;font-size:14.5px;margin-bottom:6px}
+.src .mt{font-size:13px;color:#6b7a8c;line-height:1.7}
+.src .mt b{color:#4a5b6e}
+.src .mt a{color:#2980b9;word-break:break-all;text-decoration:none}
+.src .mt a:hover{text-decoration:underline}
+.src .note{font-size:12.5px;color:#8b97a6;margin-top:6px;font-style:italic}
+.ref-summary{background:#f4f6f9;border-radius:4px;padding:16px 20px;margin-top:18px;font-size:13.5px;color:#4a5b6e;line-height:1.9}
+ul.bl{list-style:none;margin:12px 0}
+ul.bl li{position:relative;padding-left:20px;margin-bottom:9px;font-size:14.5px;color:#3c4c5e}
+ul.bl li:before{content:"▪";position:absolute;left:2px;color:#c9a961;font-size:13px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.crumb{font-size:13px;color:#8b97a6;margin:26px 0 0}
+.crumb a{color:#2980b9;text-decoration:none}
+footer{border-top:2px solid #1e3a5f;margin-top:56px;padding-top:26px;text-align:center;color:#8b97a6;font-size:12.5px;line-height:2}
+footer .fin{font-size:14px;color:#6b7a8c;margin-bottom:12px}
+@media(max-width:768px){
+.wrap{padding:0 16px 60px}
+.hero{padding:44px 18px 40px}
+.hero h1{font-size:28px}
+.hero h2{font-size:15px}
+.statbar{grid-template-columns:repeat(2,1fr)}
+.stat .v{font-size:23px}
+.toc-grid{grid-template-columns:1fr}
+.sec-head h3{font-size:20px}
+.two{grid-template-columns:1fr}
+table{font-size:13px}
+thead th,tbody td{padding:8px 10px}
+}
+</style>
+<link rel="canonical" href="https://opc-story.top/report/weclone/">
+<meta name="robots" content="index,follow">
+<meta property="og:url" content="https://opc-story.top/report/weclone/">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://opc-story.top/og/weclone.jpg">
+<meta name="twitter:image:alt" content="深度案例 · WeClone 微信数字分身">
+<script type="application/ld+json">
+{"@type":"Article","@context":"https://schema.org","headline":"深度案例 · WeClone 微信数字分身 —— 用你的聊天记录训练「像你本人」的 AI · OPC Story","description":"WeClone 深度案例报告：开发者 xming521 的开源项目，用聊天记录微调大模型（LLM 微调 + 声音克隆）做「像你本人」的数字分身，含数据导出→预处理→训练→部署全链路与隐私过滤，GitHub 星标 18,446（2026-12-01 API 实测），无收入披露。5 条信源逐条核验。","inLanguage":"zh-CN","author":{"@type":"Person","name":"OPC Story"},"publisher":{"@type":"Organization","name":"OPC Story","url":"https://opc-story.top/"},"mainEntityOfPage":"https://opc-story.top/report/weclone/","datePublished":"2024-01-31","dateModified":"2026-12-01","articleSection":"开发者工具"}
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X58DBX1NCM"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "G-X58DBX1NCM");
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"案例墙","item":"https://opc-story.top/"},{"@type":"ListItem","position":2,"name":"全部案例","item":"https://opc-story.top/all/"},{"@type":"ListItem","position":3,"name":"WeClone 微信数字分身","item":"https://opc-story.top/report/weclone/"}]}</script>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="meta">OPC STORY · DEEP CASE REPORT · 2026</div>
+    <h1>WeClone 微信数字分身 深度案例报告</h1>
+    <h2>开发者 xming521：用微信聊天记录 + 语音消息微调大模型（LLM 微调 + 声音克隆），<br>做「像你本人」的数字分身 —— GitHub 18,446★ · 全链路开源 · 5 条信源逐条核验</h2>
+    <div class="tags">
+      <span class="tag">开源型 OPC</span>
+      <span class="tag">个人数据微调</span>
+      <span class="tag">声音克隆</span>
+      <span class="tag">信源核验报告</span>
+    </div>
+  </div>
+</div>
+
+<div class="statbar">
+  <div class="stat"><div class="v up">18,446</div><div class="k">GitHub 星标（2026-12-01 API 实测）</div></div>
+  <div class="stat"><div class="v up">1,554</div><div class="k">GitHub Fork（同日 API 实测）</div></div>
+  <div class="stat"><div class="v neutral">580</div><div class="k">作者提交次数（contributors API 实测）</div></div>
+  <div class="stat"><div class="v neutral">全链路</div><div class="k">数据导出→预处理→训练→部署</div></div>
+</div>
+
+<div class="wrap">
+  <div class="box insight" id="takeaways">
+    <div class="bt">可引用要点</div>
+    <ul class="bl">
+      <li><b>主体</b>：WeClone，开发者 xming521（GitHub ID），赛道为开发者工具，时间锚点 2024-01-31（仓库创建，API 实测）<a class="cref verified" href="#ref-1">[1]</a>。</li>
+      <li><b>产品</b>：从聊天记录创造数字分身的一站式开源方案——收录口径「通过微信聊天记录和语音消息来微调大语言模型（LLM），并结合声音克隆技术」<a class="cref cross" href="#ref-3">[3]</a>，绑定微信/QQ/Telegram 等机器人；含数据导出（PyWxDump）、隐私过滤、LoRA 微调（Qwen2.5-7B，约 16GB 显存）、本地部署全链路<a class="cref cross" href="#ref-3">[3]</a><a class="cref partial" href="#ref-4">[4]</a>。</li>
+      <li><b>演进</b>：2026 年起扩展为「人生画像」双线——交互式事实画像可经 MCP 接入 Claude Code/Codex 等个人助手，微调分身经 AstrBot/LangBot 部署至 Telegram/Discord/Slack/飞书<a class="cref verified" href="#ref-2">[2]</a>。</li>
+      <li><b>结果</b>：GitHub 18,446★ / 1,554 fork（2026-12-01 API 实测）<a class="cref verified" href="#ref-1">[1]</a>；免费自部署，<b>无收入披露</b>。</li>
+      <li><b>差异点</b>：chatgpt-on-wechat 是「通用 IM 机器人框架」，WeClone 是「克隆你自己」——个人数据微调 + 声音克隆品类，为案例库首例。</li>
+    </ul>
+    <div style="font-size:12.5px;color:#8b97a6;margin-top:8px">数据口径：本报告基于 5 条公开信源（核验等级 cross），GitHub 数据为 API 一手实测。引用请注明来源与口径。</div>
+  </div>
+
+<div class="crumb"><a href="../../index.html">← 返回「国内 AI 一人公司案例墙」</a></div>
+
+<div class="toc">
+  <h3>CONTENTS · 目录</h3>
+  <div class="toc-grid">
+    <a href="#sec-1"><span class="num">壹</span>案例档案</a>
+    <a href="#sec-2"><span class="num">贰</span>来龙去脉 · 时间线</a>
+    <a href="#sec-3"><span class="num">叁</span>创业路径复盘</a>
+    <a href="#sec-4"><span class="num">肆</span>产品与商业模式</a>
+    <a href="#sec-5"><span class="num">伍</span>数据表现</a>
+    <a href="#sec-6"><span class="num">陆</span>同期同类案例横向对标</a>
+    <a href="#sec-7"><span class="num">柒</span>七维深度分析</a>
+    <a href="#sec-8"><span class="num">捌</span>争议与不确定性</a>
+    <a href="#sec-9"><span class="num">捌·附</span>资料来源与事实核查</a>
+  </div>
+</div>
+
+<section id="sec-1">
+  <div class="sec-head"><div class="badge">壹</div><h3>案例档案</h3><span class="en">Case Profile</span></div>
+  <p class="lead">WeClone 的原始命题极具辨识度：模型学的是「你实际说过的话」而不是「对你说话风格的描述」——把微信聊天记录与语音消息变成训练数据，微调出一个带着你的口头禅、标点习惯与情绪节奏的分身，再绑回微信、QQ、Telegram 机器人替你说话<a class="cref cross" href="#ref-3">[3]</a><a class="cref partial" href="#ref-5">[5]</a>。项目以 AGPL-3.0 开源，2026 年 11 月起扩展为「人生画像」方向：从聊天记录提炼结构化事实画像，经 MCP 供 Claude Code、Codex 等个人助手调用<a class="cref verified" href="#ref-1">[1]</a><a class="cref verified" href="#ref-2">[2]</a>。</p>
+  <div class="two">
+    <div class="card"><div class="ct">项目（媒体与收录口径，2025）</div><div class="cb">中国信通院鲸智社区收录页描述：「通过微信聊天记录和语音消息来微调大语言模型（LLM），并结合声音克隆技术，为用户提供个性化的数字分身」；核心功能四条——全链路方案（聊天数据导出、预处理、模型训练、部署）、微信聊天记录微调、绑定微信/QQ/Telegram/企微/飞书机器人、隐私信息过滤与本地化部署<a class="cref cross" href="#ref-3">[3]</a>。语音克隆技术栈为微信语音消息 + Spark-TTS<a class="cref partial" href="#ref-4">[4]</a>。</div><div class="cm">信源：<a class="cref cross" href="#ref-3">[3]</a> <a class="cref partial" href="#ref-4">[4]</a></div></div>
+    <div class="card"><div class="ct">项目（当前版本，2026-11）</div><div class="cb">README 现行版双主线：① <b>人生画像</b>——build-profile 一条命令从数字生活提炼按工作/家庭/健康等领域组织的事实画像，每条事实可溯源、可复审，经 MCP 接入 Claude Code/Codex 等助手（2026-11-03 更新）；② <b>专属数字分身</b>——聊天记录微调开源模型，经 AstrBot/LangBot 部署至 Telegram、Discord、Slack、飞书等；另有 179 项十类说话风格分析<a class="cref verified" href="#ref-2">[2]</a>。</div><div class="cm">信源：<a class="cref verified" href="#ref-2">[2]</a></div></div>
+    <div class="card"><div class="ct">开发者</div><div class="cb">xming521（GitHub ID），<b>真名与职业背景未公开</b>，未检索到实名报道。贡献者结构高度集中：580 次提交来自本人，第二名贡献者仅 18 次（2026-12-01 API 实测）；项目受益于并明确致谢 LLaMA-Factory（微调框架）、AstrBot、LangBot 等开源生态<a class="cref verified" href="#ref-1">[1]</a><a class="cref verified" href="#ref-2">[2]</a>。</div><div class="cm">信源：<a class="cref verified" href="#ref-1">[1]</a> <a class="cref verified" href="#ref-2">[2]</a></div></div>
+    <div class="card blue"><div class="ct">成功迹象（时点值）</div><div class="cb">GitHub 18,446★ / 1,554 fork（2026-12-01 API 实测）<a class="cref verified" href="#ref-1">[1]</a>；英文技术分析 2026-04-13 时点 16,400★<a class="cref partial" href="#ref-5">[5]</a>；被中国信通院人工智能公共服务平台「鲸智社区」收录（2025-06-03 快照）<a class="cref cross" href="#ref-3">[3]</a>。</div><div class="cm">信源：<a class="cref verified" href="#ref-1">[1]</a> <a class="cref cross" href="#ref-3">[3]</a> <a class="cref partial" href="#ref-5">[5]</a></div></div>
+  </div>
+</section>
+
+<section id="sec-2">
+  <div class="sec-head"><div class="badge">贰</div><h3>来龙去脉 · 时间线</h3><span class="en">Timeline</span></div>
+  <div class="tl">
+    <div class="node"><div class="dt">2024-01-31</div><div class="tx">仓库创建（GitHub API 实测）</div><div class="td">time_anchor 即仓库创建日；项目于 2025 年走红（媒体与收录集中于该年）<a class="cref verified" href="#ref-1">[1]</a>。</div></div>
+    <div class="node"><div class="dt">2025-06-03</div><div class="tx">中国信通院「鲸智社区」收录（快照时点）</div><div class="td">收录页镜像的 README 呈现「微信聊天记录 + 语音消息微调 LLM + 声音克隆 + 绑定微信/QQ/Telegram/企微/飞书」的原始形态；同页可见 PyWxDump 微信记录导出与隐私过滤（手机号/身份证号/邮箱/网址）说明<a class="cref cross" href="#ref-3">[3]</a>。</div></div>
+    <div class="node"><div class="dt">2025-07-10</div><div class="tx">数据源增加 Telegram（README 更新日志）</div><div class="td">项目从「微信专属」开始向多数据源演进；其他平台聊天记录可转通用 CSV 格式进入训练管线<a class="cref verified" href="#ref-2">[2]</a>。</div></div>
+    <div class="node"><div class="dt">2026-04-13</div><div class="tx">英文技术分析：16,400★ 时点</div><div class="td">第三方分析将其概括为「端到端管线：导出真实聊天记录（Telegram/微信/Discord）→ 自动清洗过滤 → LoRA 微调开源模型 → 部署为可对话机器人」，默认模型 Qwen2.5-VL-7B<a class="cref partial" href="#ref-5">[5]</a>。</div></div>
+    <div class="node"><div class="dt">2026-06-07</div><div class="tx">Prompt 语宙页面更新：Spark-TTS 语音克隆口径</div><div class="td">行业资讯页更新「微信语音 + Spark-TTS 实现高质量声音克隆」，并列出数字永生、情感陪伴、内容创作等应用场景<a class="cref partial" href="#ref-4">[4]</a>。</div></div>
+    <div class="node"><div class="dt">2026-11-03</div><div class="tx">「人生画像」+ MCP 助手接入（README 更新日志）</div><div class="td">build-profile 一条命令生成可逐条复审的画像；Claude Code、Codex 等个人助手经 MCP 读取画像；默认本地加密存储、逐条事实标注隐私级别<a class="cref verified" href="#ref-2">[2]</a>。</div></div>
+    <div class="node"><div class="dt">2026-12-01</div><div class="tx">本报告实测：18,446★ / 1,554 fork</div><div class="td">AGPL-3.0 许可（API 实测）；contributors 实测 xming521 580 次、第二名 18 次<a class="cref verified" href="#ref-1">[1]</a>。</div></div>
+  </div>
+</section>
+
+<section id="sec-3">
+  <div class="sec-head"><div class="badge">叁</div><h3>创业路径复盘</h3><span class="en">Key Turns</span></div>
+  <div class="card"><div class="ct">转折一：把「微调」从实验室搬到个人书桌</div><div class="cb">2025 年个人微调还是 GPU 工程师的领域，WeClone 用「PyWxDump 导出微信记录 → 隐私过滤 → 时间窗口合并成句 → LoRA 微调 → 本地部署」把全链路压缩成几条命令；Qwen2.5-7B + LoRA 约 16GB 显存的门槛让消费级显卡可跑，「让大模型有『那味儿』」成为项目传播的记忆点<a class="cref cross" href="#ref-3">[3]</a>。</div></div>
+  <div class="card"><div class="ct">转折二：声音克隆补上「像不像」的最后一块</div><div class="cb">文本微调解决「说话内容像」，微信语音消息 + Spark-TTS 解决「声音像」——两者合起来才构成「数字分身」的完整叙事，这也是媒体与收录页反复引用的差异化标签<a class="cref cross" href="#ref-3">[3]</a><a class="cref partial" href="#ref-4">[4]</a>。</div></div>
+  <div class="card"><div class="ct">转折三：数据源从「微信专属」到多平台通用管线</div><div class="cb">2025-07 Telegram 成为原生数据源，其他平台聊天记录可转通用 CSV 进入训练管线；微信记录在当前版本经通用格式转换接入——项目从「微信分身工具」泛化为「聊天记录分身工具」，规避了对单一平台导出通道的依赖<a class="cref verified" href="#ref-2">[2]</a>。</div></div>
+  <div class="card"><div class="ct">转折四：「人生画像」——从克隆对话到资产化个人记忆</div><div class="cb">2026-11 的更新把项目推到新层面：聊天记录不再只用于训练一个「会学舌的模型」，而是被提炼成按领域组织、逐条可溯源可复审、带隐私级别的事实画像，经 MCP 成为 Claude Code/Codex 等助手的长期记忆——「克隆你」之外多了「理解你」的第二曲线<a class="cref verified" href="#ref-2">[2]</a>。</div></div>
+</section>
+
+<section id="sec-4">
+  <div class="sec-head"><div class="badge">肆</div><h3>产品与商业模式</h3><span class="en">Product &amp; Business</span></div>
+  <div class="tw">
+  <table>
+    <thead><tr><th>维度</th><th>机制与事实</th><th>信源</th></tr></thead>
+    <tbody>
+      <tr><td><b>数据管线</b></td><td>导出（微信经 PyWxDump 解密数据库导出 CSV，不支持微信 4.0；Telegram 原生 JSON 导出；其他平台转通用 CSV）→ 预处理（去除手机号/身份证号/邮箱/网址 + blocked_words 禁用词库 + 时间窗口合并与问答匹配 + 可选 llm judge 清洗）</td><td><a class="cref cross" href="#ref-3">[3]</a><a class="cref verified" href="#ref-2">[2]</a></td></tr>
+      <tr><td><b>训练与部署</b></td><td>默认 Qwen2.5-7B-Instruct + LoRA（约 16GB 显存），基于 LLaMA-Factory，支持 QLoRA 等省显存配置；推理暴露 OpenAI 兼容 API；分身经 AstrBot/LangBot 接入聊天平台；Claude Code/Codex 等助手经 MCP 读画像</td><td><a class="cref cross" href="#ref-3">[3]</a><a class="cref verified" href="#ref-2">[2]</a></td></tr>
+      <tr><td><b>隐私设计</b></td><td>现行版「隐私优先」：默认本地加密存储、逐条事实标注隐私级别（公开/普通/私密/敏感）、导出与授权范围用户自定；微调前经 Microsoft Presidio 与自定义禁用词过滤（自述不能保证 100% 识别）</td><td><a class="cref verified" href="#ref-2">[2]</a></td></tr>
+      <tr><td><b>应用场景（媒体口径）</b></td><td>个人助理（代回复消息）、内容创作（风格一致的文案）、数字永生（留住记忆中的 TA）、情感陪伴、语言学习——场景清单出自行业资讯页，属媒体归纳而非官方承诺<a class="cref partial" href="#ref-4">[4]</a></td><td><a class="cref partial" href="#ref-4">[4]</a></td></tr>
+      <tr><td><b>商业模式</b></td><td><span class="hl">免费自部署，无收入披露</span>：无付费墙、无托管服务、无赞助区块的公开信息；算力成本（16GB 显存 GPU 或云 GPU）由用户自担</td><td><a class="cref verified" href="#ref-2">[2]</a><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="box insight">
+    <div class="bt">💡 商业模式小结：完全「作品型」的开源</div>
+    截至 2026-12-01，WeClone 是四个开源开发者案例中变现设计最「空」的一个：README 未检索到赞助位或收款通道，无托管版、无企业版，收入为零披露。其价值形态是纯粹的影响力与作品集——18.4K 星标 + 信通院收录 + 中英文技术社区的自然传播。这一方面意味着零商业化验证，另一方面也意味着没有收入承诺带来的维护压力（分析判断）。
+  </div>
+</section>
+
+<section id="sec-5">
+  <div class="sec-head"><div class="badge">伍</div><h3>数据表现</h3><span class="en">Metrics</span></div>
+  <div class="tw">
+  <table>
+    <thead><tr><th>指标</th><th>数值</th><th>时点 / 口径</th><th>信源</th></tr></thead>
+    <tbody>
+      <tr><td>GitHub 星标</td><td class="hl">18,446（forks 1,554）</td><td>2026-12-01（GitHub API 一手实测）</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+      <tr><td>星标（第三方时点）</td><td>16,400</td><td>2026-04-13（英文技术分析）</td><td><a class="cref partial" href="#ref-5">[5]</a></td></tr>
+      <tr><td>仓库创建</td><td>2024-01-31</td><td>GitHub API 实测</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+      <tr><td>许可</td><td>AGPL-3.0</td><td>2026-12-01 API 实测</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+      <tr><td>贡献者结构</td><td class="hl">xming521 580 次提交；第二名 18 次</td><td>2026-12-01 contributors API 实测</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+      <tr><td>训练门槛</td><td>Qwen2.5-7B + LoRA 约 16GB 显存</td><td>README / 收录页口径</td><td><a class="cref verified" href="#ref-2">[2]</a><a class="cref cross" href="#ref-3">[3]</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="box note">
+    <div class="bt">📌 数据口径说明</div>
+    ① 星标为时点值：18,446 为 2026-12-01 API 实测，16,400 为 2026-04-13 第三方分析时点，相隔约八个月属正常增长；② 「声音克隆」表述以收录页（2025-06 快照）与行业资讯页（2026-06 更新）为准，现行 README 主线聚焦人生画像与文本微调分身，两代口径已在壹节并列存档；③ 部署量、分身消息量等运营指标无公开数据——本项目无任何运营指标披露。
+  </div>
+</section>
+
+<section id="sec-6">
+  <div class="sec-head"><div class="badge">陆</div><h3>同期同类案例横向对标</h3><span class="en">Peer Benchmark</span></div>
+  <p class="lead">将 WeClone 放入案例墙「开源项目」坐标系（对标数据均为案例墙既有核验值，时点见各案例卡片）：</p>
+  <div class="tw">
+  <table>
+    <thead><tr><th>对标项目</th><th>开发者</th><th>形态</th><th>星标（时点值）</th><th>与本案的差异</th></tr></thead>
+    <tbody>
+      <tr><td><b>WeClone（本案）</b></td><td>xming521</td><td>个人数据微调 + 声音克隆的数字分身（AGPL-3.0）</td><td class="hl">18,446★（2026-12-01 实测）</td><td>—</td></tr>
+      <tr><td>chatgpt-on-wechat</td><td>查雨捷（zhayujie）</td><td>微信生态大模型机器人框架（现名 CowAgent）+ LinkAI 平台</td><td>47.8k★（2026-11 实测）</td><td>「通用 IM 机器人框架」——接入任何大模型到聊天平台，与「你是谁」无关；WeClone 是「克隆你自己」，数据源是私人聊天记录</td></tr>
+      <tr><td>GPT-SoVITS</td><td>开源社区</td><td>少样本语音克隆/语音合成</td><td>案例墙收录</td><td>只解决「声音像」；WeClone 是文本微调 + 语音克隆 + 部署的全链路整合</td></tr>
+      <tr><td>HivisionIDPhotos</td><td>林泽毅（Zeyi-Lin）</td><td>轻量 AI 证件照工具</td><td>21.6k★</td><td>同为「个人自部署 + 隐私敏感」赛道，但处理的是照片而非私人对话数据</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>WeClone 在坐标系中的独特位置：它是案例墙第一个以<b>「用户自己的私人数据」为产品原料</b>的开源项目——聊天记录既是训练集也是隐私雷区，这决定了它必须把「本地化部署 + 隐私过滤」做成一等公民功能，也决定了它的争议性（见捌节）。与 chatgpt-on-wechat 的「框架」路线相比，WeClone 的用户不为接入付钱、而为「像本人」付注意力——一个卖通路，一个卖人格（分析判断）<a class="cref cross" href="#ref-3">[3]</a><a class="cref partial" href="#ref-5">[5]</a>。</p>
+</section>
+
+<section id="sec-7">
+  <div class="sec-head"><div class="badge">柒</div><h3>七维深度分析</h3><span class="en">Seven Dimensions</span></div>
+  <div class="tw">
+  <table>
+    <thead><tr><th>维度</th><th>分析</th><th>信源</th></tr></thead>
+    <tbody>
+      <tr><td><b>1. 产品功能</b></td><td>双线演进：① 微调分身——聊天记录 → LoRA 微调 → OpenAI 兼容 API → AstrBot/LangBot 多平台部署；② 人生画像——结构化事实提炼、逐条溯源复审、MCP 接入个人助手；辅以 179 项说话风格分析</td><td><a class="cref verified" href="#ref-2">[2]</a></td></tr>
+      <tr><td><b>2. 面向客群</b></td><td>核心客群是有 GPU、想折腾的个人玩家与开发者（自部署）；延伸客群是「想让 AI 助手更懂自己」的重度 AI 用户（画像/MCP 路线）；未检索到 B 端或企业使用场景的公开信息</td><td><a class="cref verified" href="#ref-2">[2]</a></td></tr>
+      <tr><td><b>3. 解决痛点</b></td><td>通用大模型「不像你」：没有你的语言习惯、共同记忆与情绪节奏——本项目用私人数据微调补上个性化最后一公里；「数字永生」叙事则击中了情感需求侧<a class="cref partial" href="#ref-4">[4]</a><a class="cref partial" href="#ref-5">[5]</a></td><td><a class="cref partial" href="#ref-4">[4]</a><a class="cref partial" href="#ref-5">[5]</a></td></tr>
+      <tr><td><b>4. 商业模式</b></td><td><b>无收入披露、免费自部署</b>；无赞助区块、无托管服务；算力成本用户自担（约 16GB 显存起步）——纯作品型开源，价值回报体现为星标、收录与影响力</td><td><a class="cref verified" href="#ref-1">[1]</a><a class="cref verified" href="#ref-2">[2]</a></td></tr>
+      <tr><td><b>5. 融资进展</b></td><td>未检索到任何融资信息；未检索到公司主体或团队规模信息——以个人账号主导（580/598 次提交）</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+      <tr><td><b>6. 可复制性</b></td><td>中等：技术栈全部开源（LLaMA-Factory、AstrBot、LangBot、Spark-TTS 均为公开组件），组合门槛不高；护城河在「全链路打磨 + 隐私设计 + 迭代速度」，以及先发的社区心智（分析判断）</td><td><a class="cref verified" href="#ref-2">[2]</a><a class="cref cross" href="#ref-3">[3]</a></td></tr>
+      <tr><td class="hl"><b>7. 风险</b></td><td>① 数据合规是最高风险：微信聊天记录的导出依赖 PyWxDump 解密本地数据库，微信记录天然涉及对话第三人隐私；分身以他人风格发声还可能被用于冒充（分析判断，详见捌）；② 平台通道风险：微信导出不支持 4.0 版本、多平台接入依赖机器人框架的存活；③ 一人维护（巴士系数 1）<a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-3">[3]</a></td><td><a class="cref cross" href="#ref-3">[3]</a><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="sec-8">
+  <div class="sec-head"><div class="badge">捌</div><h3>争议与不确定性</h3><span class="en">Open Questions</span></div>
+  <div class="box risk">
+    <div class="bt">⚠️ 隐私与伦理：用自己的数据训练分身的合规边界（分析判断）</div>
+    WeClone 的原料是聊天记录，而聊天记录天然是<b>双人创作</b>：训练集里的每一句话都包含对话第三人的表达与个人信息。① 第三人隐私——你训练的是「你」，但语料里有「别人」，过滤模块只清除手机号/身份证号/邮箱等结构化字段，无法覆盖第三人观点与言论（README 自述过滤「不能保证 100% 识别」<a class="cref verified" href="#ref-2">[2]</a>）；② 微信数据通道——PyWxDump 解密本地数据库属灰色地带，微信服务协议对聊天数据的导出使用有限制（分析判断）；③ 冒充风险——分身绑定微信/QQ/TG 后可代本人发言，与声音克隆叠加存在被滥用于冒充他人的可能；④ 群聊数据——项目自述不建议使用群聊记录，侧面反映对第三人语料的审慎。截至本报告检索日，<b>未检索到针对本项目的监管处罚或涉诉公开信息</b>；以上均为合规边界的分析判断，非既成事实。
+  </div>
+  <div class="box note">
+    <div class="bt">🔍 留白与口径说明（截至 2026-12-01 检索）</div>
+    ① <b>营收零披露</b>：无任何收入、赞助、托管数据；② <b>开发者身份留白</b>：xming521 真名、职业背景未公开；③ <b>两代口径并存</b>：「微信聊天记录 + 语音克隆」（2025 收录/媒体口径）与「人生画像 + 多平台微调分身」（2026-11 现行 README）描述的是同一项目的不同阶段，本报告并列存档而非择一；④ <b>「数字永生」等场景</b>为媒体归纳口径，非官方功能承诺<a class="cref partial" href="#ref-4">[4]</a>。
+  </div>
+  <div class="card green"><div class="ct">本案的样本价值</div><div class="cb">WeClone 把「一人公司」的原料创新推到了极致：产品不是写出来的，是用户自己长出来的——每个人的聊天记录就是独一无二的训练集。它同时是案例库隐私张力最强的样本：技术上「本地化 + 过滤」做得越认真（加密存储、逐条隐私级别、Presidio 过滤），越说明作者清楚这条路的敏感性<a class="cref verified" href="#ref-2">[2]</a>。对 OPC 的启示：个人数据类产品的合规边界本身就是护城河的一部分——谁先把「合法拿到数据 → 安全地用」做扎实，谁才有资格谈商业化。</div><div class="cm">信源：<a class="cref verified" href="#ref-2">[2]</a> <a class="cref cross" href="#ref-3">[3]</a></div></div>
+</section>
+
+<section id="sec-9">
+  <div class="sec-head"><div class="badge">捌·附</div><h3>资料来源与事实核查</h3><span class="en">Sources &amp; Fact-check</span></div>
+  <p class="lead">共 5 条信源，编号与文末清单一致：绿 = 已核验（一手），蓝 = 多源印证，黄 = 部分映证（快照/转述/媒体归纳）。</p>
+  <ul>
+  <li id="ref-1" class="src"><div class="sh"><span class="idx verified">[1]</span><span class="rt">A-</span><span class="st">一手数据（GitHub API）</span></div><div class="ti">GitHub API：xming521/WeClone 仓库元数据与 contributors</div><div class="mt"><b>来源：</b>api.github.com　<b>实测时点：</b>2026-12-01<br><a href="https://api.github.com/repos/xming521/WeClone" target="_blank" rel="noopener">https://api.github.com/repos/xming521/WeClone</a></div><div class="note">事实核查：stargazers_count 18,446、forks_count 1,554、created_at 2024-01-31、license AGPL-3.0；contributors 端点实测 xming521 580 次、第二名 18 次。星标数为时点值会随时间变动。</div></li>
+  <li id="ref-2" class="src"><div class="sh"><span class="idx verified">[2]</span><span class="rt">A</span><span class="st">GitHub 一手（README）</span></div><div class="ti">WeClone 仓库 README（中英双语，master 分支）：人生画像、微调分身、隐私设计</div><div class="mt"><b>来源：</b>GitHub API readme 端点（raw.githubusercontent.com）　<b>核验时点：</b>2026-12-01<br><a href="https://github.com/xming521/WeClone" target="_blank" rel="noopener">https://github.com/xming521/WeClone</a></div><div class="note">事实核查：全文回溯完成。现行版「专属数字分身：基于聊天记录微调开源模型，并通过 AstrBot、LangBot 部署至 Telegram、Discord、Slack、飞书等平台」「隐私优先：默认本地加密存储，每条事实标注隐私级别」「训练数据去敏：Microsoft Presidio + 自定义禁用词（不能保证 100% 识别）」「179 项十类说话风格分析」、更新日志（25/07/10 Telegram 数据源、26/11/03 人生画像与 MCP 助手接入）、Qwen2.5-7B LoRA 约 16GB 显存、LLaMA-Factory 致谢均出自此一手文档。</div></li>
+  <li id="ref-3" class="src"><div class="sh"><span class="idx cross">[3]</span><span class="rt">B+</span><span class="st">行业机构收录</span></div><div class="ti">WeClone（中国信通院人工智能公共服务平台「鲸智社区」收录页）</div><div class="mt"><b>来源：</b>aihub.caict.ac.cn　<b>快照时点：</b>2025-06-03（更新时间标注）<br><a href="https://aihub.caict.ac.cn/codes/jingzhi/WeClone" target="_blank" rel="noopener">https://aihub.caict.ac.cn/codes/jingzhi/WeClone</a></div><div class="note">事实核查：全文回溯完成。「WeClone 是一个开源项目，它通过微信聊天记录和语音消息来微调大语言模型（LLM），并结合声音克隆技术，为用户提供个性化的数字分身」、核心功能四条（全链路方案/微信记录微调/绑定微信、QQ、Telegram、企微、飞书机器人/隐私信息过滤与本地化部署）、PyWxDump 导出与隐私过滤细节、Qwen2.5-7B LoRA 16GB 显存均为该快照镜像的历史版 README 口径；收录行为本身佐证项目的行业认可度。</div></li>
+  <li id="ref-4" class="src"><div class="sh"><span class="idx partial">[4]</span><span class="rt">C</span><span class="st">行业资讯站</span></div><div class="ti">WeClone – 开源AI数字分身一站式解决方案（Prompt 语宙）</div><div class="mt"><b>来源：</b>paooo.com　<b>页面更新：</b>2026-06-07<br><a href="https://paooo.com/aigc-news/18776/" target="_blank" rel="noopener">https://paooo.com/aigc-news/18776/</a></div><div class="note">事实核查：全文回溯完成。「支持微信语音 + Spark-TTS 语音克隆」、绑定微信/QQ/Telegram 机器人、LoRA 微调与隐私保护描述与 [3] 交叉一致；「数字永生」「情感陪伴」等应用场景为该页归纳口径，非官方功能承诺，按 partial 处理。</div></li>
+  <li id="ref-5" class="src"><div class="sh"><span class="idx partial">[5]</span><span class="rt">C</span><span class="st">英文技术分析</span></div><div class="ti">WeClone: Fine-Tune an LLM on Your Chat History and Build an AI Digital Twin（Menon Lab）</div><div class="mt"><b>来源：</b>blog.themenonlab.com　<b>发布日期：</b>2026-04-13<br><a href="https://blog.themenonlab.com/blog/weclone-ai-digital-twin-from-chat-history" target="_blank" rel="noopener">https://blog.themenonlab.com/blog/weclone-ai-digital-twin-from-chat-history</a></div><div class="note">事实核查：全文回溯完成。「16,400 GitHub stars」（2026-04-13 时点）、「端到端管线：导出（Telegram/微信/Discord）→ 清洗过滤 → LoRA 微调开源模型 → 部署可对话机器人」、「模型学的是你实际说过的话，而不是对你说话风格的描述」的定位概括、默认模型 Qwen2.5-VL-7B 口径均出自此稿；星标为第三方快照，按 partial 处理。</div></li>
+  </ul>
+  <div class="ref-summary">
+    <b>事实核查小结</b>：共 5 条信源，实质独立 5 个；已核验 2 条（[1][2]）、多源印证 1 条（[3]）、部分映证 2 条（[4][5]）。评级：A 级 1、A- 级 1、B+ 级 1、C 级 2。GitHub 星标、fork、创建日期、贡献者结构、许可均为 2026-12-01 API 一手实测。项目存在两代口径（2025 微信+声音克隆 / 2026 人生画像+多平台），已在正文并列存档；营收、开发者身份、运营指标为公开信息留白，未做任何推测性补写。捌节隐私合规边界全部标注「分析判断」。核验失败 URL：无。
+  </div>
+</section>
+
+</div>
+
+<section id="related">
+  <div class="sec-head"><div class="badge">◎</div><h3>相关案例</h3><span class="en">RELATED CASES</span></div>
+  <div class="two">
+    <a class="card" href="../../report/chatgpt-on-wechat/" style="text-decoration:none;color:inherit;display:block">
+      <div class="ct">chatgpt-on-wechat + LinkAI</div>
+      <div class="cm">查雨捷（zhayujie） · 通用 IM 机器人框架（现名 CowAgent）</div>
+    </a>
+    <a class="card" href="../../report/gpt-sovits/" style="text-decoration:none;color:inherit;display:block">
+      <div class="ct">GPT-SoVITS</div>
+      <div class="cm">少样本语音克隆方向对照</div>
+    </a>
+    <a class="card" href="../../report/hivision-idphotos/" style="text-decoration:none;color:inherit;display:block">
+      <div class="ct">HivisionIDPhotos</div>
+      <div class="cm">林泽毅 · 个人数据自部署赛道的另一样本</div>
+    </a>
+    <a class="card" href="../../report/chatnio/" style="text-decoration:none;color:inherit;display:block">
+      <div class="ct">ChatNio</div>
+      <div class="cm">zmh · 开源 → 七位数并购退出的对照路径</div>
+    </a>
+  </div>
+</section>
+
+<footer><a href="../../about/">关于本站</a> · <a href="../../updates/">近期动态</a> · <a href="../../push-status/">收录进度</a> · <a href="../../contact/">联系我们</a> · <a href="../../privacy/">隐私政策</a><br>
+  <div class="fin">— 本报告为公开资料整理型案例研究，全部结论标注信源与核验等级 —</div>
+  <a href="../../index.html" style="color:#2980b9">← 返回「国内 AI 一人公司案例墙」</a><br>
+  数据检索截止：2026-11 · GitHub 星标为 2026-12-01 实测时点值会随时间变动，<b>本报告不构成投资建议</b>。引用请以信源链接的原始内容为准。
+</footer>
+
+</body>
+</html>

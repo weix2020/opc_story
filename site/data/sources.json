@@ -1,28 +1,28 @@
 {
   "meta": {
     "description": "OPC Story 信源台账：每条信源的可回溯元数据与正文引用句，生成自各报告「资料来源」区块。",
-    "total_cases": 110,
-    "total_sources": 1247,
-    "unique_urls": 1133,
-    "unique_domains": 495,
+    "total_cases": 120,
+    "total_sources": 1293,
+    "unique_urls": 1175,
+    "unique_domains": 511,
     "by_level": {
-      "cross": 568,
-      "partial": 394,
-      "verified": 285
+      "cross": 582,
+      "partial": 412,
+      "verified": 299
     },
     "without_url": 4,
-    "without_date": 402,
+    "without_date": 417,
     "without_claims": 39,
     "archive_checked": 0,
     "archive_hits": 0,
     "top_domains": [
       {
         "domain": "github.com",
-        "count": 61
+        "count": 65
       },
       {
         "domain": "m.toutiao.com",
-        "count": 50
+        "count": 55
       },
       {
         "domain": "m.36kr.com",
@@ -30,11 +30,11 @@
       },
       {
         "domain": "api.github.com",
-        "count": 33
+        "count": 37
       },
       {
         "domain": "finance.sina.com.cn",
-        "count": 31
+        "count": 34
       },
       {
         "domain": "36kr.com",
@@ -54,10 +54,14 @@
       },
       {
         "domain": "xinhuanet.com",
-        "count": 15
+        "count": 16
       },
       {
         "domain": "m.thepaper.cn",
+        "count": 15
+      },
+      {
+        "domain": "news.cn",
         "count": 14
       },
       {
@@ -70,10 +74,6 @@
       },
       {
         "domain": "paper.people.com.cn",
-        "count": 13
-      },
-      {
-        "domain": "news.cn",
         "count": 13
       }
     ],
@@ -508,6 +508,150 @@
           "claims": [
             "团队明确表示“海外市场付费意愿比国内高很多”，并称已通过 PUA 识别功能在英国实现盈利 。",
             "—— 王诗琪，中国经营报（2026-04-20）， 肆 产品与商业模式 Product & Business 维度 事实与分析 信源 产品形态 国内为独立 APP“啾儿啾儿”；海外版 Snowie AI 以关系型 AI 形态嵌入 WhatsApp、Telegram，同时提供网页版，跨平台同步 核心能力 转发聊天记录 → 分析情绪模式、混合信号与对话真实含义；长期追踪关系健康度；…"
+          ],
+          "cited": true
+        }
+      ]
+    },
+    {
+      "slug": "gaoming",
+      "name": "高明 AI 数字人视频（重庆万模弘智）",
+      "founder": "高明（化名）",
+      "track": "内容创作",
+      "report_url": "https://opc-story.top/report/gaoming/",
+      "source_count": 4,
+      "sources_hash": "3c3d9d71a66c0a6c",
+      "sources": [
+        {
+          "ref": 1,
+          "level": "cross",
+          "rating": "A",
+          "type": "中央媒体",
+          "title": "中国经济看“新”丨微光成炬，一人公司拔节生长",
+          "publisher": "新华网（新华社电，记者高亢、胡洁菲、吴慧珺）",
+          "date": "2026-11-05",
+          "date_iso": "2026-11-05",
+          "url": "http://www.xinhuanet.com.cn/fortune/20261105/c23cf6c3e42841f99ae446c380591f13/c.html",
+          "domain": "xinhuanet.com.cn",
+          "note": "事实核查：大厂 16 年、年近五十、2025 年职业迷茫、2026-05 创办公司入驻重庆相互链接 AI+OPC 社区、社区引入 4 家链主企业拆单（数万元到十余万元）、平台承接 AI 数字人视频生成与数据复盘模块等 4 个项目约 30 万元、成立几个月营收突破 60 万元均出自此稿；原文已抓取核验。同稿另有姚振国（上海）、霍鹏波（雄安）、张天俊（合肥）案例，站内姚振国报告（yao-zhenguo）与本报告为同稿姐妹篇。",
+          "claims": [
+            "壹 案例档案 Case Profile 高明的故事同时出现在两篇报道里：新华社「中国经济看『新』」系列开篇稿《微光成炬，一人公司拔节生长》（2026-11-05），以及更早两个月、重庆日报的蹲点报道《一线蹲点｜「一人公司」靠什么站稳脚跟》（2026-09-11） 。",
+            "2026 年 5 月，他注册成立重庆万模弘智科技有限公司，入驻重庆相互链接 AI+OPC 社区，承接 AI 数字人视频生成、数据复盘模块等开发订单 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 2,
+          "level": "cross",
+          "rating": "A-",
+          "type": "地方党报",
+          "title": "一线蹲点｜“一人公司”靠什么站稳脚跟",
+          "publisher": "重庆日报（新华网重庆频道转载页）",
+          "date": "2026-09-11",
+          "date_iso": "2026-09-11",
+          "url": "http://www.cq.xinhuanet.com/20260911/55f6cb5ecc274ef9afd1f9515892388f/c.html",
+          "domain": "cq.xinhuanet.com",
+          "note": "事实核查：独立蹲点采访，早于新华社通稿近两个月。公司注册名（重庆万模弘智科技有限公司，2026-05）、「高明（化名）」标注、技术员→商务拓展经理履历、2022 离职赴南京三年、2025 因家庭原因回渝、6 月智能文书板块 15 万元、7 月物料识别模块 10 万元、「AI 数字人视频生成系统」「AI 数据复盘与内容优化闭环模块」项目名、平台 4 项目约 30 万元、成立 4 个多月营收突破 60 万元、社区 91 家主体存活率 100% 均出自此稿；与 [1] 的重叠数字完全一致。",
+          "claims": [
+            "壹 案例档案 Case Profile 高明的故事同时出现在两篇报道里：新华社「中国经济看『新』」系列开篇稿《微光成炬，一人公司拔节生长》（2026-11-05），以及更早两个月、重庆日报的蹲点报道《一线蹲点｜「一人公司」靠什么站稳脚跟》（2026-09-11） 。",
+            "2026 年 5 月，他注册成立重庆万模弘智科技有限公司，入驻重庆相互链接 AI+OPC 社区，承接 AI 数字人视频生成、数据复盘模块等开发订单 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 3,
+          "level": "partial",
+          "rating": "B+",
+          "type": "央媒转载",
+          "title": "微光成炬，一人公司拔节生长（同稿转载）",
+          "publisher": "光明网",
+          "date": "2026-11-06",
+          "date_iso": "2026-11-06",
+          "url": "https://politics.gmw.cn/2026-11/06/content_39088432.htm",
+          "domain": "politics.gmw.cn",
+          "note": "事实核查：与 [1] 为同一篇新华社通稿的全文转载，非独立采访，不产生新增事实；仅用于证明通稿的权威传播链。",
+          "claims": [
+            "2026-11-05 ~ 06 新华社通稿全国传播 「中国经济看『新』」开篇稿复述同组数字（4 个项目约 30 万元、营收 60 万元+）；次日光明网、湖南省工信厅分别全文转载 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 4,
+          "level": "partial",
+          "rating": "B",
+          "type": "政务转载",
+          "title": "微光成炬，一人公司拔节生长（同稿转载）",
+          "publisher": "湖南省工业和信息化厅",
+          "date": "2026-11-06",
+          "date_iso": "2026-11-06",
+          "url": "https://gxt.hunan.gov.cn/gxt/xxgk_71033/gzdt/rdjj/202611/t20261106_34096442.html",
+          "domain": "gxt.hunan.gov.cn",
+          "note": "事实核查：与 [1] 为同一篇新华社通稿的政务渠道转载，非独立采访，不产生新增事实。",
+          "claims": [
+            "2026-11-05 ~ 06 新华社通稿全国传播 「中国经济看『新』」开篇稿复述同组数字（4 个项目约 30 万元、营收 60 万元+）；次日光明网、湖南省工信厅分别全文转载 。"
+          ],
+          "cited": true
+        }
+      ]
+    },
+    {
+      "slug": "yao-zhenguo",
+      "name": "姚振国 AI 业财一体化",
+      "founder": "姚振国（深耕财务十年、转型数据分析师）",
+      "track": "垂直应用",
+      "report_url": "https://opc-story.top/report/yao-zhenguo/",
+      "source_count": 3,
+      "sources_hash": "ef3644e074b2e03d",
+      "sources": [
+        {
+          "ref": 1,
+          "level": "cross",
+          "rating": "A",
+          "type": "中央媒体",
+          "title": "中国经济看“新”丨微光成炬，一人公司拔节生长",
+          "publisher": "新华网（新华社电，记者高亢、胡洁菲、吴慧珺）",
+          "date": "2026-11-05",
+          "date_iso": "2026-11-05",
+          "url": "http://www.xinhuanet.com.cn/fortune/20261105/c23cf6c3e42841f99ae446c380591f13/c.html",
+          "domain": "xinhuanet.com.cn",
+          "note": "事实核查：深耕财务十年、转型数据分析师、2025 下半年入驻上海零界魔方 OPC 社区、大模型+智能体自动化记账/对账/报税、5 小时压缩到 15 分钟、服务超 100 家中小微企业客户、客单价几千到几万、「帮行业趟路」引语、AI 幻觉与数据深度结合难题均出自此稿；原文已抓取核验。同稿另有霍鹏波（雄安）、高明（重庆，几个月营收突破 60 万元）案例，本报告仅作同稿对照引用。",
+          "claims": [
+            "壹 案例档案 Case Profile 姚振国的故事出自新华社「中国经济看『新』」系列开篇报道《微光成炬，一人公司拔节生长》：早上九点，刚接完贸易企业的咨询电话，他把各项任务布置给 AI 数字员工，便到小会议室向来访客户介绍如何将企业传统财务流程嵌入「AI 驱动业财一体化」数字化系统 。",
+            "他深耕财务十年、后转型数据分析师，看准中小微企业在财务方面的痛点，2025 年下半年入驻上海零界魔方 OPC 社区开始创业，运用大模型和智能体技术，帮企业把记账、对账、报税等繁琐的财务流程自动化 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 2,
+          "level": "partial",
+          "rating": "B+",
+          "type": "央媒转载",
+          "title": "微光成炬，一人公司拔节生长（同稿转载）",
+          "publisher": "光明网",
+          "date": "2026-11-06",
+          "date_iso": "2026-11-06",
+          "url": "https://politics.gmw.cn/2026-11/06/content_39088432.htm",
+          "domain": "politics.gmw.cn",
+          "note": "事实核查：与 [1] 为同一篇新华社通稿的全文转载，非独立采访，不产生新增事实；仅用于证明通稿的权威传播链。",
+          "claims": [
+            "2026-11-05 新华社报道：100 家客户、5 小时 → 15 分钟 「中国经济看『新』」开篇稿披露：AI 系统能将传统财务团队需要 5 小时的做账流程压缩到 15 分钟，已服务超 100 家中小微企业客户，客单价几千到几万不等 ；次日光明网、湖南省工信厅分别转载 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 3,
+          "level": "partial",
+          "rating": "B",
+          "type": "政务转载",
+          "title": "微光成炬，一人公司拔节生长（同稿转载）",
+          "publisher": "湖南省工业和信息化厅",
+          "date": "2026-11-06",
+          "date_iso": "2026-11-06",
+          "url": "https://gxt.hunan.gov.cn/gxt/xxgk_71033/gzdt/rdjj/202611/t20261106_34096442.html",
+          "domain": "gxt.hunan.gov.cn",
+          "note": "事实核查：与 [1] 为同一篇新华社通稿的政务渠道转载，非独立采访，不产生新增事实。",
+          "claims": [
+            "2026-11-05 新华社报道：100 家客户、5 小时 → 15 分钟 「中国经济看『新』」开篇稿披露：AI 系统能将传统财务团队需要 5 小时的做账流程压缩到 15 分钟，已服务超 100 家中小微企业客户，客单价几千到几万不等 ；次日光明网、湖南省工信厅分别转载 。"
           ],
           "cited": true
         }
@@ -1163,6 +1307,89 @@
           "claims": [
             "合规风险集中于真人名人形象维度：① 肖像权/名誉权边界 ——AI 生成真人名人唱跳画面处于深合成敏感地带，2026 年行业性 AI 肖像/声纹维权潮已起、中广联演员委员会等机构公开发声 ；② AI 生成内容标识 ——平台规则与监管趋势均要求 AI 内容显式标识（其视频的标识状态未在本报告信源中直接观测）；③ 截至 2026-11-15，未检索到针对该账号内容的下架、诉讼或平台处…",
             "捌 争议与不确定性 Open Questions ⚠️ 三处留白与两处口径注记（截至 2026-11-15 检索） ① 总年收入未披露，「贴线盈利」仅为单条口径；② 除代表作外，转型后系列其他视频的表现未披露，爆款可持续性未验证；③ 独立原创报道仅 36氪木禾商业财经 1 家（36kr 账号），新浪/虎嗅为同文转"
+          ],
+          "cited": true
+        }
+      ]
+    },
+    {
+      "slug": "aiwok-wedding",
+      "name": "AI 婚庆设计 · AIWOK",
+      "founder": "埃及（化名，本名范佳琪，96 年生）",
+      "track": "垂直应用",
+      "report_url": "https://opc-story.top/report/aiwok-wedding/",
+      "source_count": 4,
+      "sources_hash": "fd905908a4f0a9f3",
+      "sources": [
+        {
+          "ref": 1,
+          "level": "cross",
+          "rating": "B+",
+          "type": "地方媒体（区融媒转载链）",
+          "title": "客户遍布全国各地！浙江95后姑娘，靠AI年入200万元",
+          "publisher": "绍兴网（内容来源：天天看余杭）",
+          "date": "2026-10-04 19:03",
+          "date_iso": "2026-10-04",
+          "url": "http://www.shaoxing.com.cn/p/3468678.html",
+          "domain": "shaoxing.com.cn",
+          "note": "事实核查：良渚新城数栖湾创业、本名范佳琪与入行缘起、高端定制方案 3–7 天压缩至 1.5 小时、AI 培训一年营收 200 多万元、2024-09 厦门 20 万元宗祠大棚婚礼案例、泡雕 500–1500 元/2–3 天 → 2 分钟/约 2 元、2025-09-06 行业展会与 2025-12 首场商业培训（已办第七期）、10 万元以内小型婚礼十几分钟、百万级婚礼 3–4 天、2026-08-02 AIWOK 上线且 16 天会员复购盈利收入破万元、「落不落地，取决于人的经验」引语均出自此稿。",
+          "claims": [
+            "壹 案例档案 Case Profile 埃及（化名，本名范佳琪，96 年生），大学读电子商务，因电视剧《请回答 1988》里宝拉的婚礼入行婚庆，一做 8 年多：从大型婚庆公司设计师做到独立策划师，见过百万级豪华婚礼，也落地过乡村大棚婚礼 。",
+            "两条收入曲线 一是婚庆设计服务本行的效率生意（高端定制方案 3–7 天 → 1.5 小时）；二是 AI 培训生意——「光靠 AI 培训这一项，她一年就做到了 200 多万元营收」，收入核心是教同行用 AI 而非亲手做方案 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 2,
+          "level": "verified",
+          "rating": "B+",
+          "type": "省级媒体一手采访",
+          "title": "最快30分钟生成效果图 95后设计师用AI重构婚礼设计",
+          "publisher": "浙江在线",
+          "date": "2026-10-10 20:29",
+          "date_iso": "2026-10-10",
+          "url": "http://zjnews.zjol.com.cn/yc/qmt/202610/t20261010_31958351.shtml",
+          "domain": "zjnews.zjol.com.cn",
+          "note": "事实核查：婚庆行业 8 年多、效果图 30 分钟–1 小时、2023 年经小红书接触 Midjourney、2024 年约 8 款 AI 工具（豆包、即梦、Notta、ChatGPT 等）与「月 4–5 场、单场 20 万+、全部一人扛」、2026-04 广州首场全 AI 输出案例、AIWOK 拆解结构/氛围/材质的设计逻辑、三条产品线（画布/小程序/B 端服务）、上海商业活动案例、「AI 是放大器」与培训红利年底见顶判断均出自此稿；与 [1] 为两次独立采访。",
+          "claims": [
+            "壹 案例档案 Case Profile 埃及（化名，本名范佳琪，96 年生），大学读电子商务，因电视剧《请回答 1988》里宝拉的婚礼入行婚庆，一做 8 年多：从大型婚庆公司设计师做到独立策划师，见过百万级豪华婚礼，也落地过乡村大棚婚礼 。",
+            "如今在杭州余杭良渚新城数栖湾创业，已从婚庆公司设计师转型为科技公司创业者，把 AI 引入婚礼设计全流程 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 3,
+          "level": "partial",
+          "rating": "B",
+          "type": "媒体头条转载",
+          "title": "95后姑娘做AI婚庆，年入200万元！最快15分钟出方案，客户遍布全国各地",
+          "publisher": "潮新闻（头条号转载）",
+          "date": "2026-10（转载页未标确切日）",
+          "date_iso": "2026-10",
+          "url": "http://m.toutiao.com/group/7694518266852590090/",
+          "domain": "m.toutiao.com",
+          "note": "事实核查：「仅靠AI婚庆培训……营收突破200万元」「百万级别婚庆定制方案从一个月工期压缩到了3-4天」与 [1] 同源印证；标题「最快15分钟出方案」为「十几分钟」的简写口径。头条页为 JS 动态页，本文以搜索快照核对标题与要点。",
+          "claims": [
+            "2026-10 媒体集中报道 绍兴网（10-04）、浙江在线（10-10）相继报道；潮新闻、大河报头条转载，「靠 AI 年入 200 万元」话题出圈 。",
+            "伍 数据表现 Metrics 指标 数值 时点 / 口径 信源 高端定制方案交付 3–7 天 → 1.5 小时 2026-10 报道，AI 工作流口径 效果图生成 30 分钟–1 小时 2026-10 浙江在线一手采访（标题口径「最快30分钟」） 小型婚礼方案生成 十几分钟 10 万元以内小型婚礼；潮新闻标题口径为「最快15分钟出方案」 百万级婚礼方案 一个月 → 3–4 天 …"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 4,
+          "level": "partial",
+          "rating": "B",
+          "type": "省级媒体头条转载",
+          "title": "30岁女子靠AI婚庆培训年入200万，教同行用AI成主要收入",
+          "publisher": "大河报（头条号转载）",
+          "date": "2026-11（转载页未标确切日）",
+          "date_iso": "2026-11",
+          "url": "http://m.toutiao.com/group/7692638195696730650/",
+          "domain": "m.toutiao.com",
+          "note": "事实核查：标题即点明「AI婚庆培训年入200万」「教同行用AI成主要收入」，并含范佳琪 96 年杭州余杭良渚数栖湾创业、小型婚礼十几分钟、百万级 3–4 天、泡雕 500–1500 元 → 2 分钟约 2 元等与 [1] 一致的表述；用于「200 万为培训单项口径」的交叉确认。",
+          "claims": [
+            "两条收入曲线 一是婚庆设计服务本行的效率生意（高端定制方案 3–7 天 → 1.5 小时）；二是 AI 培训生意——「光靠 AI 培训这一项，她一年就做到了 200 多万元营收」，收入核心是教同行用 AI 而非亲手做方案 。",
+            "2026-10 媒体集中报道 绍兴网（10-04）、浙江在线（10-10）相继报道；潮新闻、大河报头条转载，「靠 AI 年入 200 万元」话题出圈 。"
           ],
           "cited": true
         }
@@ -2324,6 +2551,107 @@
       ]
     },
     {
+      "slug": "wosheng-vocu",
+      "name": "烁谷科技「悟声 VOCU」",
+      "founder": "谢伟铎（2002 年生）",
+      "track": "垂直应用",
+      "report_url": "https://opc-story.top/report/wosheng-vocu/",
+      "source_count": 5,
+      "sources_hash": "48514b4e5e48b998",
+      "sources": [
+        {
+          "ref": 1,
+          "level": "cross",
+          "rating": "A",
+          "type": "中央媒体",
+          "title": "中国：OPC潮起，AI重构创业生态",
+          "publisher": "《环球》杂志（新华社主管主办，记者胡艳芬）",
+          "date": "2026-08-31",
+          "date_iso": "2026-08-31",
+          "url": "http://www.xinhuanet.com/globe/20260831/89d03f0573a148f79943fc444cdaad2f/c.html",
+          "domain": "xinhuanet.com",
+          "note": "事实核查：24 岁、三四人小团队、自研「悟声VOCU」、登顶 Hugging Face 全球语音合成榜单榜首、天使轮估值 2 亿元、琶洲模方获算力/产业对接/办公空间扶持、校园孵化型定位均出自此稿；原文已抓取核验。",
+          "claims": [
+            "壹 案例档案 Case Profile 烁谷科技是一家典型的「AI 原生 OPC」：《环球》杂志将其列为校园孵化型创业者代表——24 岁的谢伟铎带领三四人小团队创办公司，自研「悟声 VOCU」语音大模型，登顶 Hugging Face 全球语音合成榜单榜首，天使轮估值达 2 亿元，被称为国内 AI 原生 OPC 的标杆案例 。",
+            "公司扎根广州琶洲「琶洲模方」大模型孵化平台（广州首个大模型孵化空间「清智孵化器·琶洲模方」），获得算力、产业对接、办公空间全方位扶持 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 2,
+          "level": "cross",
+          "rating": "A-",
+          "type": "区域主流媒体人物专访",
+          "title": "这个广东“00后” 如何将AI语音模型做到全球第一？",
+          "publisher": "羊城晚报/金羊网（记者黎秋玲，新浪财经转载）",
+          "date": "2026-05-07",
+          "date_iso": "2026-05-07",
+          "url": "https://finance.sina.com.cn/jjxw/2026-05-07/doc-inhwzmmt5316936.shtml",
+          "domain": "finance.sina.com.cn",
+          "note": "事实核查：TTS Arena 数万名用户盲测登顶、Inworld/ElevenLabs/阿里/MiniMax 同榜、3 秒克隆相似度超 95%、成本 1/1000～1/10000、上线 3 个月用户破百万、访问量千万级、算法备案、水印鉴伪、木几萌起点、2023 秋正式版本、2024-06 休学回国、奇绩创坛、数亿元估值与盈利之路、成长经历均出自此稿；原文已抓取核验。",
+          "claims": [
+            "公司扎根广州琶洲「琶洲模方」大模型孵化平台（广州首个大模型孵化空间「清智孵化器·琶洲模方」），获得算力、产业对接、办公空间全方位扶持 。",
+            "童年经历高度「自学驱动」：3 岁接触电脑，7 岁淘宝开店帮人修电脑，小学四年级自研智能家居 APP 获高中组比赛全国第三，12 岁搭《我的世界》服务器赚了十几万元，14 岁创作的生日单曲播放量突破 3000 万 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 3,
+          "level": "cross",
+          "rating": "A-",
+          "type": "区域主流媒体报道",
+          "title": "力压美英独角兽，广东AI语音模型Vocu V3夺全球榜首",
+          "publisher": "南方都市报（头条转载）",
+          "date": "2026-05",
+          "date_iso": "2026-05",
+          "url": "http://m.toutiao.com/group/7585420433265033728/",
+          "domain": "m.toutiao.com",
+          "note": "事实核查：Vocu V3（海外版，国内版名为悟声）命名区分与「凭语音质量、情感表现力位列语音评测榜第一，超越 Inworld、ElevenLabs」的表述出自此稿；转载页仅经搜索摘要核验、原文空返回，本报告刻意降低该源信息密度，正文细节以 [2][4] 为主。",
+          "claims": [
+            "模型以「悟声」为国内名、Vocu（V3）为海外版名 。",
+            "「超级个体」，广东发布《思想耀岭南》对话（2026-08-16）， 肆 产品与商业模式 Product & Business 产品 / 能力 形态与指标 商业化与节点 信源 悟声 VOCU（Vocu V3） 语音合成大模型；3 秒样本瞬时克隆音色（95% / 99.5% 双口径）；演绎哭、笑、歌唱等情感表达；海外版名 Vocu、国内版名悟声 2025 年登顶 TTS Arena…"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 4,
+          "level": "cross",
+          "rating": "A-",
+          "type": "政务号一手访谈",
+          "title": "这群广州“00后”，造了个世界第一（《思想耀岭南》深度对话）",
+          "publisher": "澎湃号·政务「广东发布」（广东省政府新闻办官方号）",
+          "date": "2026-08-16",
+          "date_iso": "2026-08-16",
+          "url": "https://m.thepaper.cn/newsDetail_forward_33793896",
+          "domain": "m.thepaper.cn",
+          "note": "事实核查：2025 年 Vocu V3 登顶、3 秒克隆相似度 99.5% 以上、上线 3 个月用户破百万、「快才是优势」、按分钟租赁算力、核心团队三四人、「一个人一台电脑挑战全球」引语均出自此稿；原文已抓取核验。",
+          "claims": [
+            "产品与技术 核心能力是「让 AI 说话像人」：深度理解文本喜怒哀乐，精准演绎哭、笑、歌唱；仅需 3 秒声音样本即可瞬时克隆音色（相似度超 95% / 99.5% 以上 双口径）；另自研水印与鉴伪模型做 AI 音频溯源鉴伪，并通过深度合成服务算法备案 ；2026-03 报道披露还自研了「元语文字」大模型 。",
+            "团队与组织 「烁谷科技团队仅由三四名核心成员组成」 ；创始人称「传统要打造全球顶尖产品可能需要上百人研发团队，但 AI 时代可以按分钟租赁算力、把复杂开发交给各种 AI 模型协助完成」 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 5,
+          "level": "partial",
+          "rating": "B+",
+          "type": "区域主流媒体专访",
+          "title": "揭秘最强春招里的超级个体：烁谷科技凭啥霸榜全球AI语音",
+          "publisher": "南方都市报（头条转载，与 [3] 同媒体）",
+          "date": "2026-03-16",
+          "date_iso": "2026-03-16",
+          "url": "http://m.toutiao.com/group/7618051293998809635/",
+          "domain": "m.toutiao.com",
+          "note": "事实核查：「连续霸榜 3 个多月」（倒推约 2025 年末开始霸榜，本报告标注为分析判断）与自研「元语文字」大模型出自此稿；转载页仅经搜索摘要核验，未逐句核对原文，按 partial 级引用。",
+          "claims": [
+            "产品与技术 核心能力是「让 AI 说话像人」：深度理解文本喜怒哀乐，精准演绎哭、笑、歌唱；仅需 3 秒声音样本即可瞬时克隆音色（相似度超 95% / 99.5% 以上 双口径）；另自研水印与鉴伪模型做 AI 音频溯源鉴伪，并通过深度合成服务算法备案 ；2026-03 报道披露还自研了「元语文字」大模型 。",
+            "2025 年 Vocu V3 登顶 HuggingFace TTS Arena 世界第一 数万名全球用户盲测投票登顶，排在其后的有美国 Inworld、英国 ElevenLabs 及阿里、MiniMax 同类产品 ；南都 2026-03 专访称「至今连续霸榜 3 个多月」，倒推约 2025 年末前后开始霸榜（分析判断） 。"
+          ],
+          "cited": true
+        }
+      ]
+    },
+    {
       "slug": "tata-pose",
       "name": "TATA·Pose 助手（AI 拍照姿势小程序）",
       "founder": "塔塔（95 后前 UI 设计师、全职宝妈）",
@@ -2437,6 +2765,143 @@
           "claims": [
             "信源： 贰 来龙去脉 · 时间线 Timeline 前史（95 后） UI 设计师 → 全职宝妈 → 自媒体博主 本职为 UI 设计；生育后职业中断转入全职带娃，同期经营自媒体账号——三段身份为后来的「产品审美 + 碎片时间 + 自带分发渠道」埋下伏笔。",
             "叁 创业路径复盘 Key Turns 转折一：职业中断不是审美中断——UI 设计功底成为产品底座 生育带来的职业空窗，在本案中并未清空她的职业资产：UI 设计训练出的界面、交互与视觉判断力，直接迁移到「拍照姿势引导」这一强视觉、强交互的产品形态上。"
+          ],
+          "cited": true
+        }
+      ]
+    },
+    {
+      "slug": "lu-guozong",
+      "name": "卢国宗 AI 内容创作工作室",
+      "founder": "卢国宗（28 岁）",
+      "track": "内容创作",
+      "report_url": "https://opc-story.top/report/lu-guozong/",
+      "source_count": 7,
+      "sources_hash": "65326ba9b0df0332",
+      "sources": [
+        {
+          "ref": 1,
+          "level": "verified",
+          "rating": "A",
+          "type": "中央媒体",
+          "title": "你好，AI新职业：AI内容创作者，光影世界的“造梦者”",
+          "publisher": "新华网（新华社电）",
+          "date": "2026-04-03",
+          "date_iso": "2026-04-03",
+          "url": "https://www.news.cn/20260403/3153a52998034639a260384c9354b3c5/c.html",
+          "domain": "news.cn",
+          "note": "事实核查：一人一机一工作流的工作室样态、AI 包揽画面生成/素材剪辑/视觉渲染、首部 AI 短片源于梦境（蝴蝶飞越上海）并引发广泛关注、此后大量创作 AI 宣传片与短剧并分享实操经验、「AI 是生产力工具，更是我并肩作战的伙伴」引语均出自此稿。",
+          "claims": [
+            "新华社 2026-04 报道其工作室样态：一台电脑、一套 AI 工作流平台，便构成一个「影视制片厂」，AI 身兼数职包揽画面生成、素材剪辑、视觉渲染等执行工作 。",
+            "转型初期 首部 AI 短片源于一场梦境 梦里蝴蝶飞越上海的画面点燃创作热情；实景拍摄加后期特效的成本让创意难落地，转而用 AI 生成，作品在互联网上引发广泛关注；此后大量创作 AI 宣传片、短剧 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 2,
+          "level": "cross",
+          "rating": "A-",
+          "type": "电视媒体",
+          "title": "临港“零界魔方”筑巢 引爆超级个体创业潮",
+          "publisher": "看看新闻（新浪财经转载）",
+          "date": "2026-01-17",
+          "date_iso": "2026-01-17",
+          "url": "https://finance.sina.com.cn/jjxw/2026-01-17/doc-inhhrkir4408371.shtml",
+          "domain": "finance.sina.com.cn",
+          "note": "事实核查：上海百制广告有限公司创始人身份、城市宣传短片全网播放量百万级、一人身兼文案策划/导演/剪辑/分镜、档期已排至明年 3 月；另含零界魔方「超级个体」计划发布与 150 多家团队入驻等社区背景。",
+          "claims": [
+            "公司成立于 AI 转型之前，实际经营形态为一人工作室 + AI 工作流，两者不可混同 。",
+            "2026-01-17 城市宣传片供不应求 看看新闻报道：城市宣传短片全网播放量百万级，一人身兼文案策划、导演、剪辑、分镜等多个角色，档期已排至明年 3 月（即 2027-03） 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 3,
+          "level": "verified",
+          "rating": "A-",
+          "type": "科技商业媒体",
+          "title": "那些在AIGC赛道闯荡的年轻人 | 解码新趋势",
+          "publisher": "财联社（东方财富网转载）",
+          "date": "2026-09-11",
+          "date_iso": "2026-09-11",
+          "url": "https://finance.eastmoney.com/a/202609113872317682.html",
+          "domain": "finance.eastmoney.com",
+          "note": "事实核查：五个晚上独力完成、「剧组」只有一人、Gemini 3.1 pro/Image2/Kling 3.0/剪映工作流、Token 成本约 1–2 千元、AI 广告片收费平均 2 万元/分钟、交付周期 3–4 天、南墨尔本短片电影节评委评价、「上百个奖项」自估、年龄 28 岁均出自此稿。",
+          "claims": [
+            "壹 案例档案 Case Profile 卢国宗，28 岁（2026-09 财联社报道时），广西人，来沪从事二维三维包装、摄影剪辑、制片导演七八年，合伙人为上海大学美院状元出身，曾服务哪吒汽车、蔚来、建行、友邦、华莱士等客户 。",
+            "代表作与国际奖项 《Spring In A Bottle》五个晚上独力完成、制作成本约 1–2 千元（Token 调用费） ；从 38 个国家提交的影片中脱颖而出，获纽约全球短片电影节最佳实验片大奖，并在纽约线下展映 ；南墨尔本短片电影节评委称其「跨越了评委们之间的所有文化差异」 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 4,
+          "level": "cross",
+          "rating": "B+",
+          "type": "企业官网转载",
+          "title": "零界魔方：看一个“魔方”如何转动超330个创业梦想",
+          "publisher": "临港集团官网（转载上观新闻，解放日报记者霍璟祎）",
+          "date": "2026-09-11",
+          "date_iso": "2026-09-11",
+          "url": "https://www.shlingang.com/lg1/lingangjituan/xwzx/xwmt/202609/t20260911_36227.shtml",
+          "domain": "shlingang.com",
+          "note": "事实核查：「去年年初砍掉传统影视里所有重资产的部分，只留一台电脑」、全力押注 AI 视频赛道、《Spring in a Bottle》从 38 国提交影片中脱颖而出获纽约全球短片电影节最佳实验片大奖并在纽约线下展映、「这里离上海很远，但离世界很近」引语、国际赛事专项奖励、零界魔方超 330 个项目与近 1000 名创业者均出自此稿。",
+          "claims": [
+            "2025 年转型 AI 影视：砍掉传统影视里所有重资产的部分，只留一台电脑，全力押注 AI 视频赛道，入驻临港零界魔方 。",
+            "代表作与国际奖项 《Spring In A Bottle》五个晚上独力完成、制作成本约 1–2 千元（Token 调用费） ；从 38 个国家提交的影片中脱颖而出，获纽约全球短片电影节最佳实验片大奖，并在纽约线下展映 ；南墨尔本短片电影节评委称其「跨越了评委们之间的所有文化差异」 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 5,
+          "level": "partial",
+          "rating": "B",
+          "type": "人物特稿",
+          "title": "不做NPC，只做OPC的年轻人，后悔了吗？",
+          "publisher": "钛媒体（头条号转载）",
+          "date": "2026-05-25",
+          "date_iso": "2026-05-25",
+          "url": "http://m.toutiao.com/group/7643707381653799487/",
+          "domain": "m.toutiao.com",
+          "note": "事实核查：广西来沪、七八年影视履历、上大美院状元合伙人、服务哪吒汽车/蔚来/建行/友邦/华莱士、2025 年砍掉几十人团队仅留五人、10 分钟短片生成两分钟约 20 万积分折合 1 万多元、算力补贴最高 80%、成本降至传统十分之一、「我不想做大」引语均出自此稿。",
+          "claims": [
+            "壹 案例档案 Case Profile 卢国宗，28 岁（2026-09 财联社报道时），广西人，来沪从事二维三维包装、摄影剪辑、制片导演七八年，合伙人为上海大学美院状元出身，曾服务哪吒汽车、蔚来、建行、友邦、华莱士等客户 。",
+            "2025 年初 砍掉团队与重资产，转型 AI 视频 钛媒体口径：2025 年做出关键决定，砍掉几十人团队、仅留五人，专注 AI 影视制作 ；上观新闻口径：去年年初砍掉传统影视里所有重资产的部分，只留一台电脑，来到零界魔方 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 6,
+          "level": "partial",
+          "rating": "B",
+          "type": "工商数据",
+          "title": "上海百制广告有限公司",
+          "publisher": "启信宝",
+          "date": null,
+          "date_iso": null,
+          "url": "https://m.qixin.com/company/01c0dc9b-a8da-4f1a-b582-5cbffedaba33",
+          "domain": "m.qixin.com",
+          "note": "事实核查：法定代表人卢国宗、注册资本 100 万元、成立日期 2023-11-24、商务服务业经营范围；仅用于法律主体核验，不用于经营数据。",
+          "claims": [
+            "法律主体与经营形态 上海百制广告有限公司，2023-11-24 注册成立、注册资本 100 万元、法定代表人卢国宗，经营范围含广告设计代理、企业形象策划等 。",
+            "贰 来龙去脉 · 时间线 Timeline 2023-11-24 上海百制广告有限公司注册成立 注册资本 100 万元，法定代表人卢国宗，属商务服务业——此时仍是传统广告业务主体 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 7,
+          "level": "cross",
+          "rating": "B+",
+          "type": "政府官网（媒体稿转载）",
+          "title": "奔赴临港，\"一人成军\"舞台广",
+          "publisher": "临港新片区管委会官网",
+          "date": "2026-06 前后（文内提及 6 月 2 日大会启航）",
+          "date_iso": "2026-06",
+          "url": "https://www.lingang.gov.cn/html/website/lg/index/news/Mediafocus/2068946894539784193.html",
+          "domain": "lingang.gov.cn",
+          "note": "事实核查：「作为百制广告的创始人，他跑通了商业化，半年创收超百万元，将在2026上海超级个体（OPC）经济大会上分享经验」「一个人，就是一支队伍」均出自此稿；创收统计周期与口径未详述，按原文表述收录。",
+          "claims": [
+            "2026-06 前后 商业化跑通：半年创收超百万元 临港管委会官网报道：作为百制广告创始人「跑通了商业化，半年创收超百万元」，并将在 2026 上海超级个体（OPC）经济大会上分享经验——「一个人，就是一支队伍」的官方表述 。",
+            "伍 数据表现 Metrics 指标 数值 时点 / 口径 信源 AI 广告片收费 平均 2 万元/分钟 2026-09 财联社报道，创作者报价口径 半年创收 超百万元 2026-06 临港管委会官网报道「跑通了商业化，半年创收超百万元」；周期与统计口径未详述 交付周期 3–4 天 传统广告片少则几个礼拜、多则数月 代表作制作成本 约 1–2 千元 《Spring In A Bo…"
           ],
           "cited": true
         }
@@ -4525,6 +4990,69 @@
           "note": "事实核查：全文回溯完成。仅用于陆·对标表中 Mark印（数命科技）行：文物 IP × AI 卡牌出海、2024 年营收 20 万 → 2025 年破 2 亿 → 2026 年 6 月据报道达 5 亿；团队制创业（非一人公司），数据为「据报道」转述口径，已按 C+ 谨慎标注。",
           "claims": [
             "× AI，面向海外市场；含「8 种文化解读系统」做跨文化转译 营收未披露（企业通稿口径，软文性质，谨慎采信） Mark印（数命科技） 罗弼文 · 团队制（非一人公司） · AI 互动小卡出海 湖北省博物馆文物 IP × AI 对话卡片，面向海外收藏市场 2024 年营收 20 万 → 2025 年破 2 亿 → 2026 年 6 月据报道达 5 亿（媒体报道口径） 把五条案例放…"
+          ],
+          "cited": true
+        }
+      ]
+    },
+    {
+      "slug": "jiyucheng-apps",
+      "name": "季煜橙 50+ 款 App 矩阵",
+      "founder": "季煜橙",
+      "track": "开发者工具",
+      "report_url": "https://opc-story.top/report/jiyucheng-apps/",
+      "source_count": 3,
+      "sources_hash": "57c485e3b4475cc0",
+      "sources": [
+        {
+          "ref": 1,
+          "level": "partial",
+          "rating": "A-",
+          "type": "央媒财经报纸一手采访",
+          "title": "“AI+”时代个体创业观察｜“三笔账”解锁“一人公司”创业密码",
+          "publisher": "经济参考报 · 经济参考网（记者叶健）",
+          "date": "2026-02-02",
+          "date_iso": "2026-02-02",
+          "url": "http://jjckb.xinhuanet.com/20260202/26be98c33a46478cae900164cf6edfce/c.html",
+          "domain": "jjckb.xinhuanet.com",
+          "note": "事实核查：2018 年至今开发超 50 款 App、广告收入+用户付费变现、月收入数千元增至近十万元、两周→3 天引语、自学开发与居家办公自述、开设自媒体账号与第二收入来源计划均出自此稿；原文已抓取核验。该稿为多位创业者的集纳式报道（「三笔账」为行文框架），季煜橙段落位于「创业账」小节。经营数字均为受访者自述口径，记者未附独立佐证。",
+          "claims": [
+            "记者叶健的原文这样描述他：从 2018 年至今，独立开发者季煜橙已开发超过 50 款 App（移动应用），通过 App 的广告收入和用户付费赚钱，由此而来的每月收入从数千元增至近十万元 。",
+            "创业者 季煜橙，独立开发者。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 2,
+          "level": "partial",
+          "rating": "B",
+          "type": "门户转载",
+          "title": "“AI+”时代个体创业观察｜“三笔账”解锁“一人公司”创业密码（同稿转载）",
+          "publisher": "新浪科技",
+          "date": "2026-02-02",
+          "date_iso": "2026-02-02",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-02-02/doc-inhkkquq8138062.shtml",
+          "domain": "finance.sina.com.cn",
+          "note": "事实核查：与 [1] 同日全文转载，非独立采访，不产生新增事实；仅用于证明传播链。",
+          "claims": [
+            "2026-02-02 / 03-09 报道传播链 经济参考网原发；新浪科技当日转载 ；东方财富财富号 2026-03-09 引用 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 3,
+          "level": "partial",
+          "rating": "B",
+          "type": "财经号引用",
+          "title": "“三笔账”解锁“一人公司”创业密码（引用稿）",
+          "publisher": "东方财富财富号",
+          "date": "2026-03-09",
+          "date_iso": "2026-03-09",
+          "url": "https://caifuhao.eastmoney.com/news/20260309175121131236110",
+          "domain": "caifuhao.eastmoney.com",
+          "note": "事实核查：为原报道的引用/摘编，非独立采访，不产生新增事实。",
+          "claims": [
+            "2026-02-02 / 03-09 报道传播链 经济参考网原发；新浪科技当日转载 ；东方财富财富号 2026-03-09 引用 。"
           ],
           "cited": true
         }
@@ -11497,6 +12025,207 @@
       ]
     },
     {
+      "slug": "trend-radar",
+      "name": "TrendRadar 热点雷达",
+      "founder": "sansan0",
+      "track": "开发者工具",
+      "report_url": "https://opc-story.top/report/trend-radar/",
+      "source_count": 5,
+      "sources_hash": "51c247317b86b3c5",
+      "sources": [
+        {
+          "ref": 1,
+          "level": "verified",
+          "rating": "A-",
+          "type": "一手数据（GitHub API）",
+          "title": "GitHub API：sansan0/TrendRadar 仓库元数据、contributors 与 tags",
+          "publisher": "api.github.com",
+          "date": null,
+          "date_iso": null,
+          "url": "https://api.github.com/repos/sansan0/TrendRadar",
+          "domain": "api.github.com",
+          "note": "事实核查：stargazers_count 64,006、forks_count 24,938、created_at 2025-04-28、license GPL-3.0、pushed_at 2026-11-29、最新 tag v6.12.0；contributors 端点实测 sansan0 290 次、第二名 Ryan02I5 3 次。星标数为时点值会随时间变动。",
+          "claims": [
+            "仓库创建于 2025-04-28（GitHub API 实测），约 19 个月获 64,006★，2026-03 曾连续一周位居 GitHub Trending 每日第一 。",
+            "贡献者结构极端集中：290 次提交来自 sansan0 本人，第二名贡献者仅 3 次（2026-12-01 API 实测） 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 2,
+          "level": "verified",
+          "rating": "A",
+          "type": "GitHub 一手（README）",
+          "title": "TrendRadar 仓库 README（main 分支）：功能、部署、赞助商与更新日志",
+          "publisher": "GitHub API readme 端点（raw.githubusercontent.com）",
+          "date": null,
+          "date_iso": null,
+          "url": "https://github.com/sansan0/TrendRadar",
+          "domain": "github.com",
+          "note": "事实核查：全文回溯完成。三类数据源（newsnow API 热榜「默认监控 11 个主流平台」、RSS v4.5+、联网搜索 v6.12+）、关键词高级语法、9 渠道推送与智能分批、MCP v4.2.0、Docker 镜像（wantcat/trendradar）、官网 trendradar.sandev.cc、「赞助商」区块（DeepSider API）、newsnow 善意信任声明、公众号社区交流方式均出自此一手文档。",
+          "claims": [
+            "过滤词、/正则/）与 AI 智能筛选后，由大模型生成深度分析简报，通过微信、飞书、钉钉、Telegram、邮件等 9 个渠道推送到手机 。",
+            "项目 Python 编写，GPL-3.0 开源，Docker 镜像（wantcat/trendradar）分发，官网文档站 trendradar.sandev.cc；支持 GitHub Actions / Docker / 本地 uv 三种部署，GitHub Actions 路线「一键 fork 即用」无需自备服务器 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 3,
+          "level": "verified",
+          "rating": "A-",
+          "type": "项目官网",
+          "title": "TrendRadar 官方网站（中文首页与 FAQ）",
+          "publisher": "trendradar.sandev.cc",
+          "date": null,
+          "date_iso": null,
+          "url": "https://trendradar.sandev.cc/zh/",
+          "domain": "trendradar.sandev.cc",
+          "note": "事实核查：全文回溯完成。「GitHub Trending #1 · 23 天」、星标快照 63,974、Latest v6.12.0、31 个 MCP 工具 + 5 个资源、9 大推送渠道、3 种推送模式、LiteLLM 100+ 模型兼容、timeline.yaml 统一调度、GitHub Actions/Docker/uv 三种部署、FAQ「软件本身开源免费，使用 GPL-3.0 协议」「AI 功能需自配 API Key」均出自此页。",
+          "claims": [
+            "过滤词、/正则/）与 AI 智能筛选后，由大模型生成深度分析简报，通过微信、飞书、钉钉、Telegram、邮件等 9 个渠道推送到手机 。",
+            "项目 Python 编写，GPL-3.0 开源，Docker 镜像（wantcat/trendradar）分发，官网文档站 trendradar.sandev.cc；支持 GitHub Actions / Docker / 本地 uv 三种部署，GitHub Actions 路线「一键 fork 即用」无需自备服务器 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 4,
+          "level": "cross",
+          "rating": "B+",
+          "type": "开发者社区",
+          "title": "GitHub爆火24K Star的开源热点雷达，信息密度时代的降噪神器！（开源星探，腾讯云开发者社区收录）",
+          "publisher": "腾讯云开发者社区",
+          "date": "2026-03-16",
+          "date_iso": "2026-03-16",
+          "url": "https://developer.cloud.tencent.com.cn/article/2639584",
+          "domain": "developer.cloud.tencent.com.cn",
+          "note": "事实核查：全文回溯完成。「24K Star」「连续一周的每日 TOP1 国产项目」「11+ 主流平台热搜实时获取」「X 博文阅读量 19W+」均出自此稿；与 [1] 增长轨迹、[3] 官网 Trending 记录交叉印证。",
+          "claims": [
+            "仓库创建于 2025-04-28（GitHub API 实测），约 19 个月获 64,006★，2026-03 曾连续一周位居 GitHub Trending 每日第一 。",
+            "信源： 成功迹象（时点值） GitHub 64,006★ / 24,938 fork（2026-12-01 API 实测） ；增长轨迹：2025-11-12 第三方评测时 7,876★ → 2026-03-16 腾讯云报道时 24K★ → 2026-12-01 实测 64,006★；官网展示 GitHub Trending 第一累计 23 天 ，腾讯云报道其为「连续一周每日 T…"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 5,
+          "level": "partial",
+          "rating": "B",
+          "type": "第三方评测",
+          "title": "TrendRadar：AI 赋能的热点信息监控分析器（VampireAchao 博客评测）",
+          "publisher": "vampireachao.github.io",
+          "date": "2025-11-12（更新于 2026-02-24）",
+          "date_iso": "2025-11-12",
+          "url": "https://vampireachao.github.io/2025/11/12/TrendRadar/",
+          "domain": "vampireachao.github.io",
+          "note": "事实核查：全文回溯完成。「Star 7876+ / Fork 5313+」「35 个平台热点聚合」「13 种 AI 工具」为 2025-11-12 时点口径，用于补齐增长轨迹起点；该时点值低于后续报道值属正常增长，非口径冲突。",
+          "claims": [
+            "信源： 成功迹象（时点值） GitHub 64,006★ / 24,938 fork（2026-12-01 API 实测） ；增长轨迹：2025-11-12 第三方评测时 7,876★ → 2026-03-16 腾讯云报道时 24K★ → 2026-12-01 实测 64,006★；官网展示 GitHub Trending 第一累计 23 天 ，腾讯云报道其为「连续一周每日 T…",
+            "信源： 在案例墙中的位置 案例库既有工具型案例集中于「对话 / 翻译 / 视频 / 照片」等生产力场景，直接用户多为开发者或创作者。"
+          ],
+          "cited": true
+        }
+      ]
+    },
+    {
+      "slug": "prompt-optimizer",
+      "name": "Prompt Optimizer 提示词优化器",
+      "founder": "linshenkx",
+      "track": "开发者工具",
+      "report_url": "https://opc-story.top/report/prompt-optimizer/",
+      "source_count": 5,
+      "sources_hash": "5294b3ff4e58ed1d",
+      "sources": [
+        {
+          "ref": 1,
+          "level": "verified",
+          "rating": "A-",
+          "type": "一手数据（GitHub API）",
+          "title": "GitHub API：linshenkx/prompt-optimizer 仓库元数据、contributors 与 LICENSE",
+          "publisher": "api.github.com",
+          "date": null,
+          "date_iso": null,
+          "url": "https://api.github.com/repos/linshenkx/prompt-optimizer",
+          "domain": "api.github.com",
+          "note": "事实核查：stargazers_count 42,925、forks_count 4,820、created_at 2025-02-12、license 字段 NOASSERTION；contributors 端点实测 linshenkx 1,065 次、第二名 hexart 66 次；LICENSE 文件实测为 AGPL-3.0 附项目声明（故 API 识别为 Other）。星标数为时点值会随时间变动。",
+          "claims": [
+            "信源： 成功迹象（时点值） GitHub 42,925★ / 4,818 fork（2026-12-01 API 实测） ；第三方评测 2026-10-03 时点 36.2K★ / 4,182 fork，安全扫描「safe」 ；EveryDev.ai 记录最新版本 v2.11.11（2026-10-09）持续迭代 。",
+            "信源： 在案例墙中的位置 案例库的「开发者工具」案例集中于模型路由（claude-code-router）、舆情分析（BettaFish）、信息聚合（TrendRadar）等「围绕模型做基础设施」的方向；本案是第一个直接优化「人与模型对话界面」本身——prompt——的工具，且以「一套代码 × 五种形态」的多端"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 2,
+          "level": "verified",
+          "rating": "A",
+          "type": "GitHub 一手（README）",
+          "title": "prompt-optimizer 仓库 README（main 分支）：功能、五形态、模型接入与 Ko-fi 支持区",
+          "publisher": "GitHub API readme 端点（raw.githubusercontent.com）",
+          "date": null,
+          "date_iso": null,
+          "url": "https://github.com/linshenkx/prompt-optimizer",
+          "domain": "github.com",
+          "note": "事实核查：全文回溯完成。「支持 Web 应用、桌面应用、Chrome 插件、Docker 部署四种使用方式」+ MCP 协议支持（接入 Claude Desktop 等）、Chrome Web Store 插件页与 Docker 镜像 linshen/prompt-optimizer、Ko-fi 支持链接（ko-fi.com/linshenkx）、模型服务商清单（OpenAI/Gemini/DeepSeek/Grok/智谱/SiliconFlow/MiniMax）、Prompt Garden、桌面版 CORS 说明均出自此一手文档。",
+          "claims": [
+            "它支持 system prompt 与 user prompt 两种模式、多轮迭代优化、单结果评分与双结果对比评估，并延伸出文生图/图生图的 prompt 工作流 。",
+            "always200.com（纯前端、数据存浏览器、请求直连用户自配的模型服务商）、桌面应用（GitHub Releases 分发 Win/macOS/Linux）、Chrome 插件（Chrome Web Store 上架）、Docker 镜像（linshen/prompt-optimizer，内置 MCP Server）、MCP 接入 Claude Desktop 等客户端 …"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 3,
+          "level": "cross",
+          "rating": "B",
+          "type": "第三方开发者目录（身份页）",
+          "title": "且炼时光（linshenkx）开发者档案（EveryDev.ai）",
+          "publisher": "everydev.ai",
+          "date": null,
+          "date_iso": null,
+          "url": "https://www.everydev.ai/developers/linshenkx",
+          "domain": "everydev.ai",
+          "note": "事实核查：全文回溯完成。「2020 届毕业生、主攻 Java 大数据开发、偏好独立设计与实现」出自其对作者 About 页的转述；博客格言「韶华未褪，且炼时光」、v2.1.0（2025-01-19）至 v2.11.11（2026-10-09）版本轨迹、「开源多平台提示词工作台」定位、AGPL-3.0 + 自愿捐赠链接（无订阅付费计划）均出自此页；身份信息为第三方转述口径，按 cross 处理。",
+          "claims": [
+            "信源： 开发者 linshenkx，化名「且炼时光」，个人博客格言「韶华未褪，且炼时光」；第三方开发者目录 EveryDev.ai 依据其 About 页核实：2020 届毕业生，主攻 Java 大数据开发（Hadoop/Spark/Flink、Kubernetes、Docker），偏好独立设计与实现 。",
+            "信源： 成功迹象（时点值） GitHub 42,925★ / 4,818 fork（2026-12-01 API 实测） ；第三方评测 2026-10-03 时点 36.2K★ / 4,182 fork，安全扫描「safe」 ；EveryDev.ai 记录最新版本 v2.11.11（2026-10-09）持续迭"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 4,
+          "level": "partial",
+          "rating": "C",
+          "type": "第三方评测",
+          "title": "Prompt Optimizer: Rewrite and Test Prompts for Better AI Output（MrTechKing）",
+          "publisher": "mrtechking.com",
+          "date": "2026-10-03",
+          "date_iso": "2026-10-03",
+          "url": "https://www.mrtechking.com/prompt-optimizer-github/",
+          "domain": "mrtechking.com",
+          "note": "事实核查：全文回溯完成。「Stars: 36.2K、Forks: 4,182」（2026-10-03 时点）、四形态+Docker 内置 MCP Server 描述、自部署默认无登录与预置 Key 可见的安全提示、安全扫描 safe 结论均出自此稿；星标口径为第三方快照，按 partial 处理。",
+          "claims": [
+            "壹 案例档案 Case Profile Prompt Optimizer 是一个开源 AI 提示词优化工具：输入粗糙的 prompt，由模型重写为「更清晰的指令、更明确的结构、补上你忘了写的约束」，再把原版与优化版投喂给同一模型对比输出，用「看得见的提升」替代「凭感觉改」 。",
+            "它支持 system prompt 与 user prompt 两种模式、多轮迭代优化、单结果评分与双结果对比评估，并延伸出文生图/图生图的 prompt 工作流 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 5,
+          "level": "partial",
+          "rating": "C",
+          "type": "厂商商店页",
+          "title": "Prompt Optimizer（提示词优化器）Chrome Web Store 插件页",
+          "publisher": "Chrome Web Store",
+          "date": null,
+          "date_iso": null,
+          "url": "https://chromewebstore.google.com/detail/prompt-optimizer/cakkkhboolfnadechdlgdcnjammejlna",
+          "domain": "chromewebstore.google.com",
+          "note": "事实核查：插件存在性与商店地址经 README「Chrome Users」徽章与正文外链双重指向核验；安装量因商店页直连受限未实测，如实标注。按 partial 处理。",
+          "claims": [
+            "Seek、Grok、智谱、SiliconFlow、MiniMax 及任意 OpenAI 兼容端点（含本地 Ollama）；数据存浏览器、请求直连用户自配服务商——纯客户端架构，无中间服务器 五种形态 在线版（prompt.always200.com）/ 桌面应用（Win/mac/Linux）/ Chrome 插件（Chrome Web Store 上架 ）/ Docker（li…"
+          ],
+          "cited": true
+        }
+      ]
+    },
+    {
       "slug": "raphael-ai",
       "name": "Raphael AI",
       "founder": "刘小排",
@@ -16901,6 +17630,107 @@
       ]
     },
     {
+      "slug": "xiaozhi-esp32",
+      "name": "小智 AI 聊天机器人（xiaozhi-esp32）",
+      "founder": "虾哥",
+      "track": "开发者工具",
+      "report_url": "https://opc-story.top/report/xiaozhi-esp32/",
+      "source_count": 5,
+      "sources_hash": "7311cbd5eac74055",
+      "sources": [
+        {
+          "ref": 1,
+          "level": "verified",
+          "rating": "A-",
+          "type": "一手数据（GitHub API）",
+          "title": "GitHub API：78/xiaozhi-esp32 仓库元数据与 contributors",
+          "publisher": "api.github.com",
+          "date": null,
+          "date_iso": null,
+          "url": "https://api.github.com/repos/78/xiaozhi-esp32",
+          "domain": "api.github.com",
+          "note": "事实核查：stargazers_count 34,071、forks_count 8,243、created_at 2024-08-31、license MIT；contributors 端点实测虾哥（78）561 次、第二名 goodtft 64 次。星标数为时点值会随时间变动。",
+          "claims": [
+            "信源： 成功迹象（时点值） GitHub 34,071★ / 8,243 fork（2026-12-01 API 实测） ；2025-04 极客公园报道：两个月接入设备增长 10 万台、每月翻倍、官方语音盒子仅一千多台，日活 1.5-2 万、月活超 9.4 万、生态内 4 万开发者 ；2026-11 平台方口径：相关产品累计销量破 50 万台、全球开发者与创客超 15 万、累计…",
+            "信源： 在案例墙中的位置 案例库既有案例全部为纯软件方向（工具、客户端、平台）；本案是唯一的 AI 硬件配套软件 样本——软件本身免费开源不直接收费，但生态里跑出了可量化的实体出货数据（语音盒子、DIY 套件、第三方成品），并带动芯片厂商反向适配（思澈、全志、移远） 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 2,
+          "level": "verified",
+          "rating": "A",
+          "type": "GitHub 一手（README）",
+          "title": "xiaozhi-esp32 仓库 README（main 分支）：固件能力、板型矩阵、MCP 用法",
+          "publisher": "GitHub API readme 端点（raw.githubusercontent.com）",
+          "date": null,
+          "date_iso": null,
+          "url": "https://github.com/78/xiaozhi-esp32",
+          "domain": "github.com",
+          "note": "事实核查：全文回溯完成。Qwen/DeepSeek 大模型接入、「当前矩阵包含 171 个发布变体」「支持 138 个板卡目录」「39 种界面语言」、设备端/云端 MCP、ESP32-S3/C3/C5/C6/P4 芯片平台、xiaozhi.me 官方服务器与免费 Qwen 实时模型、「MIT 协议开源，允许任何人免费使用，包括商业用途」均出自此一手文档。",
+          "claims": [
+            "壹 案例档案 Case Profile xiaozhi-esp32（小智 AI）是一个开源 ESP32 AI 语音聊天机器人固件：以语音交互为入口，借助 Qwen / DeepSeek 等大模型实现响应约 300 毫秒级的自然对话（媒体测试口径），并通过 MCP 协议实现「设备端控制外设 + 云端扩展能力」的双向智能 。",
+            "固件以 MIT 协议开源、明确允许商用 ，项目在 GitHub 创建于 2024-08-31（API 实测），2025 年 2 月起经短视频病毒式传播引爆，成为「AI 硬件」赛道现象级项目 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 3,
+          "level": "verified",
+          "rating": "A",
+          "type": "科技媒体",
+          "title": "2个月10万台，增速300%，“AI硬件”闯出一匹黑马（极客公园，凤凰网科技转载）",
+          "publisher": "凤凰网科技（原发极客公园，作者苏子华）",
+          "date": "2025-04-08",
+          "date_iso": "2025-04-08",
+          "url": "https://tech.ifeng.com/c/8iNtipsXarA",
+          "domain": "tech.ifeng.com",
+          "note": "事实核查：全文回溯完成。黄冠（网名虾哥）与十方融海背景、Emotional Model 由来、产品负责人凯峰访谈（两个月 10 万台接入、每月翻倍、官方语音盒子仅一千多台、日活 1.5-2 万、月活 9.4 万+、4 万开发者、响应约 300 毫秒、思澈/全志适配、免费策略）、2024 年 9 月开源与 2025 年 2 月爆发时点均出自此稿。",
+          "claims": [
+            "壹 案例档案 Case Profile xiaozhi-esp32（小智 AI）是一个开源 ESP32 AI 语音聊天机器人固件：以语音交互为入口，借助 Qwen / DeepSeek 等大模型实现响应约 300 毫秒级的自然对话（媒体测试口径），并通过 MCP 协议实现「设备端控制外设 + 云端扩展能力」的双向智能 。",
+            "固件以 MIT 协议开源、明确允许商用 ，项目在 GitHub 创建于 2024-08-31（API 实测），2025 年 2 月起经短视频病毒式传播引爆，成为「AI 硬件」赛道现象级项目 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 4,
+          "level": "partial",
+          "rating": "B",
+          "type": "企业资讯（平台方口径）",
+          "title": "把大模型做成“标准件”，让一块十元级芯片开口说话",
+          "publisher": "新京报网企业资讯栏目（页面标注来源：日照新闻网）",
+          "date": "2026-11-16",
+          "date_iso": "2026-11-16",
+          "url": "https://m.bjnews.com.cn/detail/1794820196129960.html",
+          "domain": "m.bjnews.com.cn",
+          "note": "事实核查：全文回溯完成；属企业资讯稿而非独立采编，数据均为「据平台方面介绍」口径，按 partial 处理。「搭载小智AI的相关产品上市不到半年，累计销量已突破50万台」、全球开发者与创客超 15 万、累计接入设备突破 200 万台、日对话量超 900 万条、日处理 token 约 2000 亿、星标 3 万余颗、138 板卡目录、39 种界面语言与 20 余种方言均出自此稿；星标口径与 [1] API 实测量级互证。",
+          "claims": [
+            "1★ / 8,243 fork（2026-12-01 API 实测） ；2025-04 极客公园报道：两个月接入设备增长 10 万台、每月翻倍、官方语音盒子仅一千多台，日活 1.5-2 万、月活超 9.4 万、生态内 4 万开发者 ；2026-11 平台方口径：相关产品累计销量破 50 万台、全球开发者与创客超 15 万、累计接入设备突破 200 万台 。",
+            "信源： 在案例墙中的位置 案例库既有案例全部为纯软件方向（工具、客户端、平台）；本案是唯一的 AI 硬件配套软件 样本——软件本身免费开源不直接收费，但生态里跑出了可量化的实体出货数据（语音盒子、DIY 套件、第三方成品），并带动芯片厂商反向适配（思澈、全志、移远） 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 5,
+          "level": "verified",
+          "rating": "A-",
+          "type": "项目官网",
+          "title": "小智 AI 官方生态站（中文首页）",
+          "publisher": "xiaozhi.me",
+          "date": null,
+          "date_iso": null,
+          "url": "https://xiaozhi.me/home/zh/",
+          "domain": "xiaozhi.me",
+          "note": "事实核查：全文回溯完成。「基于 MCP 协议的开源 AI 聊天机器人」「Qwen / DeepSeek 等大语言模型」「MIT 协议开源，数百位贡献者」「全面支持 ESP32-S3、ESP32-C3、ESP32-P4 等乐鑫芯片，以及思澈、全志、移远等平台」、四步 DIY 路径与系统架构（硬件层→固件层→协议层→服务端）均出自此页；与 [2] README 交叉一致。",
+          "claims": [
+            "壹 案例档案 Case Profile xiaozhi-esp32（小智 AI）是一个开源 ESP32 AI 语音聊天机器人固件：以语音交互为入口，借助 Qwen / DeepSeek 等大模型实现响应约 300 毫秒级的自然对话（媒体测试口径），并通过 MCP 协议实现「设备端控制外设 + 云端扩展能力」的双向智能 。",
+            "项目 固件层覆盖语音唤醒（ESP-SR 离线唤醒）、Opus 音频流、流式 ASR + LLM + TTS 管线与端到端实时语音模型，支持 Wi-Fi / 4G 双通道；硬件层覆盖 ESP32/C3/C5/C6/S3/P4 及思澈、全志、移远等平台，README 维护 138 个板卡目录、171 个发布变体 。"
+          ],
+          "cited": true
+        }
+      ]
+    },
+    {
       "slug": "new-api",
       "name": "new-api",
       "founder": "Calcium-Ion",
@@ -17176,6 +18006,107 @@
           "claims": [
             "点 2025-02 首提交） 38k★ → 38,127★ 同属网关类，但聚焦编程 Agent 场景路由 AIClient-2-API（仓库实名 AIClient2API） justlovemaki 把 Gemini CLI / Codex 等客户端协议反代为本地 OpenAI 兼容 API 8.9k★ → 8,978★ 同属基础设施类，走「客户端协议反代」路线 三个差异化结论…",
             "者中唯一完成 「个人 → 组织」演进 的（QuantumNous Organization 实测 ），其余三者仍以个人账户为主要维护主体；其三，三者构成网关类光谱——new-api 做「中转 + 计费的全功能柜台」 、claude-code-router 做「编程 Agent 的模型路由」 、AIClient2API 做「客户端协议反代」 ，服务对象互不重叠。"
+          ],
+          "cited": true
+        }
+      ]
+    },
+    {
+      "slug": "weclone",
+      "name": "WeClone 微信数字分身",
+      "founder": "xming521",
+      "track": "开发者工具",
+      "report_url": "https://opc-story.top/report/weclone/",
+      "source_count": 5,
+      "sources_hash": "ea252d8fef1e2df2",
+      "sources": [
+        {
+          "ref": 1,
+          "level": "verified",
+          "rating": "A-",
+          "type": "一手数据（GitHub API）",
+          "title": "GitHub API：xming521/WeClone 仓库元数据与 contributors",
+          "publisher": "api.github.com",
+          "date": null,
+          "date_iso": null,
+          "url": "https://api.github.com/repos/xming521/WeClone",
+          "domain": "api.github.com",
+          "note": "事实核查：stargazers_count 18,446、forks_count 1,554、created_at 2024-01-31、license AGPL-3.0；contributors 端点实测 xming521 580 次、第二名 18 次。星标数为时点值会随时间变动。",
+          "claims": [
+            "项目以 AGPL-3.0 开源，2026 年 11 月起扩展为「人生画像」方向：从聊天记录提炼结构化事实画像，经 MCP 供 Claude Code、Codex 等个人助手调用 。",
+            "贡献者结构高度集中：580 次提交来自本人，第二名贡献者仅 18 次（2026-12-01 API 实测）；项目受益于并明确致谢 LLaMA-Factory（微调框架）、AstrBot、LangBot 等开源生态 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 2,
+          "level": "verified",
+          "rating": "A",
+          "type": "GitHub 一手（README）",
+          "title": "WeClone 仓库 README（中英双语，master 分支）：人生画像、微调分身、隐私设计",
+          "publisher": "GitHub API readme 端点（raw.githubusercontent.com）",
+          "date": null,
+          "date_iso": null,
+          "url": "https://github.com/xming521/WeClone",
+          "domain": "github.com",
+          "note": "事实核查：全文回溯完成。现行版「专属数字分身：基于聊天记录微调开源模型，并通过 AstrBot、LangBot 部署至 Telegram、Discord、Slack、飞书等平台」「隐私优先：默认本地加密存储，每条事实标注隐私级别」「训练数据去敏：Microsoft Presidio + 自定义禁用词（不能保证 100% 识别）」「179 项十类说话风格分析」、更新日志（25/07/10 Telegram 数据源、26/11/03 人生画像与 MCP 助手接入）、Qwen2.5-7B LoRA 约 16GB 显存、LLaMA-Factory 致谢均出自此一手文档。",
+          "claims": [
+            "项目以 AGPL-3.0 开源，2026 年 11 月起扩展为「人生画像」方向：从聊天记录提炼结构化事实画像，经 MCP 供 Claude Code、Codex 等个人助手调用 。",
+            "uild-profile 一条命令从数字生活提炼按工作/家庭/健康等领域组织的事实画像，每条事实可溯源、可复审，经 MCP 接入 Claude Code/Codex 等助手（2026-11-03 更新）；② 专属数字分身 ——聊天记录微调开源模型，经 AstrBot/LangBot 部署至 Telegram、Discord、Slack、飞书等；另有 179 项十类说话风格分析 …"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 3,
+          "level": "cross",
+          "rating": "B+",
+          "type": "行业机构收录",
+          "title": "WeClone（中国信通院人工智能公共服务平台「鲸智社区」收录页）",
+          "publisher": "aihub.caict.ac.cn",
+          "date": null,
+          "date_iso": null,
+          "url": "https://aihub.caict.ac.cn/codes/jingzhi/WeClone",
+          "domain": "aihub.caict.ac.cn",
+          "note": "事实核查：全文回溯完成。「WeClone 是一个开源项目，它通过微信聊天记录和语音消息来微调大语言模型（LLM），并结合声音克隆技术，为用户提供个性化的数字分身」、核心功能四条（全链路方案/微信记录微调/绑定微信、QQ、Telegram、企微、飞书机器人/隐私信息过滤与本地化部署）、PyWxDump 导出与隐私过滤细节、Qwen2.5-7B LoRA 16GB 显存均为该快照镜像的历史版 README 口径；收录行为本身佐证项目的行业认可度。",
+          "claims": [
+            "壹 案例档案 Case Profile WeClone 的原始命题极具辨识度：模型学的是「你实际说过的话」而不是「对你说话风格的描述」——把微信聊天记录与语音消息变成训练数据，微调出一个带着你的口头禅、标点习惯与情绪节奏的分身，再绑回微信、QQ、Telegram 机器人替你说话 。",
+            "项目（媒体与收录口径，2025） 中国信通院鲸智社区收录页描述：「通过微信聊天记录和语音消息来微调大语言模型（LLM），并结合声音克隆技术，为用户提供个性化的数字分身」；核心功能四条——全链路方案（聊天数据导出、预处理、模型训练、部署）、微信聊天记录微调、绑定微信/QQ/Telegram/企微/飞书机器人、隐私信息过滤与本地化部署 。"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 4,
+          "level": "partial",
+          "rating": "C",
+          "type": "行业资讯站",
+          "title": "WeClone – 开源AI数字分身一站式解决方案（Prompt 语宙）",
+          "publisher": "paooo.com",
+          "date": null,
+          "date_iso": null,
+          "url": "https://paooo.com/aigc-news/18776/",
+          "domain": "paooo.com",
+          "note": "事实核查：全文回溯完成。「支持微信语音 + Spark-TTS 语音克隆」、绑定微信/QQ/Telegram 机器人、LoRA 微调与隐私保护描述与 [3] 交叉一致；「数字永生」「情感陪伴」等应用场景为该页归纳口径，非官方功能承诺，按 partial 处理。",
+          "claims": [
+            "语音克隆技术栈为微信语音消息 + Spark-TTS 。",
+            "信源： 项目（当前版本，2026-11） README 现行版双主线：① 人生画像 ——build-profile 一条命令从数字生活提炼按工作/家庭/健康等领域组织的事实画像，每条事实可溯源、可复审，经 MCP 接入 Claude Code/Codex 等助手（2026-11-03 更新）；② 专属数字分身 ——聊天记录微调开源模型"
+          ],
+          "cited": true
+        },
+        {
+          "ref": 5,
+          "level": "partial",
+          "rating": "C",
+          "type": "英文技术分析",
+          "title": "WeClone: Fine-Tune an LLM on Your Chat History and Build an AI Digital Twin（Menon Lab）",
+          "publisher": "blog.themenonlab.com",
+          "date": "2026-04-13",
+          "date_iso": "2026-04-13",
+          "url": "https://blog.themenonlab.com/blog/weclone-ai-digital-twin-from-chat-history",
+          "domain": "blog.themenonlab.com",
+          "note": "事实核查：全文回溯完成。「16,400 GitHub stars」（2026-04-13 时点）、「端到端管线：导出（Telegram/微信/Discord）→ 清洗过滤 → LoRA 微调开源模型 → 部署可对话机器人」、「模型学的是你实际说过的话，而不是对你说话风格的描述」的定位概括、默认模型 Qwen2.5-VL-7B 口径均出自此稿；星标为第三方快照，按 partial 处理。",
+          "claims": [
+            "壹 案例档案 Case Profile WeClone 的原始命题极具辨识度：模型学的是「你实际说过的话」而不是「对你说话风格的描述」——把微信聊天记录与语音消息变成训练数据，微调出一个带着你的口头禅、标点习惯与情绪节奏的分身，再绑回微信、QQ、Telegram 机器人替你说话 。",
+            "信源： 成功迹象（时点值） GitHub 18,446★ / 1,554 fork（2026-12-01 API 实测） ；英文技术分析 2026-04-13 时点 16,400★ ；被中国信通院人工智能公共服务平台「鲸智社区」收录（2025-06-03 快照） 。"
           ],
           "cited": true
         }
