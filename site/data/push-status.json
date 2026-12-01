@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-11-30",
+    "generated_at": "2026-12-01",
     "site": "https://opc-story.top"
   },
   "progress": {
     "sitemap_total": 121,
-    "pushed_total": 50,
-    "pending_total": 71,
+    "pushed_total": 60,
+    "pending_total": 61,
     "invalid_total": 0,
     "daily_limit": 10,
-    "days_left": 8,
-    "percent": 41.3
+    "days_left": 7,
+    "percent": 49.6
   },
   "daily": [
     {
@@ -32,18 +32,22 @@
     {
       "date": "2026-11-30",
       "count": 10
+    },
+    {
+      "date": "2026-12-01",
+      "count": 10
     }
   ],
   "next_batch": [
-    "https://opc-story.top/report/gpt-academic/",
-    "https://opc-story.top/report/hemu-tiktok/",
-    "https://opc-story.top/report/hivision-idphotos/",
-    "https://opc-story.top/report/honghong/",
-    "https://opc-story.top/report/huluobo-xuer/",
-    "https://opc-story.top/report/humi-tech/",
-    "https://opc-story.top/report/idoubi/",
-    "https://opc-story.top/report/immersive-translate/",
-    "https://opc-story.top/report/justai-xiaojia/",
-    "https://opc-story.top/report/ka-dian-rezero/"
+    "https://opc-story.top/report/knock-ai/",
+    "https://opc-story.top/report/kuge-kanworld/",
+    "https://opc-story.top/report/late-ming-reborn/",
+    "https://opc-story.top/report/leadmore-ai/",
+    "https://opc-story.top/report/lsaiah-music/",
+    "https://opc-story.top/report/meiju-wuyu/",
+    "https://opc-story.top/report/min-denghua/",
+    "https://opc-story.top/report/moneyprinter-turbo/",
+    "https://opc-story.top/report/mumu-ainovel/",
+    "https://opc-story.top/report/new-api/"
   ]
 }
