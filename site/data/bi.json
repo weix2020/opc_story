@@ -1,10 +1,10 @@
 {
   "meta": {
     "generated_at": "2026-12-01",
-    "count": 120,
+    "count": 121,
     "revenue_disclosed": 42,
-    "comparable_disclosed": 21,
-    "users_disclosed": 33,
+    "comparable_disclosed": 22,
+    "users_disclosed": 34,
     "tracks": [
       "作品型",
       "垂直应用",
@@ -36,7 +36,7 @@
       "分账/到手",
       "其他"
     ],
-    "note": "revenue 为年化折算值（月收入×12）；仅 comparable=true 的 21 例为严格可比的年营收/年化/ARR 口径，其余仅供口径构成分析，不可横向比较。缺失值为 null，未做补零。"
+    "note": "revenue 为年化折算值（月收入×12）；仅 comparable=true 的 22 例为严格可比的年营收/年化/ARR 口径，其余仅供口径构成分析，不可横向比较。缺失值为 null，未做补零。"
   },
   "cases": [
     {
@@ -374,6 +374,27 @@
       "users_note": null,
       "verification": "cross",
       "source_count": 6
+    },
+    {
+      "id": 121,
+      "slug": "qitian-airen",
+      "name": "《七天爱人》AI 音乐（杨平）",
+      "url": "https://opc-story.top/report/qitian-airen/",
+      "founder": "杨平（Yapie程序员哥）",
+      "track": "内容创作",
+      "year": 2026,
+      "time_anchor": "2026-04-08",
+      "summary": "DeepSeek 写词 + AI 作曲做出爆款，版权卖网易云 5 位数，回应争议转型一人公司创业。",
+      "evidence": "单曲版权卖出 5 万元并保留 30% 分成（潮新闻口径，央广网口径为「5 位数」）；2025-02 起两个月版权+流量收益约 18 万元（中华网口径）；网易云播放 200 万+、教程系列全网播放数亿；网站注册用户超 3 万、日活 20 万（2026-03 澎湃口径）",
+      "revenue": null,
+      "revenue_note": "单曲版权 5 万元+30% 分成为单笔交易、两月 18 万元为区间收益，均不年化；与碳基圈案例（同一创始人）数据不重复计入",
+      "revenue_type": "年营收/年化/ARR",
+      "comparable": true,
+      "revenue_bucket": null,
+      "users": 30000,
+      "users_note": "网站注册用户（媒体口径，截至 2026-03；2026-07 碳基圈口径 4 万+，两案数据不重复计入）",
+      "verification": "verified",
+      "source_count": 5
     },
     {
       "id": 115,

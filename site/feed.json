@@ -3,7 +3,7 @@
   "title": "OPC Story · 中国 AI 一人公司案例库",
   "home_page_url": "https://opc-story.top/",
   "feed_url": "https://opc-story.top/feed.json",
-  "description": "120 个以 AI 为核心生产力的中国一人公司案例，每例附逐条信源核验的深度报告。",
+  "description": "121 个以 AI 为核心生产力的中国一人公司案例，每例附逐条信源核验的深度报告。",
   "language": "zh-CN",
   "items": [
     {
@@ -2043,6 +2043,23 @@
       "authors": [
         {
           "name": "xming521"
+        }
+      ]
+    },
+    {
+      "id": "https://opc-story.top/report/qitian-airen/",
+      "url": "https://opc-story.top/report/qitian-airen/",
+      "title": "《七天爱人》AI 音乐（杨平）",
+      "summary": "DeepSeek 写词 + AI 作曲做出爆款，版权卖网易云 5 位数，回应争议转型一人公司创业。",
+      "content_text": "DeepSeek 写词 + AI 作曲做出爆款，版权卖网易云 5 位数，回应争议转型一人公司创业。\n\n创业者：杨平（Yapie程序员哥）\n赛道：内容创作\n时间锚点：2026-04-08\n关键结果：单曲版权卖出 5 万元并保留 30% 分成（潮新闻口径，央广网口径为「5 位数」）；2025-02 起两个月版权+流量收益约 18 万元（中华网口径）；网易云播放 200 万+、教程系列全网播放数亿；网站注册用户超 3 万、日活 20 万（2026-03 澎湃口径）\n规模：用户 30000（网站注册用户（媒体口径，截至 2026-03；2026-07 碳基圈口径 4 万+，两案数据不重复计入））\n\n完整报告（含逐条信源核验）：https://opc-story.top/report/qitian-airen/",
+      "date_published": "2026-04-08T00:00:00+08:00",
+      "tags": [
+        "内容创作",
+        "verified"
+      ],
+      "authors": [
+        {
+          "name": "杨平（Yapie程序员哥）"
         }
       ]
     }

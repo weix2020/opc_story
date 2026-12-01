@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深度案例 · 《七天爱人》AI 音乐 —— 杨平的 DeepSeek 写歌与一人公司之路 · OPC Story</title>
+<link rel="icon" href="../../favicon.svg">
+<meta property="og:title" content="深度案例 · 《七天爱人》AI 音乐">
+<meta property="og:image" content="https://opc-story.top/og/qitian-airen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="深度案例 · 《七天爱人》AI 音乐">
+<meta name="description" content="《七天爱人》深度案例：杨平（Yapie）用 DeepSeek 写词 + AI 作曲做出爆款，单曲版权卖予网易云音乐 5 位数（潮新闻口径 5 万元 + 30% 分成），遭传统音乐人举报后公开回应争议，转型 AI 音乐教程博主并独立运营 AI 社交音乐平台。5 条信源核验。">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang SC","Microsoft YaHei","Source Han Sans CN",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#fafbfc;color:#2c3e50;line-height:1.75;font-size:15px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px 80px}
+.hero{background:linear-gradient(135deg,#0a1f3d 0%,#1e3a5f 55%,#c9a961 100%);color:#fff;padding:64px 24px 56px;text-align:center}
+.hero-inner{max-width:1080px;margin:0 auto}
+.hero .meta{font-size:12.5px;letter-spacing:2.5px;text-transform:uppercase;opacity:.82;margin-bottom:20px}
+.hero h1{font-size:42px;font-weight:800;letter-spacing:1px;line-height:1.25;margin-bottom:14px}
+.hero h2{font-size:18px;font-weight:400;opacity:.9;letter-spacing:.5px;margin-bottom:26px;line-height:1.6}
+.tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.tag{border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:5px 16px;font-size:12.5px;opacity:.95}
+.statbar{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#e3e8ef;border-bottom:1px solid #e3e8ef}
+.stat{background:#fff;padding:22px 18px;text-align:center}
+.stat .v{font-size:29px;font-weight:800;letter-spacing:.5px;line-height:1.2}
+.stat .k{font-size:12.5px;color:#6b7a8c;margin-top:7px;letter-spacing:.3px}
+.v.up{color:#c0392b}.v.down{color:#27ae60}.v.neutral{color:#c9a961}
+.toc{background:#f4f6f9;border:1px solid #e3e8ef;border-radius:6px;padding:26px 30px;margin:36px 0 44px}
+.toc h3{font-size:13px;letter-spacing:2px;color:#8b97a6;margin-bottom:16px;font-weight:600}
+.toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}
+.toc a{color:#1e3a5f;text-decoration:none;font-size:14.5px;display:flex;gap:10px;align-items:baseline}
+.toc a:hover{color:#c9a961}
+.toc .num{font-weight:800;color:#c9a961;font-size:15px;min-width:22px}
+section{margin-bottom:52px;scroll-margin-top:16px}
+.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:22px;padding-bottom:14px;border-bottom:2px solid #1e3a5f}
+.badge{width:38px;height:38px;border-radius:50%;background:#1e3a5f;color:#c9a961;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.sec-head h3{font-size:24px;font-weight:800;color:#1e3a5f;letter-spacing:.5px}
+.sec-head .en{font-size:12px;color:#a0acba;margin-left:auto;text-transform:uppercase;letter-spacing:1.5px}
+p{margin-bottom:13px}
+.lead{font-size:15.5px;color:#4a5b6e}
+.card{background:#fff;border:1px solid #e3e8ef;border-left:4px solid #c9a961;border-radius:4px;padding:18px 20px;margin-bottom:14px;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(30,58,95,.09)}
+.card.red{border-left-color:#c0392b}.card.blue{border-left-color:#2980b9}
+.card .ct{font-weight:700;color:#1e3a5f;font-size:15.5px;margin-bottom:7px}
+.card .cb{font-size:14px;color:#4a5b6e}
+.card .cm{font-size:12.5px;color:#8b97a6;margin-top:6px}
+.tw{overflow-x:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+thead th{background:#1e3a5f;color:#fff;padding:11px 13px;text-align:left;font-weight:600;font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tbody td{padding:10px 13px;border-bottom:1px solid #edf0f4;color:#3c4c5e}
+tbody tr:nth-child(even){background:#f7f9fb}
+tbody tr:hover{background:#eef2f7}
+.hl{color:#c0392b;font-weight:700}.pos{color:#27ae60;font-weight:700}
+.tl{margin:20px 0 20px 36px;padding-left:26px;border-left:2px solid rgba(201,169,97,.35)}
+.tl .node{position:relative;margin-bottom:20px}
+.tl .node:before{content:"";position:absolute;left:-30px;top:6px;width:11px;height:11px;border-radius:50%;background:#c9a961;border:2px solid #fff;box-shadow:0 0 0 2px #c9a961}
+.tl .dt{font-size:12.5px;color:#c9a961;font-weight:700;letter-spacing:.5px}
+.tl .tx{font-size:14.5px;color:#3c4c5e;font-weight:600;margin:2px 0 3px}
+.tl .td{font-size:13.5px;color:#6b7a8c}
+.box{border-radius:4px;padding:17px 20px;margin:18px 0;border-left:4px solid;font-size:14.5px}
+.box .bt{font-weight:800;margin-bottom:7px;font-size:15px}
+.box.risk{background:#fdf1f0;border-left-color:#c0392b}.box.risk .bt{color:#c0392b}
+.box.insight{background:#f0f7fb;border-left-color:#2980b9}.box.insight .bt{color:#1e6ba8}
+.box.note{background:#fdf9ef;border-left-color:#c9a961}.box.note .bt{color:#9a7b28}
+a.cref{font-family:Georgia,serif;font-weight:700;font-size:13px;text-decoration:none;transition:filter .15s ease}
+a.cref:hover{filter:brightness(.88)}
+a.cref.verified{color:#1e7a3c}
+a.cref.cross{color:#1e6ba8}
+a.cref.partial{color:#a67c14}
+.src{border:1px solid #e3e8ef;border-left:4px solid #c9a961;border-radius:4px;padding:16px 18px;margin-bottom:12px;background:#fff;list-style:none;scroll-margin-top:16px}
+.src:target{background:#fdf9ef;border-left-color:#c9a961}
+.src .sh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:7px}
+.src .idx{font-family:Georgia,serif;font-weight:700;font-size:12.5px;padding:2px 8px;border-radius:3px;color:#fff}
+.src .idx.verified{background:#27ae60}.src .idx.cross{background:#2980b9}.src .idx.partial{background:#c9a961}
+.src .st{font-size:11.5px;border-radius:3px;padding:2px 7px;border:1px solid #d5dce5;color:#6b7a8c}
+.src .rt{font-size:11.5px;border-radius:3px;padding:2px 7px;background:#f0f3f7;color:#1e3a5f;font-weight:700}
+.src .ti{font-weight:700;color:#1e3a5f;font-size:14.5px;margin-bottom:6px}
+.src .mt{font-size:13px;color:#6b7a8c;line-height:1.7}
+.src .mt b{color:#4a5b6e}
+.src .mt a{color:#2980b9;word-break:break-all;text-decoration:none}
+.src .mt a:hover{text-decoration:underline}
+.src .note{font-size:12.5px;color:#8b97a6;margin-top:6px;font-style:italic}
+.ref-summary{background:#f4f6f9;border-radius:4px;padding:16px 20px;margin-top:18px;font-size:13.5px;color:#4a5b6e;line-height:1.9}
+ul.bl{list-style:none;margin:12px 0}
+ul.bl li{position:relative;padding-left:20px;margin-bottom:9px;font-size:14.5px;color:#3c4c5e}
+ul.bl li:before{content:"▪";position:absolute;left:2px;color:#c9a961;font-size:13px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.crumb{font-size:13px;color:#8b97a6;margin:26px 0 0}
+.crumb a{color:#2980b9;text-decoration:none}
+footer{border-top:2px solid #1e3a5f;margin-top:56px;padding-top:26px;text-align:center;color:#8b97a6;font-size:12.5px;line-height:2}
+footer .fin{font-size:14px;color:#6b7a8c;margin-bottom:12px}
+@media(max-width:768px){
+.wrap{padding:0 16px 60px}
+.hero{padding:44px 18px 40px}
+.hero h1{font-size:28px}
+.hero h2{font-size:15px}
+.statbar{grid-template-columns:repeat(2,1fr)}
+.stat .v{font-size:23px}
+.toc-grid{grid-template-columns:1fr}
+.sec-head h3{font-size:20px}
+.two{grid-template-columns:1fr}
+table{font-size:13px}
+thead th,tbody td{padding:8px 10px}
+}
+</style>
+<link rel="canonical" href="https://opc-story.top/report/qitian-airen/">
+<meta name="robots" content="index,follow">
+<meta property="og:url" content="https://opc-story.top/report/qitian-airen/">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://opc-story.top/og/qitian-airen.jpg">
+<meta name="twitter:image:alt" content="深度案例 · 《七天爱人》AI 音乐">
+<script type="application/ld+json">
+{"@type":"Article","@context":"https://schema.org","headline":"深度案例 · 《七天爱人》AI 音乐 —— 杨平的 DeepSeek 写歌与一人公司之路 · OPC Story","description":"《七天爱人》深度案例：杨平（Yapie）用 DeepSeek 写词 + AI 作曲做出爆款，单曲版权卖予网易云音乐 5 位数（潮新闻口径 5 万元 + 30% 分成），遭传统音乐人举报后公开回应争议，转型 AI 音乐教程博主并独立运营 AI 社交音乐平台。5 条信源核验。","inLanguage":"zh-CN","author":{"@type":"Person","name":"OPC Story"},"publisher":{"@type":"Organization","name":"OPC Story","url":"https://opc-story.top/"},"mainEntityOfPage":"https://opc-story.top/report/qitian-airen/","datePublished":"2026-04-08","dateModified":"2026-12-02","articleSection":"AI 音乐与内容创作"}
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X58DBX1NCM"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "G-X58DBX1NCM");
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"案例墙","item":"https://opc-story.top/"},{"@type":"ListItem","position":2,"name":"全部案例","item":"https://opc-story.top/all/"},{"@type":"ListItem","position":3,"name":"《七天爱人》AI 音乐","item":"https://opc-story.top/report/qitian-airen/"}]}</script>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="meta">OPC STORY · DEEP CASE REPORT · 2026</div>
+    <h1>《七天爱人》AI 音乐 深度案例报告</h1>
+    <h2>杨平（Yapie）：DeepSeek 写词 + AI 作曲做出爆款，单曲版权卖予网易云音乐 5 位数，<br>遭传统音乐人举报后公开回应争议，转型 AI 音乐教程与一人公司创业者</h2>
+    <div class="tags">
+      <span class="tag">AI 音乐</span>
+      <span class="tag">DeepSeek 工作流</span>
+      <span class="tag">版权争议样本</span>
+      <span class="tag">信源核验报告</span>
+    </div>
+  </div>
+</div>
+
+<div class="statbar">
+  <div class="stat"><div class="v up">5 万元</div><div class="k">《七天爱人》版权售价 + 30% 分成（潮新闻口径）</div></div>
+  <div class="stat"><div class="v up">约 18 万元</div><div class="k">两个月版权 + 流量收益（2025-02 起，媒体口径）</div></div>
+  <div class="stat"><div class="v neutral">200 万+</div><div class="k">网易云音乐播放量（截至 2026-04）</div></div>
+  <div class="stat"><div class="v neutral">3 万+ / 4 万+</div><div class="k">注册用户：2026-03 网站 / 2026-07 碳基圈（两口径并列）</div></div>
+</div>
+
+<div class="wrap">
+<div class="box insight" id="takeaways">
+  <div class="bt">可引用要点</div>
+  <ul class="bl">
+    <li><b>主体</b>：杨平，95 后程序员，网名 Yapie（中华网口径「Yapie程序员哥」），毕业于电子科技大学，在成都创业开办一家「一人公司」<a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-4">[4]</a>。案例墙既有条目「碳基圈」即其名下平台，本报告为同一创始人的 AI 音乐案例。</li>
+    <li><b>结果</b>：2025-02 上线的 AI 歌曲《七天爱人》网易云音乐播放量突破 200 万，版权售予网易云音乐平台获 5 位数收益（潮新闻口径：卖 5 万元、保留 30% 分成）；2025-02 起两个月内版权与流量收益约 18 万元（中华网口径）；截至 2026-03 单人运营的网站注册用户超 3 万、日活突破 20 万<a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-2">[2]</a><a class="cref cross" href="#ref-4">[4]</a><a class="cref partial" href="#ref-5">[5]</a>。</li>
+    <li><b>口径</b>：版权收入存在三个时点与口径——「5 位数」（央广网 2026-04）、「5 万元 + 30% 分成」（潮新闻/大同晚报）、「两个月版权 + 流量收益约 18 万元」（中华网 2026-07，含流量收益），本报告并列不换算<a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-2">[2]</a><a class="cref cross" href="#ref-4">[4]</a>。</li>
+    <li><b>关联案例</b>：杨平名下的 AI 社交平台「碳基圈」已单独立案收录（见 <a href="../../report/tanjiquan/">碳基圈</a>），本报告聚焦《七天爱人》成名史与 AI 音乐创业线，两案数据不重复计入。</li>
+  </ul>
+  <div style="font-size:12.5px;color:#8b97a6;margin-top:8px">数据口径：本报告基于 5 条公开信源（核验等级 verified / cross / partial），收益与用户均为媒体口径，引用请注明来源与口径。</div>
+</div>
+
+<div class="crumb"><a href="../../index.html">← 返回「国内 AI 一人公司案例墙」</a></div>
+
+<div class="toc">
+  <h3>CONTENTS · 目录</h3>
+  <div class="toc-grid">
+    <a href="#sec-1"><span class="num">壹</span>案例档案</a>
+    <a href="#sec-2"><span class="num">贰</span>来龙去脉 · 时间线</a>
+    <a href="#sec-3"><span class="num">叁</span>创业路径复盘</a>
+    <a href="#sec-4"><span class="num">肆</span>产品与商业模式</a>
+    <a href="#sec-5"><span class="num">伍</span>数据表现</a>
+    <a href="#sec-6"><span class="num">陆</span>同期同类案例横向对标</a>
+    <a href="#sec-7"><span class="num">柒</span>七维深度分析</a>
+    <a href="#sec-8"><span class="num">捌</span>争议与不确定性</a>
+    <a href="#sec-9"><span class="num">捌·附</span>资料来源与事实核查</a>
+  </div>
+</div>
+
+<section id="sec-1">
+<div class="sec-head"><div class="badge">壹</div><h3>案例档案</h3><span class="en">Case Profile</span></div>
+<p class="lead">杨平，网名 Yapie，95 后程序员，毕业于电子科技大学，现在成都创业，开办了一家「一人公司」<a class="cref verified" href="#ref-1">[1]</a>。并无专业乐理知识的他，凭借对网络热点的敏锐感知与对平台算法的分析，为创建「AI 音乐」网络话题开始 AI 音乐创作；2025-02 用 DeepSeek 生成歌词、AI 音乐平台完成编曲演唱的《七天爱人》上线后爆火，此后转型 AI 音乐教程博主，并独立运营 AI 社交 + 音乐平台「碳基圈」<a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-2">[2]</a><a class="cref cross" href="#ref-4">[4]</a>。</p>
+<div class="two">
+  <div class="card"><div class="ct">制作流程：AI 含量 100%</div><div class="cb">在 AI 助手输入提示词生成歌词，再将完整歌词导入另一 AI 音乐生成平台（潮新闻点名 MakeBestMusic），选择「pop」「piano」风格，快速完成编曲、演唱制作，全程无需专业乐器功底和录音设备，「AI 含量」百分之百<a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-2">[2]</a>。</div></div>
+  <div class="card blue"><div class="ct">两条身份线</div><div class="cb">一是 AI 音乐创作者：《七天爱人》爆款 + 公开制作教程，全网粉丝量突破 40 万，被部分网友称「中国 AI 音乐教父」（网友称谓，非正式认证）；二是产品创业者：独立运营 AI 社交 + 音乐平台「碳基圈」，此前还打造过提供「私密空间」「情感树洞」服务的网站项目<a class="cref cross" href="#ref-4">[4]</a><a class="cref verified" href="#ref-1">[1]</a>。</div></div>
+</div>
+</section>
+
+<section id="sec-2">
+<div class="sec-head"><div class="badge">贰</div><h3>来龙去脉 · 时间线</h3><span class="en">Timeline</span></div>
+<div class="tl">
+  <div class="node"><div class="dt">2024-10</div><div class="tx">带百万本金入市，一年亏 130 万</div><div class="td">重仓高波动创业板个股，前 4 个交易日浮亏 32 万元，10 月中旬累计亏损扩大至 48 万元；缺乏风控纪律、抱暴富心态不断加仓，一年累计亏损 130 万元——这段经历后来成为他转向 AI 创业的注脚<a class="cref cross" href="#ref-4">[4]</a>。</div></div>
+  <div class="node"><div class="dt">2025-02</div><div class="tx">DeepSeek 教程开话题 + 《七天爱人》上线</div><div class="td">DeepSeek 走红，他开设话题写教程，整个系列视频全网播放量达数亿；同月在网易云平台上线《七天爱人》<a class="cref cross" href="#ref-2">[2]</a>。此后两个月内实现版权与流量收益约 18 万元（中华网口径）<a class="cref cross" href="#ref-4">[4]</a>。</div></div>
+  <div class="node"><div class="dt">2025 年</div><div class="tx">歌曲爆火、遭举报，公开回应</div><div class="td">歌曲上线后热度持续攀升，版权售予网易云音乐平台；遭部分传统音乐人举报，被质疑「挤压原创音乐人生存空间」「非人力创作无价值」，他公开回应「AI 只是音乐创作的辅助工具……核心的创意构思、风格定位依旧需要人来把控」<a class="cref verified" href="#ref-1">[1]</a>。</div></div>
+  <div class="node"><div class="dt">2026-03</div><div class="tx">网站注册用户超 3 万、日活 20 万</div><div class="td">截至 2026-03，单人运营的网站注册用户超 3 万、日活突破 20 万，天使轮估值被创投机构看中，达 3000 万至 5000 万元（澎湃湃客评论口径）<a class="cref partial" href="#ref-5">[5]</a>。</div></div>
+  <div class="node"><div class="dt">2026-04-08 至 04-12</div><div class="tx">央媒报道与版权讨论</div><div class="td">央广网报道《用AI写歌单曲版权已卖出5位数 "创作者"回应争议》；潮新闻专访披露「卖了5万元，还保留了30%的分成权利」及 MakeBestMusic 平台授权机制，律师就 AI 生成内容版权定性展开分析<a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-2">[2]</a>。</div></div>
+  <div class="node"><div class="dt">2026-06-29</div><div class="tx">回应炒股亏损，宣告全面转向 AI 创业</div><div class="td">接受采访复盘一年亏 130 万的认知转变：破除暴富幻想、专注主业与风控；「从妄想靠自媒体回本到全面转向 AI 工具创业」<a class="cref cross" href="#ref-4">[4]</a>。</div></div>
+  <div class="node"><div class="dt">2026-07</div><div class="tx">「碳基圈」用户破 4 万、日访问破百万</div><div class="td">以一人公司模式独立运营的 AI 社交 + 音乐平台「碳基圈」累计用户超 4 万、日访问量破百万；项目已获 3000 万元投前估值及 300 万元投资意向（投资意向不等于完成融资）<a class="cref cross" href="#ref-4">[4]</a>。</div></div>
+</div>
+</section>
+
+<section id="sec-3">
+<div class="sec-head"><div class="badge">叁</div><h3>创业路径复盘</h3><span class="en">Key Turns</span></div>
+<div class="card"><div class="ct">转折一：从炒股与自媒体的「两头落空」到主业切换</div><div class="cb">2024-10 带 100 万入市，炒股与「开盘时段做直播、拍视频赚流量补贴亏损」两头落空，一年亏 130 万；2026-06 他公开复盘：短线炒股本质是负和博弈，破除暴富幻想、踏实深耕主业。这次亏损成为其全力转向 AI 应用的前情<a class="cref cross" href="#ref-4">[4]</a>。</div></div>
+<div class="card"><div class="ct">转折二：把「热点话题」做成流量入口</div><div class="cb">他自述并无专业乐理知识，起点是对网络热点与平台算法的敏感：2025-02 DeepSeek 走红时立即开话题写教程，系列视频全网播放量数亿——先建流量池，再让《七天爱人》承接热度，形成「教程带歌、歌带人」的循环<a class="cref cross" href="#ref-2">[2]</a><a class="cref verified" href="#ref-1">[1]</a>。</div></div>
+<div class="card"><div class="ct">转折三：把爆款变成可复用的方法论并公开</div><div class="cb">他总结出万能提示词模板（「模仿XXX的曲风，创作一首爱情相关的歌曲……歌曲中不要出现XXX代表作的名字」），并将完整 AI 制作流程开源发布免费教程；「AI 写歌门槛不高，普通人花几分钟就能完成，但是要写出好听的歌、能火的歌不容易」——门槛他公开，爆款判断力自留<a class="cref cross" href="#ref-2">[2]</a><a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-4">[4]</a>。</div></div>
+<div class="card"><div class="ct">转折四：从内容创作者到产品创业者</div><div class="cb">央视系报道时他正研发 AI 音乐一键创作工具，并有「私密空间」「情感树洞」网站项目；至 2026-07 已以一人公司模式独立运营 AI 社交 + 音乐平台「碳基圈」，获 3000 万元投前估值及 300 万元投资意向——完成从创作者向产品创业者的跨越<a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-4">[4]</a>。</div></div>
+</section>
+
+<section id="sec-4">
+<div class="sec-head"><div class="badge">肆</div><h3>产品与商业模式</h3><span class="en">Product &amp; Business</span></div>
+<div class="tw">
+<table>
+<thead><tr><th>产品线</th><th>形态与用法</th><th>商业化与节点</th><th>信源</th></tr></thead>
+<tbody>
+<tr><td><b>《七天爱人》</b></td><td>DeepSeek 生成歌词 + MakeBestMusic 编曲演唱，AI 含量 100%；付费订阅期间生成，已获平台 10 年商业授权</td><td>版权售予网易云音乐平台：5 位数收益（央广网口径）/ 卖 5 万元 + 保留 30% 分成（潮新闻口径）；播放量 200 万+</td><td><a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-2">[2]</a></td></tr>
+<tr><td><b>AI 音乐教程</b></td><td>公开完整制作流程与万能提示词模板；2025-02 起 DeepSeek 教程系列全网播放量数亿</td><td>引流资产 + 教程收入；两个月版权 + 流量收益约 18 万元（含流量收益，2025-02 起口径）；全网粉丝 40 万+</td><td><a class="cref cross" href="#ref-2">[2]</a><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+<tr><td><b>AI 音乐一键创作工具</b></td><td>研发中（2026-04 央广网报道时点），进一步降低普通创作者入门难度</td><td>未披露上线状态与收入</td><td><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+<tr><td><b>网站项目 / 碳基圈</b></td><td>先有「私密空间」「情感树洞」网站项目，后发展为一人公司模式独立运营的 AI 社交 + 音乐平台「碳基圈」（平台条目见<a href="../../report/tanjiquan/" style="color:#2980b9;text-decoration:none">碳基圈</a>）</td><td>注册用户 3 万+ / 日活 20 万（2026-03，澎湃口径）→ 累计用户 4 万+ / 日访问破百万（2026-07，中华网口径）；3000 万投前估值 + 300 万投资意向（意向≠到账）</td><td><a class="cref verified" href="#ref-1">[1]</a><a class="cref partial" href="#ref-5">[5]</a><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+<tr><td><b>版权机制</b></td><td>MakeBestMusic：免费版生成歌曲不享独立版权、无法商用；订阅服务生成的作品获完整商用版权，订阅到期后版权依旧有效</td><td>「相当于你付费买了这个证书」——为后续商业变现奠定授权基础</td><td><a class="cref cross" href="#ref-2">[2]</a><a class="cref partial" href="#ref-3">[3]</a></td></tr>
+</tbody>
+</table>
+</div>
+<p>这条路径的本质是<b>「热点 × 工作流 × 公开教程」的个人媒体生意升级为平台生意</b>：歌曲本身收入有限（5 万元级），真正的杠杆是教程带来的粉丝资产与平台化的第二曲线。教程收入构成、碳基圈收入模型未披露<a class="cref cross" href="#ref-2">[2]</a><a class="cref cross" href="#ref-4">[4]</a>。</p>
+</section>
+
+<section id="sec-5">
+<div class="sec-head"><div class="badge">伍</div><h3>数据表现</h3><span class="en">Metrics</span></div>
+<div class="tw">
+<table>
+<thead><tr><th>指标</th><th>数值</th><th>时点 / 口径</th><th>信源</th></tr></thead>
+<tbody>
+<tr><td>单曲版权收入</td><td class="hl">5 位数 / 5 万元 + 30% 分成</td><td>央广网 2026-04-08 口径；潮新闻 2026-04-12 具体化为 5 万元、保留 30% 分成</td><td><a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-2">[2]</a><a class="cref partial" href="#ref-3">[3]</a></td></tr>
+<tr><td>两个月版权 + 流量收益</td><td class="hl">约 18 万元</td><td>2025-02 起两个月，含流量收益（中华网 2026-07 回溯口径，与单曲版权口径不同，并列不换算）</td><td><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+<tr><td>网易云音乐播放量</td><td class="pos">突破 200 万</td><td>截至 2026-04 报道；另有「数千条评论」表述</td><td><a class="cref cross" href="#ref-2">[2]</a><a class="cref partial" href="#ref-5">[5]</a></td></tr>
+<tr><td>教程系列播放量</td><td>全网数亿</td><td>2025-02 起的 DeepSeek 教程系列</td><td><a class="cref cross" href="#ref-2">[2]</a><a class="cref partial" href="#ref-3">[3]</a></td></tr>
+<tr><td>全网粉丝量</td><td>突破 40 万</td><td>2026-07 中华网口径</td><td><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+<tr><td>网站注册用户 / 日活</td><td class="hl">超 3 万 / 突破 20 万</td><td>截至 2026-03，单人运营（澎湃湃客口径）</td><td><a class="cref partial" href="#ref-5">[5]</a></td></tr>
+<tr><td>碳基圈用户 / 日访问</td><td class="pos">超 4 万 / 破百万</td><td>2026-07，一人公司模式独立运营（中华网口径，与上行为不同时点）</td><td><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+<tr><td>估值与融资</td><td>3000 万–5000 万元（天使轮估值）／3000 万元投前估值 + 300 万元投资意向</td><td>澎湃湃客评论口径 vs 中华网口径；投资意向不等于完成融资</td><td><a class="cref partial" href="#ref-5">[5]</a><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+<tr><td>炒股亏损</td><td class="hl">一年 130 万元</td><td>2024-10 起本金 100 万元入市（中华网回溯口径）</td><td><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+</tbody>
+</table>
+</div>
+<div class="box note">
+  <div class="bt">📌 数字之间怎么读</div>
+  「5 万元 + 30% 分成」是<b>单曲版权交易的售价与分成条款</b>；「约 18 万元」是<b>2025 年 2 月起两个月内版权与流量收益的合计</b>——前者是交易对价、后者是区间收益，时点与口径均不同，不可相加或年化。用户数「3 万+」（网站，2026-03）与「4 万+」（碳基圈，2026-07）为不同时点、不同平台表述；央广网 4 月报道中的「网站项目」与 7 月的「碳基圈」是否同一主体，信源未明示，本报告不合并陈述；平台侧数据由「碳基圈」独立条目收录，两案数据不重复计入。所有收益数据均为媒体口径，未经审计<a class="cref cross" href="#ref-4">[4]</a><a class="cref partial" href="#ref-5">[5]</a>。
+</div>
+</section>
+
+<section id="sec-6">
+<div class="sec-head"><div class="badge">陆</div><h3>同期同类案例横向对标</h3><span class="en">Peer Benchmark</span></div>
+<p class="lead">与案例墙中其他「AI 音乐 / 音频」样本对比（对标数据为案例墙既有核验值，仅作结构对照）：</p>
+<div class="tw">
+<table>
+<thead><tr><th>对标项目</th><th>创业者</th><th>形态</th><th>数据表现（既有核验值）</th></tr></thead>
+<tbody>
+<tr><td><b>《七天爱人》AI 音乐</b>（本案）</td><td>杨平（Yapie）</td><td>DeepSeek 写词 + AI 作曲爆款 → 教程博主 → AI 社交音乐平台「碳基圈」</td><td>单曲版权 5 万元 + 30% 分成；两个月版权 + 流量收益约 18 万元；注册用户 3 万+（2026-03）/ 碳基圈 4 万+（2026-07）</td></tr>
+<tr><td>碳基圈（关联条目）</td><td>杨平（Yapie程序员哥）</td><td>「仅 AI 可见」匿名树洞 + AI 歌曲生成，Claude Code 独立开发</td><td>用户 4 万+、日访问 100 万+，AI 音乐上线 2 天即产生收入</td></tr>
+<tr><td>声序智能</td><td>王钰博</td><td>五线谱↔简谱 AI 曲谱智能体（OMR），订阅收费</td><td>上线半年多用户超 6000，成立约 3 个月现金流回正</td></tr>
+<tr><td>AiMakeSong</td><td>lsaiah</td><td>AI 音乐生成 API 包装的订阅站，SEO 出海</td><td>自述月收入 1.2 万美元+（自述口径）</td></tr>
+</tbody>
+</table>
+</div>
+<p>同为 AI 音乐赛道，lsaiah 是「API 套壳 + SEO」的纯出海工具打法，声序智能深耕传统民乐的垂类工具，杨平则是唯一<b>先做出中文内容爆款、再以教程流量反哺平台</b>的样本——内容能力而非工程能力是他的起点。本案与「碳基圈」条目构成同一创业者的两个切面：本案记录「内容爆款成名 → 平台化」的前半程，碳基圈条目记录平台产品的独立进展，按站内一人多案例规则分别收录<a class="cref cross" href="#ref-4">[4]</a><a class="cref partial" href="#ref-5">[5]</a>。</p>
+</section>
+
+<section id="sec-7">
+<div class="sec-head"><div class="badge">柒</div><h3>七维深度分析</h3><span class="en">Seven Dimensions</span></div>
+<div class="tw">
+<table>
+<thead><tr><th>维度</th><th>分析</th><th>信源</th></tr></thead>
+<tbody>
+<tr><td><b>1. 产品与定位</b></td><td>不做通用 AI 音乐工具，而是先做「爆款内容 + 公开教程」的内容资产；提示词模板化（指定曲风、主题、氛围）把个人技巧变成可分发的产品雏形</td><td><a class="cref cross" href="#ref-2">[2]</a><a class="cref verified" href="#ref-1">[1]</a></td></tr>
+<tr><td><b>2. 增长路径</b></td><td>热点响应速度是核心：DeepSeek 走红当月即开话题写教程（数亿播放），歌曲承接热度（200 万播放）；教程公开又反哺涨粉（40 万+），形成内容飞轮</td><td><a class="cref cross" href="#ref-2">[2]</a><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+<tr><td><b>3. 商业化</b></td><td>变现分层：单曲版权交易（5 万 + 30% 分成）→ 区间收益（两个月约 18 万，含流量）→ 平台估值（3000 万投前 + 300 万意向）。平台收入模型与教程收入构成未披露</td><td><a class="cref cross" href="#ref-2">[2]</a><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+<tr><td><b>4. 版权与法律</b></td><td>商用前提是付费订阅换授权（10 年商用授权）；但律师意见指出：仅输入简单提示词、无多轮迭代修改，难以体现独创性表达，《七天爱人》可能不属于著作权法意义上的作品——「卖版权」的法律性质存在争议空间</td><td><a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-2">[2]</a></td></tr>
+<tr><td><b>5. 组织形态</b></td><td>央媒明确其「一人公司」身份，网站「单人运营」；碳基圈以一人公司模式独立运营。无雇员信息披露</td><td><a class="cref verified" href="#ref-1">[1]</a><a class="cref partial" href="#ref-5">[5]</a><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+<tr><td><b>6. 可复制性</b></td><td>操作门槛极低（「普通人花几分钟就能完成」）且流程已开源，但爆款不可复制——他自己的判断是「要写出好听的歌、能火的歌不容易」，依赖对热点与算法的判断力</td><td><a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-2">[2]</a></td></tr>
+<tr><td><b>7. 风险</b></td><td>其一，AI 生成内容的版权定性未决，商业模式建立在「平台约定授权」之上而非法定著作权；其二，内容爆款有周期性，平台化转型尚处早期、投资意向未落地；其三，个股亏损经历提示其个人风险管理仍在建立期（前两条为信源事实，第三条为分析判断）</td><td><a class="cref verified" href="#ref-1">[1]</a><a class="cref cross" href="#ref-4">[4]</a></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="sec-8">
+<div class="sec-head"><div class="badge">捌</div><h3>争议与不确定性</h3><span class="en">Open Questions</span></div>
+<div class="box risk">
+  <div class="bt">⚠️ 四组需要留意的口径</div>
+  ① <b>版权收入三口径</b>：「5 位数」（央广网 2026-04-08）、「5 万元 + 保留 30% 分成」（潮新闻 2026-04-12、大同晚报 2026-06-11 转钱江晚报）、「两个月版权 + 流量收益约 18 万元」（中华网 2026-07-01，含流量收益）——时点与口径不同，并列不换算；② <b>用户与估值双口径</b>：注册用户超 3 万 + 日活 20 万（澎湃湃客，截至 2026-03）vs 碳基圈累计用户超 4 万 + 日访问破百万（中华网，2026-07）；估值 3000 万–5000 万元 vs 3000 万元投前 + 300 万元投资意向——「投资意向」不等于完成融资；③ <b>版权法律定性</b>：律师谢执胜认为仅输入简单提示词难体现独创性表达，《七天爱人》可能不属于著作权法意义上的作品——即「卖版权 5 位数」的定性存在争议，律师意见不代表法院认定；④ <b>「AI 音乐教父」</b>为部分网友称谓，非行业认证。
+</div>
+<div class="card"><div class="ct">「举报风波」的两种叙事</div><div class="cb">歌曲爆火后遭部分传统音乐人举报，被质疑「挤压原创音乐人生存空间」「非人力创作无价值」；杨平的回应是「AI 只是音乐创作的辅助工具，并非取代人类创作者，核心的创意构思、风格定位依旧需要人来把控」，并预判 AI 与传统创作将走向融合共生。这场争论恰是本案作为「版权争议样本」的价值所在——争议本身未随报道终结<a class="cref verified" href="#ref-1">[1]</a>。</div></div>
+<div class="card red"><div class="ct">从 130 万亏损到平台创业的风险连续性</div><div class="cb">炒股一年亏 130 万（2024-10 起）→ 全力转向 AI 创业（2025-02 起）→ 平台获投资意向（2026-07），转型叙事由其本人多次公开复盘，媒体口径一致。但「碳基圈」收入模型、融资是否交割、一键创作工具上线状态均未披露，平台生意的验证仍在早期<a class="cref cross" href="#ref-4">[4]</a><a class="cref verified" href="#ref-1">[1]</a>。</div></div>
+<div class="box note">
+  <div class="bt">📌 留白</div>
+  未公开：公司主体工商信息、教程收入构成、碳基圈收入与成本、融资是否交割、10 年商用授权的具体条款与续费成本、《七天爱人》30% 分成的实际到账金额。央广网 4 月报道中的「网站项目」与 7 月的「碳基圈」是否同一主体，信源未明示——同一创始人的两个阶段按站内一人多案例规则分别收录，本案不合并陈述平台数据。澎湃湃客为署名评论文章（知产力/布鲁斯），不代表澎湃社立场，其用户与估值数据按部分映证处理；央广网页面为 GBK 编码，已转码核对全文。
+</div>
+</section>
+
+<section id="sec-9">
+<div class="sec-head"><div class="badge">捌·附</div><h3>资料来源与事实核查</h3><span class="en">Sources &amp; Fact-check</span></div>
+<p class="lead">本深度报告共引用 5 条信源，编号与文末清单一致。上标颜色与文末徽章同色同义：绿 = 已核验（≥2 独立信源交叉），蓝 = 多源印证（单一权威信源可回溯），黄 = 部分映证（自述/转述/单一 B 级信源）。</p>
+<ul>
+<li id="ref-1" class="src"><div class="sh"><span class="idx verified">[1]</span><span class="rt">A</span><span class="st">中央媒体</span></div><div class="ti">用AI写歌单曲版权已卖出5位数 “创作者”回应争议</div><div class="mt"><b>来源：</b>央广网　<b>发布日期：</b>2026-04-08 19:13<br>记者：唐诗敏、昌思荣、王颖（成都电）<br><a href="http://sc.cnr.cn/scpd/jdt/20260408/t20260408_527577675.shtml" target="_blank" rel="noopener">http://sc.cnr.cn/scpd/jdt/20260408/t20260408_527577675.shtml</a></div><div class="note">事实核查：杨平电子科技大学毕业、成都开办「一人公司」、《七天爱人》制作流程（DeepSeek 提示词 → AI 平台选 pop/piano，AI 含量 100%）、版权售予网易云音乐平台获 5 位数收益、遭传统音乐人举报及回应引语、免费版与订阅版版权差异、10 年商业授权、泰和泰律所谢执胜律师观点、AI 音乐一键创作工具与「私密空间」「情感树洞」网站项目均出自此稿（页面为 GBK 编码，已转码核对）。</div></li>
+<li id="ref-2" class="src"><div class="sh"><span class="idx cross">[2]</span><span class="rt">B+</span><span class="st">省级媒体专访（转载链）</span></div><div class="ti">AI写歌获五位数收入，版权问题何解？</div><div class="mt"><b>来源：</b>海报新闻（大众网，转潮新闻）　<b>发布日期：</b>2026-04-12 14:35<br><a href="http://hb.dzwww.com/p/pbgOxIIsWG8.html" target="_blank" rel="noopener">http://hb.dzwww.com/p/pbgOxIIsWG8.html</a></div><div class="note">事实核查：「当时把这首歌卖给了网易云，卖了5万元，还保留了30%的分成权利」、2025-02 上线歌曲与开教程话题、系列视频全网播放量数亿、播放量突破 200 万、AI 音乐平台 MakeBestMusic 授权机制、万能提示词模板、隆安（广州）律所张爱武律师观点均出自此稿；为潮新闻专访的转载版本。</div></li>
+<li id="ref-3" class="src"><div class="sh"><span class="idx partial">[3]</span><span class="rt">B</span><span class="st">地市级晚报</span></div><div class="ti">技术狂奔下规则如何跟上</div><div class="mt"><b>来源：</b>大同晚报（2026-06-11，07 版，据《钱江晚报》）　<b>发布日期：</b>2026-06-11<br><a href="http://epaper.dtnews.cn/dtwb/html/2026-06/11/content_57_290438.htm" target="_blank" rel="noopener">http://epaper.dtnews.cn/dtwb/html/2026-06/11/content_57_290438.htm</a></div><div class="note">事实核查：「版权直接卖出5万元，还保留30%的后续收入分成」「播放量突破200万」「从2025年2月开始分享DeepSeek教程，相关系列视频全网播放量达数亿」及 MakeBestMusic 授权机制、张爱武律师观点与 [2] 同源印证；另含 AI「数字分身」伦理争议背景，本案仅采用杨平相关部分。</div></li>
+<li id="ref-4" class="src"><div class="sh"><span class="idx cross">[4]</span><span class="rt">B</span><span class="st">商业媒体转载（源：新浪）</span></div><div class="ti">网红程序员回应炒股1年亏130万 从暴富梦到AI创业转型</div><div class="mt"><b>来源：</b>中华网（源：新浪）　<b>发布日期：</b>2026-07-01 09:52<br><a href="https://news.china.com/socialgd/10000169/20260701/49581434.html" target="_blank" rel="noopener">https://news.china.com/socialgd/10000169/20260701/49581434.html</a></div><div class="note">事实核查：95 后程序员、「Yapie程序员哥」、2024-10 带 100 万元入市与一年亏 130 万的完整过程、6 月 29 日采访回应、2025-02 起两个月内版权与流量收益约 18 万元、完整 AI 制作流程开源免费教程、全网粉丝 40 万+、「中国 AI 音乐教父」网友称谓、一人公司模式独立运营「碳基圈」（累计用户超 4 万、日访问破百万）、3000 万元投前估值及 300 万元投资意向均出自此稿。</div></li>
+<li id="ref-5" class="src"><div class="sh"><span class="idx partial">[5]</span><span class="rt">B</span><span class="st">湃客署名评论</span></div><div class="ti">AI一人公司的未来不在AI，而在人‌</div><div class="mt"><b>来源：</b>澎湃新闻·湃客（知产力，作者布鲁斯）　<b>发布日期：</b>2026-04-10 08:43<br><a href="https://m.thepaper.cn/newsDetail_forward_32927258" target="_blank" rel="noopener">https://m.thepaper.cn/newsDetail_forward_32927258</a></div><div class="note">事实核查：《七天爱人》网易云音乐 200 万播放量与数千条评论、版权收入五位数、「截至2026年3月，单人运营的网站注册用户超3万、日活突破20万」、天使轮估值 3000 万至 5000 万元均出自此稿；为署名评论文章（文中亦引 MEDVi 反例），不代表澎湃社立场，用户与估值数据按部分映证处理。</div></li>
+</ul>
+<div class="ref-summary">
+  <b>事实核查小结</b>：共 5 条信源，实质独立 5 个（央广网、潮新闻/海报新闻、大同晚报转钱江晚报、中华网转新浪、澎湃湃客）。核验标签分布：🟢 已核验 1 条（[1]）、🔵 多源印证 2 条（[2][4]）、🟡 部分映证 2 条（[3][5]）。评级：A 级 1、B+ 级 1、B 级 3。<b>核心事实「单曲版权 5 万元 + 30% 分成」「播放量 200 万+」「一人公司形态」获 ≥2 独立信源交叉</b>；「两个月约 18 万元」为单一转载链口径（源：新浪），与单曲版权口径时点不同、并列不换算；用户与估值双口径并存，均已标注；平台侧数据由「碳基圈」独立条目收录，两案数据不重复计入。律师观点为专业意见而非司法认定。央广网页面经 GBK 转码核对全文，与信源清单给定要点一致。
+</div>
+</section>
+
+</div>
+
+<section id="related">
+<div class="sec-head"><div class="badge">◎</div><h3>相关案例</h3><span class="en">RELATED CASES</span></div>
+<div class="two">
+  <a class="card" href="../../report/tanjiquan/" style="text-decoration:none;color:inherit;display:block">
+    <div class="ct">碳基圈</div>
+    <div class="cm">同一创始人的平台条目 · 用户 4 万+、日访问 100 万+</div>
+  </a>
+  <a class="card" href="../../report/shengxu-ai/" style="text-decoration:none;color:inherit;display:block">
+    <div class="ct">声序智能（AI 曲谱智能体）</div>
+    <div class="cm">传统民乐垂类工具 · 用户 6000+、3 个月现金流回正</div>
+  </a>
+  <a class="card" href="../../report/lsaiah-music/" style="text-decoration:none;color:inherit;display:block">
+    <div class="ct">AiMakeSong（AI 音乐出海站）</div>
+    <div class="cm">API 订阅站出海 · 自述月收入 1.2 万美元+</div>
+  </a>
+  <a class="card" href="../../report/mars-wave/" style="text-decoration:none;color:inherit;display:block">
+    <div class="ct">MarsWave 火星电波</div>
+    <div class="cm">AI 音频（播客生成）订阅出海 · ARR 300 万美元</div>
+  </a>
+</div>
+</section>
+
+<footer><a href="../../about/">关于本站</a> · <a href="../../updates/">近期动态</a> · <a href="../../push-status/">收录进度</a> · <a href="../../contact/">联系我们</a> · <a href="../../privacy/">隐私政策</a><br>
+  <div class="fin">— 本报告为公开资料整理型案例研究，全部结论标注信源与核验等级 —</div>
+  <a href="../../index.html" style="color:#2980b9">← 返回「国内 AI 一人公司案例墙」</a><br>
+  数据检索截止：2026-11 · 收益与用户均为媒体口径，未经审计，<b>本报告不构成投资建议</b>。引用请以信源链接的原始内容为准。
+</footer>
+
+</body>
+</html>

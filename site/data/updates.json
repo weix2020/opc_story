@@ -4,7 +4,7 @@
     "site": "OPC Story",
     "period": "2026-11",
     "period_label": "2026 年 11 月",
-    "count": 120,
+    "count": 121,
     "natures": [
       "milestone",
       "growth",
@@ -15,7 +15,7 @@
     "nature_count": {
       "risk": 6,
       "status": 26,
-      "quiet": 24,
+      "quiet": 25,
       "growth": 51,
       "milestone": 13
     },
@@ -1263,6 +1263,17 @@
       "nature": "quiet",
       "headline": "11 月未见新披露",
       "detail": "11 月未见新的对外公开数据；最近一次版本披露为 v2.11.11（2026-10-09）；2026-12-01 GitHub API 实测 42,925★。",
+      "metric": ""
+    },
+    {
+      "slug": "qitian-airen",
+      "name": "《七天爱人》AI 音乐（杨平）",
+      "url": "https://opc-story.top/report/qitian-airen/",
+      "track": "内容创作",
+      "date": "2026-11",
+      "nature": "quiet",
+      "headline": "11 月未见新披露",
+      "detail": "11 月未见新的对外公开数据；最近一次披露为 7 月中华网回访（碳基圈用户破 4 万、日访问破百万，两月版权+流量约 18 万元口径）与 4 月央广网/潮新闻的《七天爱人》版权报道。",
       "metric": ""
     },
     {

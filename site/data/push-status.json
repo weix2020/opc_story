@@ -4,13 +4,13 @@
     "site": "https://opc-story.top"
   },
   "progress": {
-    "sitemap_total": 131,
+    "sitemap_total": 132,
     "pushed_total": 60,
-    "pending_total": 71,
+    "pending_total": 72,
     "invalid_total": 0,
     "daily_limit": 10,
     "days_left": 8,
-    "percent": 45.8
+    "percent": 45.5
   },
   "daily": [
     {
@@ -44,10 +44,10 @@
     "https://opc-story.top/report/jiyucheng-apps/",
     "https://opc-story.top/report/lu-guozong/",
     "https://opc-story.top/report/prompt-optimizer/",
+    "https://opc-story.top/report/qitian-airen/",
     "https://opc-story.top/report/trend-radar/",
     "https://opc-story.top/report/weclone/",
     "https://opc-story.top/report/wosheng-vocu/",
-    "https://opc-story.top/report/xiaozhi-esp32/",
-    "https://opc-story.top/report/yao-zhenguo/"
+    "https://opc-story.top/report/xiaozhi-esp32/"
   ]
 }
