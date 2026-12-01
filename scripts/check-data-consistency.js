@@ -300,6 +300,52 @@ function main() {
     warn('*', 'push-status', '未找到 site/data/push-status.json，跳过推送进度校验（运行 node scripts/build-push-status.js 生成）');
   }
 
+  // 7.65 首页内联脚本语法校验
+  // 背景：首页案例墙由内联 <script> 渲染，CASES 数组为手工维护。
+  // 插入条目曾引入「缺尾逗号」语法错误，导致整页案例不渲染，
+  // 且该类错误不经过任何构建步骤，只有运行时才暴露——必须在检查中兜住。
+  {
+    const HOME_FILE = path.join(ROOT, 'site/index.html');
+    const html = fs.readFileSync(HOME_FILE, 'utf8');
+    const inlineScripts = [];
+    html.replace(/<script>([\s\S]*?)<\/script>/g, function (m0, m1) {
+      inlineScripts.push(m1);
+      return m0;
+    });
+    inlineScripts.forEach(function (code, i) {
+      try {
+        new Function(code);
+      } catch (e) {
+        err('*', 'home-js', '首页内联 script[' + i + '] 语法错误：' + e.message +
+          '（案例墙将整页不渲染）');
+      }
+    });
+    const casesArr = html.match(/const CASES = \[[\s\S]*?\];/);
+    if (!casesArr) {
+      err('*', 'home-js', '首页找不到 const CASES 数组定义');
+    } else {
+      const slugs = [];
+      casesArr[0].replace(/s:"([a-z0-9-]+)"/g, function (m0, m1) {
+        slugs.push(m1);
+        return m0;
+      });
+      if (slugs.length !== cases.length) {
+        err('*', 'home-js', '首页 CASES 条数(' + slugs.length + ')与 cases.json 案例数(' +
+          cases.length + ')不一致');
+      }
+      const seen = {};
+      let dup = null;
+      slugs.forEach(function (s) {
+        if (seen[s]) dup = s;
+        seen[s] = true;
+      });
+      if (dup) err('*', 'home-js', '首页 CASES 中 slug 重复：' + dup);
+      cases.forEach(function (c) {
+        if (!seen[c.slug]) err(c.slug, 'home-js', '首页 CASES 缺少该案例的条目');
+      });
+    }
+  }
+
   // 7.7 sitemap 与实际页面一一对应，且末尾斜杠规则统一
   {
     const xml = fs.readFileSync(SITEMAP_FILE, 'utf8');
