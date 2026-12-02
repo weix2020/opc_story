@@ -717,12 +717,49 @@ footer{border-top:2px solid #1e3a5f;margin-top:40px;padding:22px 0 0;text-align:
     });
   }
 
+  /**
+   * 从 URL 参数恢复筛选状态（与首页案例墙的单向同步：
+   * 首页选中赛道后跳转 insights/?track=<赛道>）。
+   * 非法值一律忽略，回落到默认「全部」。
+   */
+  function applyUrlParams() {
+    if (!window.location || !window.location.search) return;
+    var params;
+    try { params = new URLSearchParams(window.location.search); }
+    catch (e) { return; }
+    var track = params.get('track');
+    if (track && META.tracks && META.tracks.indexOf(track) >= 0) {
+      state.track = track;
+      state.page = 1;
+      syncTrackButtons();
+    }
+    var year = params.get('year');
+    var y = parseInt(year, 10);
+    if (y && META.years && META.years.indexOf(y) >= 0) {
+      state.year = String(y);
+      $('#sel-year').value = String(y);
+      state.page = 1;
+    }
+    if (params.get('comp') === '1') {
+      state.comparable = true;
+      $('#chk-comp').checked = true;
+      state.page = 1;
+    }
+    var q = params.get('q');
+    if (q) {
+      state.q = q.slice(0, 50);
+      $('#q').value = state.q;
+      state.page = 1;
+    }
+  }
+
   function boot() {
     fetch('../data/bi.json')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         ALL = d.cases; META = d.meta;
         buildControls();
+        applyUrlParams();
         initCharts();
         render();
       })
