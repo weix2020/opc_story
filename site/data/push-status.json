@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-02",
+    "generated_at": "2026-12-03",
     "site": "https://opc-story.top"
   },
   "progress": {
     "sitemap_total": 132,
-    "pushed_total": 70,
-    "pending_total": 62,
+    "pushed_total": 80,
+    "pending_total": 52,
     "invalid_total": 0,
     "daily_limit": 10,
-    "days_left": 7,
-    "percent": 53
+    "days_left": 6,
+    "percent": 60.6
   },
   "daily": [
     {
@@ -40,18 +40,22 @@
     {
       "date": "2026-12-03",
       "count": 10
+    },
+    {
+      "date": "2026-12-04",
+      "count": 10
     }
   ],
   "next_batch": [
-    "https://opc-story.top/report/yao-zhenguo/",
-    "https://opc-story.top/report/knock-ai/",
-    "https://opc-story.top/report/kuge-kanworld/",
-    "https://opc-story.top/report/late-ming-reborn/",
-    "https://opc-story.top/report/leadmore-ai/",
-    "https://opc-story.top/report/lsaiah-music/",
-    "https://opc-story.top/report/meiju-wuyu/",
-    "https://opc-story.top/report/min-denghua/",
-    "https://opc-story.top/report/moneyprinter-turbo/",
-    "https://opc-story.top/report/mumu-ainovel/"
+    "https://opc-story.top/report/new-api/",
+    "https://opc-story.top/report/nextchat/",
+    "https://opc-story.top/report/nuxtpro/",
+    "https://opc-story.top/report/obsidian-copilot/",
+    "https://opc-story.top/report/one-api/",
+    "https://opc-story.top/report/panghaoyang/",
+    "https://opc-story.top/report/paywallpro/",
+    "https://opc-story.top/report/pdf2zh/",
+    "https://opc-story.top/report/qiguang/",
+    "https://opc-story.top/report/qiuzhi-jingling/"
   ]
 }
