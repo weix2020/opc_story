@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-03",
+    "generated_at": "2026-12-05",
     "site": "https://opc-story.top"
   },
   "progress": {
     "sitemap_total": 132,
-    "pushed_total": 80,
-    "pending_total": 52,
+    "pushed_total": 90,
+    "pending_total": 42,
     "invalid_total": 0,
     "daily_limit": 10,
-    "days_left": 6,
-    "percent": 60.6
+    "days_left": 5,
+    "percent": 68.2
   },
   "daily": [
     {
@@ -44,18 +44,22 @@
     {
       "date": "2026-12-04",
       "count": 10
+    },
+    {
+      "date": "2026-12-05",
+      "count": 10
     }
   ],
   "next_batch": [
-    "https://opc-story.top/report/new-api/",
-    "https://opc-story.top/report/nextchat/",
-    "https://opc-story.top/report/nuxtpro/",
-    "https://opc-story.top/report/obsidian-copilot/",
-    "https://opc-story.top/report/one-api/",
-    "https://opc-story.top/report/panghaoyang/",
-    "https://opc-story.top/report/paywallpro/",
-    "https://opc-story.top/report/pdf2zh/",
-    "https://opc-story.top/report/qiguang/",
-    "https://opc-story.top/report/qiuzhi-jingling/"
+    "https://opc-story.top/report/raphael-ai/",
+    "https://opc-story.top/report/redink/",
+    "https://opc-story.top/report/sakura-journey/",
+    "https://opc-story.top/report/shengxu-ai/",
+    "https://opc-story.top/report/sifengrui/",
+    "https://opc-story.top/report/simen-ai/",
+    "https://opc-story.top/report/sitesfy/",
+    "https://opc-story.top/report/snowie-ai/",
+    "https://opc-story.top/report/sword-sect/",
+    "https://opc-story.top/report/tanjiquan/"
   ]
 }
