@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-05",
+    "generated_at": "2026-12-06",
     "site": "https://opc-story.top"
   },
   "progress": {
     "sitemap_total": 132,
-    "pushed_total": 90,
-    "pending_total": 42,
+    "pushed_total": 100,
+    "pending_total": 32,
     "invalid_total": 0,
     "daily_limit": 10,
-    "days_left": 5,
-    "percent": 68.2
+    "days_left": 4,
+    "percent": 75.8
   },
   "daily": [
     {
@@ -48,18 +48,22 @@
     {
       "date": "2026-12-05",
       "count": 10
+    },
+    {
+      "date": "2026-12-06",
+      "count": 10
     }
   ],
   "next_batch": [
-    "https://opc-story.top/report/raphael-ai/",
-    "https://opc-story.top/report/redink/",
-    "https://opc-story.top/report/sakura-journey/",
-    "https://opc-story.top/report/shengxu-ai/",
-    "https://opc-story.top/report/sifengrui/",
-    "https://opc-story.top/report/simen-ai/",
-    "https://opc-story.top/report/sitesfy/",
-    "https://opc-story.top/report/snowie-ai/",
-    "https://opc-story.top/report/sword-sect/",
-    "https://opc-story.top/report/tanjiquan/"
+    "https://opc-story.top/report/tata-pose/",
+    "https://opc-story.top/report/tianzhiling/",
+    "https://opc-story.top/report/videolingo/",
+    "https://opc-story.top/report/wabo-tech/",
+    "https://opc-story.top/report/wai-paper-phone/",
+    "https://opc-story.top/report/wangteng-export/",
+    "https://opc-story.top/report/weizhishu/",
+    "https://opc-story.top/report/wushi-ai/",
+    "https://opc-story.top/report/wutong-ai/",
+    "https://opc-story.top/report/xiaomao-light/"
   ]
 }
