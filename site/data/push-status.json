@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-06",
+    "generated_at": "2026-12-07",
     "site": "https://opc-story.top"
   },
   "progress": {
     "sitemap_total": 132,
-    "pushed_total": 100,
-    "pending_total": 32,
+    "pushed_total": 110,
+    "pending_total": 22,
     "invalid_total": 0,
     "daily_limit": 10,
-    "days_left": 4,
-    "percent": 75.8
+    "days_left": 3,
+    "percent": 83.3
   },
   "daily": [
     {
@@ -52,18 +52,22 @@
     {
       "date": "2026-12-06",
       "count": 10
+    },
+    {
+      "date": "2026-12-07",
+      "count": 10
     }
   ],
   "next_batch": [
-    "https://opc-story.top/report/tata-pose/",
-    "https://opc-story.top/report/tianzhiling/",
-    "https://opc-story.top/report/videolingo/",
-    "https://opc-story.top/report/wabo-tech/",
-    "https://opc-story.top/report/wai-paper-phone/",
-    "https://opc-story.top/report/wangteng-export/",
-    "https://opc-story.top/report/weizhishu/",
-    "https://opc-story.top/report/wushi-ai/",
-    "https://opc-story.top/report/wutong-ai/",
-    "https://opc-story.top/report/xiaomao-light/"
+    "https://opc-story.top/report/xiaotianle/",
+    "https://opc-story.top/report/xingjing-engine/",
+    "https://opc-story.top/report/xingzhi-tech/",
+    "https://opc-story.top/report/xinyang-trade/",
+    "https://opc-story.top/report/yanbian-qingmei/",
+    "https://opc-story.top/report/ye-chunjun/",
+    "https://opc-story.top/report/yijing-cards/",
+    "https://opc-story.top/report/yinxing-sanjie/",
+    "https://opc-story.top/report/youchai/",
+    "https://opc-story.top/report/zhang-sir/"
   ]
 }
