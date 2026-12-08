@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-07",
+    "generated_at": "2026-12-08",
     "site": "https://opc-story.top"
   },
   "progress": {
     "sitemap_total": 132,
-    "pushed_total": 110,
-    "pending_total": 22,
+    "pushed_total": 120,
+    "pending_total": 12,
     "invalid_total": 0,
     "daily_limit": 10,
-    "days_left": 3,
-    "percent": 83.3
+    "days_left": 2,
+    "percent": 90.9
   },
   "daily": [
     {
@@ -56,18 +56,22 @@
     {
       "date": "2026-12-07",
       "count": 10
+    },
+    {
+      "date": "2026-12-08",
+      "count": 10
     }
   ],
   "next_batch": [
-    "https://opc-story.top/report/xiaotianle/",
-    "https://opc-story.top/report/xingjing-engine/",
-    "https://opc-story.top/report/xingzhi-tech/",
-    "https://opc-story.top/report/xinyang-trade/",
-    "https://opc-story.top/report/yanbian-qingmei/",
-    "https://opc-story.top/report/ye-chunjun/",
-    "https://opc-story.top/report/yijing-cards/",
-    "https://opc-story.top/report/yinxing-sanjie/",
-    "https://opc-story.top/report/youchai/",
-    "https://opc-story.top/report/zhang-sir/"
+    "https://opc-story.top/report/zhang-zhengqian/",
+    "https://opc-story.top/report/zhongxin-shutong/",
+    "https://opc-story.top/report/zombie-cleaner/",
+    "https://opc-story.top/report/zuowenshuo/",
+    "https://opc-story.top/data-notes/",
+    "https://opc-story.top/method/",
+    "https://opc-story.top/what-is-opc/",
+    "https://opc-story.top/about/",
+    "https://opc-story.top/push-status/",
+    "https://opc-story.top/updates/"
   ]
 }
