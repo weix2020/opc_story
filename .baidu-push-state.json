@@ -119,7 +119,17 @@
     "https://opc-story.top/report/yijing-cards/",
     "https://opc-story.top/report/yinxing-sanjie/",
     "https://opc-story.top/report/youchai/",
-    "https://opc-story.top/report/zhang-sir/"
+    "https://opc-story.top/report/zhang-sir/",
+    "https://opc-story.top/report/zhang-zhengqian/",
+    "https://opc-story.top/report/zhongxin-shutong/",
+    "https://opc-story.top/report/zombie-cleaner/",
+    "https://opc-story.top/report/zuowenshuo/",
+    "https://opc-story.top/data-notes/",
+    "https://opc-story.top/method/",
+    "https://opc-story.top/what-is-opc/",
+    "https://opc-story.top/about/",
+    "https://opc-story.top/push-status/",
+    "https://opc-story.top/updates/"
   ],
   "dates": {
     "2026-11-26": [
@@ -265,6 +275,18 @@
       "https://opc-story.top/report/yinxing-sanjie/",
       "https://opc-story.top/report/youchai/",
       "https://opc-story.top/report/zhang-sir/"
+    ],
+    "2026-12-09": [
+      "https://opc-story.top/report/zhang-zhengqian/",
+      "https://opc-story.top/report/zhongxin-shutong/",
+      "https://opc-story.top/report/zombie-cleaner/",
+      "https://opc-story.top/report/zuowenshuo/",
+      "https://opc-story.top/data-notes/",
+      "https://opc-story.top/method/",
+      "https://opc-story.top/what-is-opc/",
+      "https://opc-story.top/about/",
+      "https://opc-story.top/push-status/",
+      "https://opc-story.top/updates/"
     ]
   },
   "invalid": []
