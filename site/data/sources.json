@@ -15133,7 +15133,7 @@
       "track": "垂直应用",
       "report_url": "https://opc-story.top/report/simen-ai/",
       "source_count": 12,
-      "sources_hash": "a76b54ed0f4db165",
+      "sources_hash": "243c8aca5672dcc8",
       "sources": [
         {
           "ref": 1,
@@ -15185,7 +15185,7 @@
           "note": "事实核查：全文回溯完成。「奇绩创坛 30 万美金天使轮」「本科赚到第一笔 10 万元」「拒绝数千万元并购」「做药不做糖」、Simen 功能含视频剪辑等出自此稿；与 [1][4][5] 交叉一致，系「近 4000 万投资」的最早公开报道之一。",
           "claims": [
             "信源： 融资状态 读研期间获奇绩创坛超 200 万元天使轮（长江日报系列稿口径为「30 万美金」）；2025 年带产品赴京融资，现场演示后投资人仅追问两个产品细节便让其自填金额与薪资，敲定 4000 万元投资——长江日报与九派新闻明确表述为「字节跳动」，央视网表述为「头部机构近 4000 万元」，且无对赌协议、",
-            "读研（金融工程硕士） 将 AI 接入飞书群聊，开源社区一战成名 独立开发支持图片、视频交互的飞书 AI 项目，在 GitHub 声名鹊起（对应开源仓库 Leizhenpeng/feishu-chatgpt，一手核验存在，与报道描述高度吻合）；获奇绩创坛超 200 万元天使轮投资。"
+            "读研（金融工程硕士） 将 AI 接入飞书群聊，开源社区一战成名 独立开发支持图片、视频交互的飞书 AI 项目，在 GitHub 声名鹊起（对应开源仓库，现为 ConnectAI-E/feishu-openai，一手核验存在，与报道描述高度吻合）；获奇绩创坛超 200 万元天使轮投资。"
           ],
           "cited": true
         },
@@ -15221,7 +15221,7 @@
           "note": "事实核查：全文回溯完成。「高中自学编程、大学时经营一人公司、连续两次成功创业、十人极客军团、产品尚未发布便获近 4000 万元投资」出自此稿，与 [3][4] 交叉；报道时点早于央视网约三个月。",
           "claims": [
             "信源： 团队演变 单枪匹马起步：赴京融资时一人到场，飞书高层曾因开源项目专程飞武汉，见到创始人时才发现其只是一名研一学生；现约 10 人团队、平均年龄 20 岁出头，一半非科班（电影学、心理学的开源爱好者），校园面试七八十人筛出「全校最喜欢写代码的人」，大二实习生月薪 5000 元；工商参保人数 4 人（2025 年报口径",
-            "读研（金融工程硕士） 将 AI 接入飞书群聊，开源社区一战成名 独立开发支持图片、视频交互的飞书 AI 项目，在 GitHub 声名鹊起（对应开源仓库 Leizhenpeng/feishu-chatgpt，一手核验存在，与报道描述高度吻合）；获奇绩创坛超 200 万元天使轮投资。"
+            "读研（金融工程硕士） 将 AI 接入飞书群聊，开源社区一战成名 独立开发支持图片、视频交互的飞书 AI 项目，在 GitHub 声名鹊起（对应开源仓库，现为 ConnectAI-E/feishu-openai，一手核验存在，与报道描述高度吻合）；获奇绩创坛超 200 万元天使轮投资。"
           ],
           "cited": true
         },
@@ -15284,13 +15284,13 @@
           "level": "cross",
           "rating": "A",
           "type": "开源仓库（一手）",
-          "title": "Leizhenpeng/feishu-chatgpt · 飞书 AI 对话机器人开源仓库（GitHub）",
+          "title": "ConnectAI-E/feishu-openai · 飞书 AI 对话机器人开源仓库（GitHub，原 Leizhenpeng/feishu-chatgpt）",
           "publisher": "GitHub",
           "date": null,
           "date_iso": null,
-          "url": "https://github.com/Leizhenpeng/feishu-chatgpt",
+          "url": "https://github.com/ConnectAI-E/feishu-openai",
           "domain": "github.com",
-          "note": "事实核查：一手核验仓库真实存在，为「AI 接入飞书群聊」方向的机器人项目（Docker/Serverless 等多种部署方式，关联 ConnectAI-E 社区），与 [1][3] 描述的读研期开源项目高度吻合；作者 ID「Leizhenpeng」与「雷圳鹏」拼音一致，但仓库页面未标注中文实名，对应关系为合理推断（推断依据已如实标注）。star 数未在本次抓取中获取，不作引用。",
+          "note": "事实核查：一手核验仓库真实存在，为「AI 接入飞书群聊」方向的机器人项目（Docker/Serverless 等多种部署方式，关联 ConnectAI-E 社区），与 [1][3] 描述的读研期开源项目高度吻合；作者 ID「Leizhenpeng」与「雷圳鹏」拼音一致，但仓库页面未标注中文实名，对应关系为合理推断（推断依据已如实标注）。 仓库已于改名后迁至 ConnectAI-E 组织并更名为 feishu-openai （2026-12-10 API 实测，旧路径保留 301 重定向），本条一手锚点相应更新为新路径。star 数未在本次抓取中获取，不作引用。",
           "claims": [
             "信源： 融资状态 读研期间获奇绩创坛超 200 万元天使轮（长江日报系列稿口径为「30 万美金」）；2025 年带产品赴京融资，现场演示后投资人仅追问两个产品细节便让其自填金额与薪资，敲定 4000 万元投资——长江日报与九派新闻明确表述为「字节跳动」，央视网表述为「头部机构近 4000 万元」，且无对赌协议、无硬性业绩考核、无时间限",
             "24 岁（约 2023-2024） 开源项目商业化：飞书 AI 系统集成生意年营收数百万元 为头部企业提供飞书 AI 系统集成，背靠大厂渠道、拥有稳定现金流（自述口径）；飞书相关高层专程飞武汉，见到创始人时才发现其只是一名研一学生。"
@@ -19491,23 +19491,23 @@
       "track": "内容创作",
       "report_url": "https://opc-story.top/report/gpt-sovits/",
       "source_count": 11,
-      "sources_hash": "df1c77140f624f97",
+      "sources_hash": "054dc11ebb9697cc",
       "sources": [
         {
           "ref": 1,
           "level": "verified",
           "rating": "A",
           "type": "GitHub API（一手实测）",
-          "title": "RVC-Boss/GPT-SoVITS 仓库元数据",
+          "title": "bilibili/GPT-SoVITS 仓库元数据（主仓库，原 RVC-Boss/GPT-SoVITS 已转为 fork）",
           "publisher": "GitHub REST API",
           "date": null,
           "date_iso": null,
-          "url": "https://api.github.com/repos/RVC-Boss/GPT-SoVITS",
+          "url": "https://api.github.com/repos/bilibili/GPT-SoVITS",
           "domain": "api.github.com",
-          "note": "事实核查：Star 64,420、Fork 6,782、开放 Issue 911、MIT 许可、Python、创建时间 UTC 2024-01-14T18:05:21Z（北京时间 2024-01-15，与案例墙锚点 ✓ 一致）、最后提交 2026-10-31——全部为 API 结构化字段，一手实测。",
+          "note": "事实核查：Star 64,498、Fork 6,836、开放 Issue 920、MIT 许可、Python、创建时间 UTC 2024-01-14T18:05:21Z（北京时间 2024-01-15，与案例墙锚点 ✓ 一致）、最后提交 2026-11-11——全部为 API 结构化字段，一手实测。 仓库归属变更 ：主仓库已由个人账号 RVC-Boss 转入 bilibili 组织（owner type 现为 Organization），原路径 RVC-Boss/GPT-SoVITS 自 2026-11-23 起为该主仓的 fork（173★），本条一手锚点相应改指主仓。",
           "claims": [
-            "伍 数据表现 Metrics 指标 数值 时点 信源 GitHub Star 64,420 2026-11-13 API 实测（时点值，随时间变动） GitHub Fork 6,782 2026-11-13 API 实测 开放 Issue 911 2026-11-13 API 实测（社区活跃度佐证） 仓库创建 UTC 2024-01-14T18:05:21Z（北京时间 2024…",
-            "420 2026-11-13 API 实测（时点值，随时间变动） GitHub Fork 6,782 2026-11-13 API 实测 开放 Issue 911 2026-11-13 API 实测（社区活跃度佐证） 仓库创建 UTC 2024-01-14T18:05:21Z（北京时间 2024-01-15）✓ 与案例墙锚点一致 创建时间戳 最后提交 2026-10-31（活跃…"
+            "伍 数据表现 Metrics 指标 数值 时点 信源 GitHub Star 64,498 2026-12-10 API 实测（时点值，随时间变动） GitHub Fork 6,836 2026-12-10 API 实测 开放 Issue 920 2026-12-10 API 实测（社区活跃度佐证） 仓库创建 UTC 2024-01-14T18:05:21Z（北京时间 2024…",
+            "498 2026-12-10 API 实测（时点值，随时间变动） GitHub Fork 6,836 2026-12-10 API 实测 开放 Issue 920 2026-12-10 API 实测（社区活跃度佐证） 仓库创建 UTC 2024-01-14T18:05:21Z（北京时间 2024-01-15）✓ 与案例墙锚点一致 创建时间戳 最后提交 2026-11-11（活跃…"
           ],
           "cited": true
         },
@@ -19520,7 +19520,7 @@
           "publisher": "GitHub 仓库",
           "date": null,
           "date_iso": null,
-          "url": "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md",
+          "url": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
           "domain": "github.com",
           "note": "事实核查：官方功能口径——Zero-shot TTS（5 秒样本）、Few-shot TTS（1 分钟微调）、跨语种（英/日/韩/粤/中）；版本链 v1→v2→v3→v4→v2Pro→v2ProPlus 及 RTF 实测数据（0.028 @4060Ti / 0.014 @4090 / 0.526 @M4 CPU）均出自原文；Windows 整合包文件名含日期 20250228（v3lora）。",
           "claims": [
@@ -19645,7 +19645,7 @@
           "date_iso": null,
           "url": "https://gpt-sovits.com/",
           "domain": "gpt-sovits.com",
-          "note": "事实核查：两站均非官方域名（官方渠道为 GitHub 仓库与 B 站账号 [3]），页面星标数据与 API 实测值 [1] 严重不符（38.2K vs 64,420），仅作为「仿冒/滞后信息站」风险证据收录，其功能描述不作为事实依据。",
+          "note": "事实核查：两站均非官方域名（官方渠道为 GitHub 仓库与 B 站账号 [3]），页面星标数据与 API 实测值 [1] 严重不符（38.2K vs 64,498），仅作为「仿冒/滞后信息站」风险证据收录，其功能描述不作为事实依据。",
           "claims": [
             "信源： RVC 变声器创始人，要让所有人都能免费享受到科技进步带来的成果。",
             "oVITS-v2 设为一键 Netflix 级本地化配音的 TTS 后端（gpt_sovits_tts.py 接口） ； 学术引用 ：声纹归因研究将其四个大版本列为基准系统 ； 商业 API ：未检索到官方商业 API 或付费服务——官方口径为「无任何合作，声称官网/收费的均为诈骗」 ，其能力仅以自部署形态被第三方间接商用（第三方站点口径） 。"
@@ -20887,7 +20887,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/chatgptbox/",
       "source_count": 12,
-      "sources_hash": "23404a7ac3b21460",
+      "sources_hash": "030e1539b923e199",
       "sources": [
         {
           "ref": 1,
@@ -20934,9 +20934,9 @@
           "publisher": "api.github.com",
           "date": null,
           "date_iso": null,
-          "url": "https://api.github.com/repos/josStorer/chatGPTBox",
+          "url": "https://api.github.com/repos/ChatGPTBox-dev/chatGPTBox",
           "domain": "api.github.com",
-          "note": "事实核查：stargazers 10,774、forks 880、open issues 228、watchers 49、created 2023-03-15、pushed 2026-11-12、MIT、JavaScript、owner 为 Organization「ChatGPTBox-dev」、topics 含 chrome/edge/firefox/safari 扩展——全部为本次 API 直接实测值。",
+          "note": "事实核查：stargazers 10,797、forks 884、open issues 235、created 2023-03-15、pushed 2026-12-09、MIT、JavaScript、owner 为 Organization「ChatGPTBox-dev」、topics 含 chrome/edge/firefox/safari 扩展——全部为本次 API 直接实测值。仓库已由个人账号 josStorer 转入 ChatGPTBox-dev 组织（原路径保留 301 重定向），本条一手锚点相应改指规范路径。",
           "claims": [
             "信源： 多端矩阵 README 提供五端安装入口：Chrome（2023-03-19 上架）、Edge、Firefox、Safari（macOS）、Android，另可从 GitHub Release 手动安装；支持移动设备使用。",
             "2023-03-19 Chrome 商店首发，个人身份上架 第三方监控记录商店发布时间为 2023 年 3 月 19 日，发布者 jos Storer（独立发布者）；Edge 端 listing 创建时间另有 2023-03-23 口径。"
@@ -21029,7 +21029,7 @@
           "note": "事实核查：直连抓取被商店反爬拦截（返回空），listing 内容经 ExtScope [4] 快照全文复现（商店描述、截图、评分分布逐字一致）并与搜索结果交叉；URL 经 README [1] 官方安装徽章确认，商店页可达性与存在性判定为已核验。",
           "claims": [
             "2023 年春 进入中文互联网工具盘点，多端快速铺开 36 氪「普通人用得上的 GPT 免费工具」盘点收录，称其为「集合多种小工具的浏览器插件」，并提及适配 B 站、知乎等站点、右键直接总结视频；同年 README 已挂出 Chrome/Edge/Firefox/Safari/Android 五端入口与移动端支持截",
-            "026-11-13 实测 最后代码推送 2026-11-12（活跃维护中） 2026-11-13 实测 最新版本 v2.7.2（CI 自动发布） 2026-11-01 发布 Chrome 商店用户 约 2 万（第三方监控口径；案例池底稿历史口径约 3 万，双口径并存、以实测为准） 2026-11 快照（7 日增长 0%，稳态） Chrome 商店评分 4.5 / 5（119 条…"
+            "026-12-10 实测 最后代码推送 2026-12-09（活跃维护中） 2026-12-10 实测 最新版本 v2.7.2（CI 自动发布） 2026-11-01 发布 Chrome 商店用户 约 2 万（第三方监控口径；案例池底稿历史口径约 3 万，双口径并存、以实测为准） 2026-11 快照（7 日增长 0%，稳态） Chrome 商店评分 4.5 / 5（119 条…"
           ],
           "cited": true
         },
@@ -21047,7 +21047,7 @@
           "note": "事实核查：By JosStorer、评分 4.90、版本 2.7.2 / 最后更新 2026-11-01（与 Releases [11] 互证）、listing 创建 2023-03-23（Edge 端口径，与 Chrome 端 2023-03-19 并列存档）；其「5,568 Users」疑为 Edge 端统计且口径不明，本报告未采信。",
           "claims": [
             "2023 年春 进入中文互联网工具盘点，多端快速铺开 36 氪「普通人用得上的 GPT 免费工具」盘点收录，称其为「集合多种小工具的浏览器插件」，并提及适配 B 站、知乎等站点、右键直接总结视频；同年 README 已挂出 Chrome/Edge/Firefox/Safari/Android 五端入口与移动端支持截图，官方演示",
-            "2026-11-12 / 11-13 实测收口：仍在活跃维护 仓库最后推送 2026-11-12；2026-11-13 API 实测星标 10,774、fork 880、open issues 228、watchers 49——发布三年半后仍保持个人节奏的持续迭代。"
+            "2026-12-09 / 12-10 实测收口：仍在活跃维护 仓库最后推送 2026-12-09；2026-12-10 API 实测星标 10,797、fork 884、open issues 235、watchers 49——发布三年半后仍保持个人节奏的持续迭代。"
           ],
           "cited": true
         },
@@ -21081,7 +21081,7 @@
           "domain": "github.com",
           "note": "事实核查：最新 Release v2.7.2 发布于 2026-11-01（github-actions[bot] 自动发布、tag 于 2026-10-31 创建）——CI 自动发版工作流的直接证据；与 Edge 端第三方记录的「2.7.2 / 2026-11-01」互证。",
           "claims": [
-            "2026-11-12 / 11-13 实测收口：仍在活跃维护 仓库最后推送 2026-11-12；2026-11-13 API 实测星标 10,774、fork 880、open issues 228、watchers 49——发布三年半后仍保持个人节奏的持续迭代。",
+            "2026-12-09 / 12-10 实测收口：仍在活跃维护 仓库最后推送 2026-12-09；2026-12-10 API 实测星标 10,797、fork 884、open issues 235、watchers 49——发布三年半后仍保持个人节奏的持续迭代。",
             "This extension does not collect your data. You can verify it by conducting a global search for `fetch(` and `XMLHttpRequest(` in the code to find all network"
           ],
           "cited": true
