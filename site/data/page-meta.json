@@ -1,43 +1,43 @@
 {
   "meta": {
-    "generated_at": "2026-12-01"
+    "generated_at": "2026-12-10"
   },
   "pages": {
     "about/index.html": {
-      "fingerprint": "c54b3ead7d71b3ca",
-      "lastmod": "2026-12-01"
+      "fingerprint": "e9f2b939907320d4",
+      "lastmod": "2026-12-10"
     },
     "all/index.html": {
-      "fingerprint": "6a9cebb2d5d47b0d",
-      "lastmod": "2026-12-01"
+      "fingerprint": "80875c5f6f3629df",
+      "lastmod": "2026-12-10"
     },
     "contact/index.html": {
-      "fingerprint": "f25e909c4b75f8de",
-      "lastmod": "2026-11-26"
+      "fingerprint": "b84428accfcf54ca",
+      "lastmod": "2026-12-10"
     },
     "data-notes/index.html": {
-      "fingerprint": "6e03273ffe8d245a",
-      "lastmod": "2026-12-01"
+      "fingerprint": "00ebb2d410b9d310",
+      "lastmod": "2026-12-10"
     },
     "index.html": {
       "fingerprint": "21795ed0ac8ac451",
       "lastmod": "2026-12-01"
     },
     "insights/index.html": {
-      "fingerprint": "27e2444a894496c3",
-      "lastmod": "2026-12-01"
+      "fingerprint": "bf5760e2f3a58332",
+      "lastmod": "2026-12-10"
     },
     "method/index.html": {
-      "fingerprint": "298795004c2a7929",
-      "lastmod": "2026-12-01"
+      "fingerprint": "e833b66530fbf2af",
+      "lastmod": "2026-12-10"
     },
     "privacy/index.html": {
-      "fingerprint": "16f24e8059a04270",
-      "lastmod": "2026-11-26"
+      "fingerprint": "194b4158ba74bd84",
+      "lastmod": "2026-12-10"
     },
     "push-status/index.html": {
-      "fingerprint": "93daead157019af3",
-      "lastmod": "2026-12-01"
+      "fingerprint": "2ea0dce776ca97a1",
+      "lastmod": "2026-12-10"
     },
     "report/aichu-dai/index.html": {
       "fingerprint": "3a6fc208a7a4470c",
@@ -480,12 +480,12 @@
       "lastmod": "2026-11-30"
     },
     "what-is-opc/index.html": {
-      "fingerprint": "31c2ea8eadec1133",
-      "lastmod": "2026-12-01"
+      "fingerprint": "a7f9374701329670",
+      "lastmod": "2026-12-10"
     },
     "updates/index.html": {
-      "fingerprint": "0be4ac2b871cea6e",
-      "lastmod": "2026-12-01"
+      "fingerprint": "4148955db8e4eca0",
+      "lastmod": "2026-12-10"
     },
     "report/aiwok-wedding/index.html": {
       "fingerprint": "fbc81be4e42cdd7d",

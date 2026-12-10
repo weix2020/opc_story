@@ -464,6 +464,140 @@ function main() {
     }
   }
 
+  // 7.10 页面文案中的数量口径必须与 cases.json 一致
+  //
+  // 背景：案例总数此前被硬编码在多处 HTML 文案里（all 页 title/desc/og、
+  // 洞察页 h1 与 KPI、updates 页相关页链接、各页页脚、llms-full.txt 等），
+  // 新增案例后这些数字不会自动跟随，线上出现过「标题写 120、JSON-LD 写 121」
+  // 以及「洞察页 h1 写 110、KPI 写 121」的自相矛盾。数据层校验查不到文案层，
+  // 因此必须单独兜住：任何页面出现与 cases.json 案例数不符的数量口径即报错。
+  {
+    const N = cases.length;
+    const AS_OF = (JSON.parse(fs.readFileSync(CASES_FILE, 'utf8')).meta || {}).generated_at || '';
+
+    /* 只校验站点级页面：报告页的「N 条信源」等数字是各案例自身的量，与全站案例数无关 */
+    const SITE_PAGES = [
+      'index.html', 'all/index.html', 'insights/index.html', 'updates/index.html',
+      'about/index.html', 'contact/index.html', 'privacy/index.html',
+      'method/index.html', 'what-is-opc/index.html', 'data-notes/index.html',
+      'push-status/index.html', '404.html'
+    ];
+
+    /* 「N 个 / N 例」后接案例类名词时，N 必须等于全站案例数。
+       注意：「N 个页面」指的是站点页面总数（sitemap 条数），与案例数不是同一口径，
+       因此不能纳入本项校验——它由 7.7 的 sitemap 一致性负责。 */
+    const COUNT_PATTERNS = [
+      /(\d{1,4})\s*(?:个|例|条)\s*(?:AI 一人公司案例|一人公司案例|案例)/g,
+      /(\d{1,4})\s*(?:个|例)\s*AI 一人公司/g,
+      /(?:收录|全量|全部|全站|共|累计|现有)\s*(\d{1,4})\s*(?:个|例|条)(?![^，。]{0,6}页面)/g
+    ];
+
+    SITE_PAGES.forEach(function (rel) {
+      const f = path.join(SITE_DIR, rel);
+      if (!fs.existsSync(f)) return;
+      const html = fs.readFileSync(f, 'utf8');
+      /* 去掉 JSON-LD 与 script，避免把结构化数据里的数字重复计入 */
+      const plain = html.replace(/<script[\s\S]*?<\/script>/gi, ' ');
+
+      COUNT_PATTERNS.forEach(function (re) {
+        re.lastIndex = 0;
+        let m;
+        while ((m = re.exec(plain)) !== null) {
+          const num = parseInt(m[1], 10);
+          if (num === N) continue;
+          /* 「页面」是站点页面总数口径，由 7.7 负责，此处跳过 */
+          if (/页面/.test(m[0])) continue;
+          err(rel, 'copy-count', '页面文案中的数量「' + m[0].trim() + '」与实际案例数(' + N + ')不符');
+        }
+      });
+
+      /* 页脚统一口径：收录 N 例 · 数据检索截止 <日期> */
+      const footer = plain.match(/收录\s*(\d{1,4})\s*例\s*·\s*(?:数据检索截止|更新于)\s*([\d-]+)/);
+      if (footer) {
+        if (parseInt(footer[1], 10) !== N) {
+          err(rel, 'copy-count', '页脚收录数(' + footer[1] + ')与实际案例数(' + N + ')不符');
+        }
+        if (AS_OF && footer[2] !== AS_OF) {
+          err(rel, 'copy-count', '页脚截止日期(' + footer[2] + ')与 cases.json 的 generated_at(' + AS_OF + ')不符');
+        }
+      }
+    });
+
+    /* JSON-LD：ItemList 的 numberOfItems 必须等于实际条目数与案例数 */
+    SITE_PAGES.concat([]).forEach(function (rel) {
+      const f = path.join(SITE_DIR, rel);
+      if (!fs.existsSync(f)) return;
+      const html = fs.readFileSync(f, 'utf8');
+      const ldM = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+      if (!ldM) return;
+      let ld;
+      try { ld = JSON.parse(ldM[1]); } catch (e) {
+        err(rel, 'copy-count', 'JSON-LD 解析失败：' + e.message);
+        return;
+      }
+      const graph = ld['@graph'] || [ld];
+      graph.forEach(function (node) {
+        if (node['@type'] !== 'ItemList') return;
+        const n = (node.itemListElement || []).length;
+        if (node.numberOfItems !== undefined && node.numberOfItems !== n) {
+          err(rel, 'copy-count', 'JSON-LD ItemList 的 numberOfItems(' + node.numberOfItems + ')与实际条目数(' + n + ')不符');
+        }
+        if (n !== N) {
+          err(rel, 'copy-count', 'JSON-LD ItemList 条目数(' + n + ')与实际案例数(' + N + ')不符');
+        }
+      });
+    });
+
+    /* 赛道计数：all 页的分组标题与 nav 锚点计数必须等于 cases.json 的实际分布 */
+    {
+      const allFile = path.join(SITE_DIR, 'all/index.html');
+      if (fs.existsSync(allFile)) {
+        const allHtml = fs.readFileSync(allFile, 'utf8');
+        const actualTracks = {};
+        cases.forEach(function (c) { actualTracks[c.track] = (actualTracks[c.track] || 0) + 1; });
+
+        /* 分组计数：<section class="grp" id="作品型"> … <span>16 例</span>
+           分组标题用展示名（营销 · 电商、工具 · 客户端），赛道以 section 的 id 为准 */
+        const groups = {};
+        let gm;
+        const gRe = /<section class="grp" id="([^"]+)">[\s\S]{0,200}?<span>(\d{1,4}) 例<\/span>/g;
+        while ((gm = gRe.exec(allHtml)) !== null) groups[gm[1]] = parseInt(gm[2], 10);
+        TRACKS.forEach(function (t) {
+          if (groups[t] === undefined) return;
+          if (groups[t] !== actualTracks[t]) {
+            err('all', 'copy-count', 'all 页「' + t + '」分组计数(' + groups[t] + ')与实际分布(' + actualTracks[t] + ')不符');
+          }
+        });
+
+        /* nav 锚点计数：<a href="#作品型">作品型 16</a>（href 即赛道原名） */
+        const navs = {};
+        let nm;
+        const nRe = /<a href="#([^"]+)">[^<]*?\s*(\d{1,4})<\/a>/g;
+        while ((nm = nRe.exec(allHtml)) !== null) navs[nm[1]] = parseInt(nm[2], 10);
+        TRACKS.forEach(function (t) {
+          if (navs[t] === undefined) return;
+          if (navs[t] !== actualTracks[t]) {
+            err('all', 'copy-count', 'all 页导航「' + t + '」计数(' + navs[t] + ')与实际分布(' + actualTracks[t] + ')不符');
+          }
+        });
+      }
+    }
+
+    /* llms.txt / llms-full.txt：面向 LLM 的数据集说明，数量必须同步 */
+    ['llms.txt', 'llms-full.txt'].forEach(function (rel) {
+      const f = path.join(SITE_DIR, rel);
+      if (!fs.existsSync(f)) return;
+      const txt = fs.readFileSync(f, 'utf8');
+      let m;
+      const re = /收录\s*(\d{1,4})\s*个/g;
+      while ((m = re.exec(txt)) !== null) {
+        if (parseInt(m[1], 10) !== N) {
+          err(rel, 'copy-count', '收录数(' + m[1] + ')与实际案例数(' + N + ')不符');
+        }
+      }
+    });
+  }
+
   // 8. 汇总输出
   const byCheck = function (list) {
     const m = {};
