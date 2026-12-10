@@ -129,7 +129,9 @@
     "https://opc-story.top/what-is-opc/",
     "https://opc-story.top/about/",
     "https://opc-story.top/push-status/",
-    "https://opc-story.top/updates/"
+    "https://opc-story.top/updates/",
+    "https://opc-story.top/contact/",
+    "https://opc-story.top/privacy/"
   ],
   "dates": {
     "2026-11-26": [
@@ -287,6 +289,10 @@
       "https://opc-story.top/about/",
       "https://opc-story.top/push-status/",
       "https://opc-story.top/updates/"
+    ],
+    "2026-12-10": [
+      "https://opc-story.top/contact/",
+      "https://opc-story.top/privacy/"
     ]
   },
   "invalid": []
