@@ -5166,7 +5166,7 @@
       "track": "内容创作",
       "report_url": "https://opc-story.top/report/redink/",
       "source_count": 11,
-      "sources_hash": "85de7566d35d8752",
+      "sources_hash": "9b112b716fc50cd5",
       "sources": [
         {
           "ref": 1,
@@ -5254,7 +5254,7 @@
           "note": "事实核查：三档月付（68/138/298 元，600/1500/4000 积分）、三档年卡（588/1188/2588 元）、积分套餐（138/268/718 元）、加量包（158/468 元）、单篇消耗 65–100 积分、质量档/速度档模型与耗时、不自动续费与失败退分机制、「红墨会员 68 元/月起」官方 FAQ 口径均出自此页；与指南页 [7] 及案例墙底稿收费口径一致。",
           "claims": [
             "信源： 社区位置 被 HelloGitHub 收录（标签：Web 应用 / LLM 应用 / Python / AIGC），过去 7 天仍获 17 颗星；第三方工具站评价「作者默子响应极快，用户反馈的 bug 常在一顿饭时间内修复」。",
-            "2026-10-16 → 11-11 星标持续爬坡：5632★ → 5705★ 第三方观测平台 2026-10-16 记录 5632★/1050 forks；本报告 2026-11-11 经 GitHub API 实测 5705★、1055 forks、20 个 open issues。"
+            "2026-10-16 → 11-11 星标持续爬坡：5632★ → 5,782★ 第三方观测平台 2026-10-16 记录 5632★/1050 forks；本报告 2026-12-10 经 GitHub API 实测 5,782★、1,062 forks、21 个 open issues。"
           ],
           "cited": true
         },
@@ -5271,7 +5271,7 @@
           "domain": "m.163.com",
           "note": "事实核查：「作者默子是一位在杭州创业的 AI 开发者」「逻辑顺畅、审美在线」评价、三步玩法、Docker 部署命令（端口 12398）、CC BY-NC-SA 4.0 协议及商用需授权说法出自此稿；协议与部署细节均被一手 README [1] 交叉印证，作者身份为其自述/转述口径，按 C 级收录。",
           "claims": [
-            "2026-06-30 v1.4.3 + 最后一次 push：开源仓库停更 大纲默认页数改为 5 页、图片服务商链路模块化；此后截至 2026-11-11 仓库再无代码提交——开发重心明显转向在线版运营。",
+            "2026-06-30 v1.4.3 + 最后一次 push：开源仓库停更 大纲默认页数改为 5 页、图片服务商链路模块化；此后截至 2026-12-10 仓库再无代码提交（2026-11-27 仅一次 README 文档更新）——开发重心明显转向在线版运营。",
             "信源： 转折二：Docker 一键部署 + AI 结对编程，把一人工程效率拉满 仓库创建次日即发布 Docker 官方镜像，自部署门槛压到一行 docker run；v1.4.2 致谢 Claude Opus 4.5「智能代码辅助与开发支持」，更新日志里连修五处后端 bug、清理五个前端内存泄漏——一名贡献者完成前后端双栈 + 测试"
           ],
           "cited": true
@@ -5308,7 +5308,7 @@
           "note": "事实核查：Python/Flask 后端 + Vue 3 前端、自托管 Web 应用定位与一手 [1] 一致；观测星标值仅用于刻画爬坡轨迹，不作精确值引用。",
           "claims": [
             "叁 创业路径复盘 Key Turns 转折一：把「生成结果可用」做成产品审美，在图片模型的痛点上差异化 AI 生图长期卡在「图中文字乱码」与「风格不统一」两个点上，而封面文字恰是小红书封面的命门。",
-            "代码贡献者 1 人（个人仓库，非组织） 2026-11 查询 近 7 天新增星标 +17（仍在自然增长） 2026-11 中旬抓取 星标爬坡轨迹 4.5K+（2026 上半年口径）→ 5.1K（博客标题口径）→ 5632（第三方观测 2026-10-16）→ 5705（API 实测 2026-11-11） 2026 年内 在线版付费门槛 68 元/月起 · 注册送 50 积分 …"
+            "代码贡献者 1 人（个人仓库，非组织） 2026-11 查询 近 7 天新增星标 +17（仍在自然增长） 2026-11 中旬抓取 星标爬坡轨迹 4.5K+（2026 上半年口径）→ 5.1K（博客标题口径）→ 5632（第三方观测 2026-10-16）→ 5,782（API 实测 2026-12-10） 2026 年内 在线版付费门槛 68 元/月起 · 注册送 50 积分…"
           ],
           "cited": true
         },
@@ -5343,7 +5343,7 @@
           "domain": "xiaokefu.com.cn",
           "note": "事实核查：「5.1K Star」历史星标口径与「智能三步工作流」表述出自此稿；星标值仅用于爬坡轨迹，产品描述与一手 [1] 一致。",
           "claims": [
-            "实测 代码贡献者 1 人（个人仓库，非组织） 2026-11 查询 近 7 天新增星标 +17（仍在自然增长） 2026-11 中旬抓取 星标爬坡轨迹 4.5K+（2026 上半年口径）→ 5.1K（博客标题口径）→ 5632（第三方观测 2026-10-16）→ 5705（API 实测 2026-11-11） 2026 年内 在线版付费门槛 68 元/月起 · 注册送 50 …"
+            "实测 代码贡献者 1 人（个人仓库，非组织） 2026-11 查询 近 7 天新增星标 +17（仍在自然增长） 2026-11 中旬抓取 星标爬坡轨迹 4.5K+（2026 上半年口径）→ 5.1K（博客标题口径）→ 5632（第三方观测 2026-10-16）→ 5,782（API 实测 2026-12-10） 2026 年内 在线版付费门槛 68 元/月起 · 注册送 50…"
           ],
           "cited": true
         },
@@ -5360,7 +5360,7 @@
           "domain": null,
           "note": "事实核查：对标表中四个同类项目的星标（133k+ / 21.6k / 19k / 3.3k）均为案例墙既有核验值（2026-10/11 时点），本报告不重复回溯，引用时已注明时点属性。",
           "claims": [
-            "时点值） 信源 红墨 RedInk 默子（HisMax，00 后杭州） 一句话生成整套小红书图文 在线版订阅 68 元/月起 + 开源商业授权 5705★（2026-11-11 实测） MoneyPrinterTurbo harry0703 输入主题自动出文案/素材/字幕/配音的高清短视频生成器 变现未公开（星标最高） 133k+★（案例墙既有核验值） HivisionIDPh…",
+            "点值） 信源 红墨 RedInk 默子（HisMax，00 后杭州） 一句话生成整套小红书图文 在线版订阅 68 元/月起 + 开源商业授权 5,782★（2026-12-10 实测） MoneyPrinterTurbo harry0703 输入主题自动出文案/素材/字幕/配音的高清短视频生成器 变现未公开（星标最高） 133k+★（案例墙既有核验值） HivisionIDPh…",
             "实测） MoneyPrinterTurbo harry0703 输入主题自动出文案/素材/字幕/配音的高清短视频生成器 变现未公开（星标最高） 133k+★（案例墙既有核验值） HivisionIDPhotos 林泽毅（Zeyi-Lin，西电学生开发者） 轻量 AI 证件照工具，可离线自部署 开源生态为主 21.6k★（案例墙既有核验值） VideoLingo Huansher…"
           ],
           "cited": true
@@ -5654,7 +5654,7 @@
       "track": "内容创作",
       "report_url": "https://opc-story.top/report/mumu-ainovel/",
       "source_count": 16,
-      "sources_hash": "1bd20a75e38b3f62",
+      "sources_hash": "6426c7002444f912",
       "sources": [
         {
           "ref": 1,
@@ -5669,7 +5669,7 @@
           "domain": "github.com",
           "note": "事实核查：时点数据以 API 实测为准；星标随时间变动。",
           "claims": [
-            "壹 案例档案 Case Profile MuMuAINovel 是 2026 年国内「开源 × 自部署」AI 内容工具赛道中 唯一定位长篇小说工作流 的个人项目：把百万字长篇最难的「角色一致性、伏笔回收、世界观自洽」工程化成角色卡、伏笔时间线与批量挂机生成——由未公开真名的独立开发者主导，一年做到 GitHub 3310 星 。",
+            "壹 案例档案 Case Profile MuMuAINovel 是 2026 年国内「开源 × 自部署」AI 内容工具赛道中 唯一定位长篇小说工作流 的个人项目：把百万字长篇最难的「角色一致性、伏笔回收、世界观自洽」工程化成角色卡、伏笔时间线与批量挂机生成——由未公开真名的独立开发者主导，一年做到 GitHub 3,403 星 。",
             "信源： 创作者 GitHub 账号 xiamuceer-j，公开昵称「夏目侧耳」，真名、年龄、职业、所在地均未公开；账号注册于 2024-11-12，名下 23 个公开仓库；在项目 390 次提交中独占 362 次。"
           ],
           "cited": true
@@ -5688,7 +5688,7 @@
           "note": "事实核查：角色/组织卡、伏笔管理（未回收提醒+可视化时间线）、拆书、职业等级体系（修仙境界/魔法等级）、LinuxDO OAuth、PostgreSQL 多用户、80-150 用户高并发档、赞助权益、MuMu の API 站充值联动、CrazyToken 表格均出自此文件原文。",
           "claims": [
             "信源： 创作者 GitHub 账号 xiamuceer-j，公开昵称「夏目侧耳」，真名、年龄、职业、所在地均未公开；账号注册于 2024-11-12，名下 23 个公开仓库；在项目 390 次提交中独占 362 次。",
-            "信源： 成功迹象 GitHub 3310★ / 639 forks（2026-11-12 实测，时点值会变动）；linux.do（L 站）、NGA、摸鱼派等社区自发传播；README 内置 QQ 交流群；已形成赞助与自营 API 生态的轻商业化结构（详见肆）。"
+            "信源： 成功迹象 GitHub 3,403★ / 639 forks（2026-12-10 实测，时点值会变动）；linux.do（L 站）、NGA、摸鱼派等社区自发传播；README 内置 QQ 交流群；已形成赞助与自营 API 生态的轻商业化结构（详见肆）。"
           ],
           "cited": true
         },
@@ -5706,7 +5706,7 @@
           "note": "事实核查：公开昵称「夏目侧耳」与网名 xiamuceer-j 对应；真名等身份信息页面未载，按匿名处理。",
           "claims": [
             "信源： 产品形态 核心形态是「代码开源 + 用户自部署」；作者另运营官方在线实例「MuMuのAI小说」（LinuxDO OAuth 登录），充当演示站与自用站。",
-            "2025-10-30 MuMuAINovel 仓库创建并开源 GitHub API created_at 为 2025-10-30（UTC）；「建仓即开源、一年到 3310★」是本案时间基线。"
+            "2025-10-30 MuMuAINovel 仓库创建并开源 GitHub API created_at 为 2025-10-30（UTC）；「建仓即开源、一年到 3,403★」是本案时间基线。"
           ],
           "cited": true
         },
@@ -5723,7 +5723,7 @@
           "domain": "mumuverse.space",
           "note": "事实核查：页面自述与仓库 description 及 README 一致；该站为仓库 homepage 字段指向地址。",
           "claims": [
-            "信源： 成功迹象 GitHub 3310★ / 639 forks（2026-11-12 实测，时点值会变动）；linux.do（L 站）、NGA、摸鱼派等社区自发传播；README 内置 QQ 交流群；已形成赞助与自营 API 生态的轻商业化结构（详见肆）。",
+            "信源： 成功迹象 GitHub 3,403★ / 639 forks（2026-12-10 实测，时点值会变动）；linux.do（L 站）、NGA、摸鱼派等社区自发传播；README 内置 QQ 交流群；已形成赞助与自营 API 生态的轻商业化结构（详见肆）。",
             "世界观自动生成）→ 角色卡与关系图谱 → 伏笔管理 → 1→N 大纲展开 → 批量挂机生成 → 章节精修；外延含拆书导入、知识库（向量语义检索）、MCP 插件、提示词工坊 2. 面向客群 核心客群为网文作者与长篇创作者（修仙境界、拆书「呼声高」均为网文场景信号）；次级为 linux.do 系技术玩家（自部署/NAS）与创意团队 3. 解决痛点 供给端：对话式 AI 写长篇必「崩…"
           ],
           "cited": true
@@ -5735,8 +5735,8 @@
           "type": "社区讨论（NGA）",
           "title": "想用 ai 写小说，有无好用的软件/框架/agent 推荐（NGA 漩涡书院）",
           "publisher": "NGA 玩家社区",
-          "date": "2026-03-05 核验： 2026-11-12 全文抓取成功（curl 直连 403 系反爬，经代理抓取成功）",
-          "date_iso": "2026-03-05",
+          "date": "2026-12-10 核验： 2026-11-12 全文抓取成功（curl 直连 403 系反爬，经代理抓取成功）",
+          "date_iso": "2026-12-10",
           "url": "https://bbs.nga.cn/read.php?tid=46310781",
           "domain": "bbs.nga.cn",
           "note": "事实核查：楼主求自动管理大纲/角色/伏笔的 AI 写小说工具，自答并列三个开源项目；另有「不如 vibe 手搓」的理性回帖。",
@@ -5849,8 +5849,8 @@
           "domain": "github.com",
           "note": "事实核查：v1.5.5 含社区贡献者 PR 与 SSRF 防护说明；v1.5.7 新增知识库/向量语义检索；v1.5.8 更新 MuMu API 地址与赞助商表格。",
           "claims": [
-            "2026-11-12（检索时点） 3310★ / 639 forks / 10 位贡献者 最近一次推送 2026-11-07，项目活跃维护中；案例墙底稿 3.3k★（2026-10/11 口径）与实测一致。",
-            "实测）／案例墙底稿 3.3k★ 2026-11-12 实测／2026-10/11 口径 Forks 639 2026-11-12 实测 贡献者 10 人（本人 362 commits 绝对主导） 2026-11-12 实测 版本节奏 约 100 天发布 v1.5.4→v1.5.8 共 5 版 2026-07-28 → 11-06 维护状态 最近一次 push 2026-11-0…"
+            "$12026-12-10（检索时点） 3,403★ / 639 forks / 10 位贡献者 最近一次推送 2026-11-07，项目活跃维护中；案例墙底稿 3.3k★（2026-10/11 口径）与实测一致。",
+            "实测）／案例墙底稿 3.3k★ 2026-12-10 实测／2026-10/11 口径 Forks 639 2026-12-10 实测 贡献者 10 人（本人 362 commits 绝对主导） 2026-12-10 实测 版本节奏 约 100 天发布 v1.5.4→v1.5.8 共 5 版 2026-07-28 → 11-06 维护状态 最近一次 push 2026-11-0…"
           ],
           "cited": true
         },
@@ -5885,7 +5885,7 @@
           "domain": "heatdrop.ai",
           "note": "事实核查：定性描述「self-hosted web app … with character cards」与一手 [2] 一致；数据仅作交叉参考，时点以 GitHub API 实测 [1] 为准。",
           "claims": [
-            "版本节奏 约 100 天发布 v1.5.4→v1.5.8 共 5 版 2026-07-28 → 11-06 维护状态 最近一次 push 2026-11-07，open issues 仅 6 个 2026-11-12 查询 第三方收录 heatdrop 等第三方仓库索引页收录（定性：self-hosted 结构化小说创作环境） 2026-11 查询 社区规模 QQ 交流群（人数…"
+            "版本节奏 约 100 天发布 v1.5.4→v1.5.8 共 5 版 2026-07-28 → 11-06 维护状态 最近一次 push 2026-11-07，open issues 仅 6 个 2026-12-10 查询 第三方收录 heatdrop 等第三方仓库索引页收录（定性：self-hosted 结构化小说创作环境） 2026-11 查询 社区规模 QQ 交流群（人数…"
           ],
           "cited": true
         },
@@ -5896,7 +5896,7 @@
           "type": "主流门户行业报道",
           "title": "AI 吞掉网文流量，底层作者正被「无声清退」",
           "publisher": "腾讯新闻",
-          "date": "2025-10-09 核验： 2026-11-12 HTTP 200 实测可达",
+          "date": "2025-10-09 核验： 2026-12-10 HTTP 200 实测可达",
           "date_iso": "2025-10-09",
           "url": "http://news.qq.com/rain/a/20251009A0596G00",
           "domain": "news.qq.com",
@@ -5913,8 +5913,8 @@
           "type": "主流门户行业报道",
           "title": "有人称用 AI 48 小时生成 500 万字小说月入过万，是暴富神话还是搅浑网文圈？",
           "publisher": "腾讯新闻",
-          "date": "2026-03-08 核验： 2026-11-12 HTTP 200 实测可达",
-          "date_iso": "2026-03-08",
+          "date": "2026-12-10 核验： 2026-12-10 HTTP 200 实测可达",
+          "date_iso": "2026-12-10",
           "url": "https://news.qq.com/rain/a/20260308Q02XLE00",
           "domain": "news.qq.com",
           "note": "事实核查：AI 批量生成网文的技术可行性 vs 落地变现困境、网文圈态度分化等行业争议出自此稿；说明「挂机写作」类工具所处舆论环境，非针对本案。",
@@ -5930,8 +5930,8 @@
           "type": "问答（口径错误素材）",
           "title": "MuMuAINovel 如何部署？（中关村在线问答，三个回答全答错）",
           "publisher": "ZOL 问答",
-          "date": "未标注 核验： 2026-11-12 HTTP 200 实测可达",
-          "date_iso": "2026-11-12",
+          "date": "未标注 核验： 2026-12-10 HTTP 200 实测可达",
+          "date_iso": "2026-12-10",
           "url": "https://wap.zol.com.cn/ask/x_36263546.html",
           "domain": "wap.zol.com.cn",
           "note": "事实核查：三个回答均误将 MuMuAINovel 当作网易闭源产品，与一手事实 [1] [2] 相反——收录为「名称混淆、出圈有限」的反面佐证，其内容不作为事实依据。",
@@ -12132,7 +12132,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/trend-radar/",
       "source_count": 5,
-      "sources_hash": "51c247317b86b3c5",
+      "sources_hash": "c1f09a3e1e7d136d",
       "sources": [
         {
           "ref": 1,
@@ -12145,10 +12145,10 @@
           "date_iso": null,
           "url": "https://api.github.com/repos/sansan0/TrendRadar",
           "domain": "api.github.com",
-          "note": "事实核查：stargazers_count 64,006、forks_count 24,938、created_at 2025-04-28、license GPL-3.0、pushed_at 2026-11-29、最新 tag v6.12.0；contributors 端点实测 sansan0 290 次、第二名 Ryan02I5 3 次。星标数为时点值会随时间变动。",
+          "note": "事实核查：stargazers_count 64,281、forks_count 24,978、created_at 2025-04-28、license GPL-3.0、pushed_at 2026-12-06、最新 tag v6.12.0；contributors 端点实测 sansan0 290 次、第二名 Ryan02I5 3 次。星标数为时点值会随时间变动。",
           "claims": [
-            "仓库创建于 2025-04-28（GitHub API 实测），约 19 个月获 64,006★，2026-03 曾连续一周位居 GitHub Trending 每日第一 。",
-            "贡献者结构极端集中：290 次提交来自 sansan0 本人，第二名贡献者仅 3 次（2026-12-01 API 实测） 。"
+            "仓库创建于 2025-04-28（GitHub API 实测），约 19 个月获 64,281★，2026-03 曾连续一周位居 GitHub Trending 每日第一 。",
+            "贡献者结构极端集中：290 次提交来自 sansan0 本人，第二名贡献者仅 3 次（2026-12-10 API 实测） 。"
           ],
           "cited": true
         },
@@ -12201,8 +12201,8 @@
           "domain": "developer.cloud.tencent.com.cn",
           "note": "事实核查：全文回溯完成。「24K Star」「连续一周的每日 TOP1 国产项目」「11+ 主流平台热搜实时获取」「X 博文阅读量 19W+」均出自此稿；与 [1] 增长轨迹、[3] 官网 Trending 记录交叉印证。",
           "claims": [
-            "仓库创建于 2025-04-28（GitHub API 实测），约 19 个月获 64,006★，2026-03 曾连续一周位居 GitHub Trending 每日第一 。",
-            "信源： 成功迹象（时点值） GitHub 64,006★ / 24,938 fork（2026-12-01 API 实测） ；增长轨迹：2025-11-12 第三方评测时 7,876★ → 2026-03-16 腾讯云报道时 24K★ → 2026-12-01 实测 64,006★；官网展示 GitHub Trending 第一累计 23 天 ，腾讯云报道其为「连续一周每日 T…"
+            "仓库创建于 2025-04-28（GitHub API 实测），约 19 个月获 64,281★，2026-03 曾连续一周位居 GitHub Trending 每日第一 。",
+            "信源： 成功迹象（时点值） GitHub 64,281★ / 24,978 fork（2026-12-10 API 实测） ；增长轨迹：2025-11-12 第三方评测时 7,876★ → 2026-03-16 腾讯云报道时 24K★ → 2026-12-10 实测 64,281★；官网展示 GitHub Trending 第一累计 23 天 ，腾讯云报道其为「连续一周每日 T…"
           ],
           "cited": true
         },
@@ -12219,7 +12219,7 @@
           "domain": "vampireachao.github.io",
           "note": "事实核查：全文回溯完成。「Star 7876+ / Fork 5313+」「35 个平台热点聚合」「13 种 AI 工具」为 2025-11-12 时点口径，用于补齐增长轨迹起点；该时点值低于后续报道值属正常增长，非口径冲突。",
           "claims": [
-            "信源： 成功迹象（时点值） GitHub 64,006★ / 24,938 fork（2026-12-01 API 实测） ；增长轨迹：2025-11-12 第三方评测时 7,876★ → 2026-03-16 腾讯云报道时 24K★ → 2026-12-01 实测 64,006★；官网展示 GitHub Trending 第一累计 23 天 ，腾讯云报道其为「连续一周每日 T…",
+            "信源： 成功迹象（时点值） GitHub 64,281★ / 24,978 fork（2026-12-10 API 实测） ；增长轨迹：2025-11-12 第三方评测时 7,876★ → 2026-03-16 腾讯云报道时 24K★ → 2026-12-10 实测 64,281★；官网展示 GitHub Trending 第一累计 23 天 ，腾讯云报道其为「连续一周每日 T…",
             "信源： 在案例墙中的位置 案例库既有工具型案例集中于「对话 / 翻译 / 视频 / 照片」等生产力场景，直接用户多为开发者或创作者。"
           ],
           "cited": true
@@ -12233,7 +12233,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/prompt-optimizer/",
       "source_count": 5,
-      "sources_hash": "5294b3ff4e58ed1d",
+      "sources_hash": "6985363491a34f09",
       "sources": [
         {
           "ref": 1,
@@ -12246,9 +12246,9 @@
           "date_iso": null,
           "url": "https://api.github.com/repos/linshenkx/prompt-optimizer",
           "domain": "api.github.com",
-          "note": "事实核查：stargazers_count 42,925、forks_count 4,820、created_at 2025-02-12、license 字段 NOASSERTION；contributors 端点实测 linshenkx 1,065 次、第二名 hexart 66 次；LICENSE 文件实测为 AGPL-3.0 附项目声明（故 API 识别为 Other）。星标数为时点值会随时间变动。",
+          "note": "事实核查：stargazers_count 43,471、forks_count 4,820、created_at 2025-02-12、license 字段 NOASSERTION；contributors 端点实测 linshenkx 1,065 次、第二名 hexart 66 次；LICENSE 文件实测为 AGPL-3.0 附项目声明（故 API 识别为 Other）。星标数为时点值会随时间变动。",
           "claims": [
-            "信源： 成功迹象（时点值） GitHub 42,925★ / 4,818 fork（2026-12-01 API 实测） ；第三方评测 2026-10-03 时点 36.2K★ / 4,182 fork，安全扫描「safe」 ；EveryDev.ai 记录最新版本 v2.11.11（2026-10-09）持续迭代 。",
+            "信源： 成功迹象（时点值） GitHub 43,471★ / 4,869 fork（2026-12-10 API 实测） ；第三方评测 2026-10-03 时点 36.2K★ / 4,182 fork，安全扫描「safe」 ；EveryDev.ai 记录最新版本 v2.11.11（2026-10-09）持续迭代 。",
             "信源： 在案例墙中的位置 案例库的「开发者工具」案例集中于模型路由（claude-code-router）、舆情分析（BettaFish）、信息聚合（TrendRadar）等「围绕模型做基础设施」的方向；本案是第一个直接优化「人与模型对话界面」本身——prompt——的工具，且以「一套代码 × 五种形态」的多端"
           ],
           "cited": true
@@ -12285,7 +12285,7 @@
           "note": "事实核查：全文回溯完成。「2020 届毕业生、主攻 Java 大数据开发、偏好独立设计与实现」出自其对作者 About 页的转述；博客格言「韶华未褪，且炼时光」、v2.1.0（2025-01-19）至 v2.11.11（2026-10-09）版本轨迹、「开源多平台提示词工作台」定位、AGPL-3.0 + 自愿捐赠链接（无订阅付费计划）均出自此页；身份信息为第三方转述口径，按 cross 处理。",
           "claims": [
             "信源： 开发者 linshenkx，化名「且炼时光」，个人博客格言「韶华未褪，且炼时光」；第三方开发者目录 EveryDev.ai 依据其 About 页核实：2020 届毕业生，主攻 Java 大数据开发（Hadoop/Spark/Flink、Kubernetes、Docker），偏好独立设计与实现 。",
-            "信源： 成功迹象（时点值） GitHub 42,925★ / 4,818 fork（2026-12-01 API 实测） ；第三方评测 2026-10-03 时点 36.2K★ / 4,182 fork，安全扫描「safe」 ；EveryDev.ai 记录最新版本 v2.11.11（2026-10-09）持续迭"
+            "信源： 成功迹象（时点值） GitHub 43,471★ / 4,869 fork（2026-12-10 API 实测） ；第三方评测 2026-10-03 时点 36.2K★ / 4,182 fork，安全扫描「safe」 ；EveryDev.ai 记录最新版本 v2.11.11（2026-10-09）持续迭"
           ],
           "cited": true
         },
@@ -13424,7 +13424,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/aiclient-2-api/",
       "source_count": 13,
-      "sources_hash": "282ddf25cbd2583d",
+      "sources_hash": "6470da7808527327",
       "sources": [
         {
           "ref": 1,
@@ -13437,7 +13437,7 @@
           "date_iso": null,
           "url": "https://api.github.com/repositories/1022937426",
           "domain": "api.github.com",
-          "note": "事实核查：星标 8,979、fork 1,402、创建 2025-07-20、JavaScript、GPL-3.0、open issues 10、最近推送 2026-11-08 均为 API 原始返回；与 [6] Trendshift 页面显示值（9k/1.5k/43 contributors）交叉一致；底稿「约 8.9k★」口径吻合。",
+          "note": "事实核查：星标 9,049、fork 1,406、创建 2025-07-20、JavaScript、GPL-3.0、open issues 10、最近推送 2026-12-10 均为 API 原始返回；与 [6] Trendshift 页面显示值（9k/1.5k/43 contributors）交叉一致；底稿「约 8.9k★」口径吻合。",
           "claims": [
             "信源： 创业者 GitHub 账号 justlovemaki，公开资料显示名「何夕2077」、定位湖北武汉，账号 2016 年 10 月注册（40 个公开仓库、310 关注者）；真名未公开，未见公开受访报道。",
             "信源： 公司 / 商业状态 个人账号运营、开源免费、无付费墙；README 设赞助商位（PackyCode 等 API 中转服务商的返佣优惠码）；是否注册公司、有无团队化均未检索到公开信息；营收数据未披露。"
@@ -13457,7 +13457,7 @@
           "domain": "github.com",
           "note": "事实核查：显示名、位置、注册时间、仓库数为 API 原始返回；「真名未公开」即基于此——显示名与网名均非实名证件信息，无媒体报道可交叉。",
           "claims": [
-            "信源： 成功迹象 GitHub 星标 8,979、fork 1,402（2026-11-12 API 一手实测）；Docker Hub 官方页面标注拉取量 100K+，与 README 徽章口径互证；曾登 Trendshift 趋势榜第 2、GitHub Trending 最好成绩第 2。",
+            "信源： 成功迹象 GitHub 星标 9,049、fork 1,406（2026-12-10 API 一手实测）；Docker Hub 官方页面标注拉取量 100K+，与 README 徽章口径互证；曾登 Trendshift 趋势榜第 2、GitHub Trending 最好成绩第 2。",
             "2025-07-20 AIClient-2-API 仓库创建 项目上线初期即瞄准「Gemini CLI / Kiro 客户端额度 API 化」这一缝隙需求；此后由个人账号持续维护至今。"
           ],
           "cited": true
@@ -13583,7 +13583,7 @@
           "domain": "github.com",
           "note": "事实核查：v3.6.6.3（2026-11-08）、v3.6.5（11-05）、v3.6.4（11-03）、v3.6.3.1（10-26）、v3.6.2（10-21）为 API 原始返回；v3.6.5 插件信任安全变更与 README 更新日志「2026.11.04」条目互证（差一日系时区口径）。",
           "claims": [
-            "2026-11-12（本报告检索日） 星标 8,979、fork 1,402、Docker 拉取 100K+ 近 61 天新增 214 星、54 fork、18 个合并 PR；最近推送 2026-11-08，项目处于活跃维护状态。",
+            "2026-12-10（本报告检索日） 星标 9,049、fork 1,406、Docker 拉取 100K+ 近 61 天新增 214 星、54 fork、18 个合并 PR；最近推送 2026-11-08，项目处于活跃维护状态。",
             "第 2 名；GitHub Trending 最好第 2 名（2026-01→05） 2026-11 查询 近 61 天增长 +214 星 / +54 fork / 18 个合并 PR 2026-09-13 → 11-12 最新版本 v3.6.6.3（2026-11-08 发布）；10-11 月共 5 个 release 2026-11-08 npm 分发 @mseep/aicl…"
           ],
           "cited": true
@@ -13653,7 +13653,7 @@
           "date_iso": null,
           "url": null,
           "domain": null,
-          "note": "事实核查：底稿星标与 Docker 口径经本次 GitHub API / Docker Hub 一手查询复验吻合（8,979★、100K+）；锚点 2025 年经仓库创建时间（2025-07-20）精确化。对标案例 one-api / new-api / claude-code-router 数据引自该底稿的既有核验值。",
+          "note": "事实核查：底稿星标与 Docker 口径经本次 GitHub API / Docker Hub 一手查询复验吻合（9,049★、100K+）；锚点 2025 年经仓库创建时间（2025-07-20）精确化。对标案例 one-api / new-api / claude-code-router 数据引自该底稿的既有核验值。",
           "claims": [
             "one-api、new-api、claude-code-router 为案例墙既有核验案例（星标为案例墙 2026-10/11 时点核验值 ）；ccx 与反代同类项目数据取自 Trendshift 与技术横评。"
           ],
@@ -15360,14 +15360,14 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/claude-code-router/",
       "source_count": 13,
-      "sources_hash": "8b69cf3cdb34653f",
+      "sources_hash": "c42e97dd0c0d50da",
       "sources": [
         {
           "ref": 1,
           "level": "cross",
           "rating": "A",
           "type": "GitHub API 一手实测",
-          "title": "musistudio/claude-code-router 仓库元数据（星标 38,127、Fork 3,206、创建 2025-02-25、首提交 2025-02-26）",
+          "title": "musistudio/claude-code-router 仓库元数据（星标 38,558、Fork 3,259、创建 2025-02-25、首提交 2025-02-26）",
           "publisher": "GitHub REST API（api.github.com/repos/musistudio/claude-code-router 及 commits/users 端点）",
           "date": null,
           "date_iso": null,
@@ -15394,7 +15394,7 @@
           "note": "事实核查：README 原文确认——「本地模型网关与控制平面」定位、10 类支持 Agent、12 类内置 provider（含 Moonshot/Kimi Code）、Our Sponsors 12 家厂商（部分链接带 aff/utm 返佣参数）、Ko-fi/PayPal/支付宝/微信收款通道。与 [4][9] 描述交叉一致。",
           "claims": [
             "信源： 创业者 musistudio（GitHub 昵称显示为「musi」，坐标杭州，个人简介 Focusing on AI，2016 年注册 GitHub，个人主页公开仓库 194 个、粉丝 642） ； 真名未公开 ，未检索到公开实名报道。",
-            "信源： 成功迹象（时点值） GitHub 星标 38,127、Fork 3,206（2026-11-13 API 实测） ；第三方目录 MeshKore 2026-10-10 索引值 37,985★、EveryDev.ai 记录 36,000+★，量级互证 ；Kimi（Moonshot"
+            "信源： 成功迹象（时点值） GitHub 星标 38,558、Fork 3,259（2026-12-10 API 实测） ；第三方目录 MeshKore 2026-10-10 索引值 37,985★、EveryDev.ai 记录 36,000+★，量级互证 ；Kimi（Moonshot"
           ],
           "cited": true
         },
@@ -15501,8 +15501,8 @@
           "domain": "meshkore.com",
           "note": "事实核查：完整镜像「Thanks to Kimi for sponsoring this project!」段落（Kimi K3 内置 provider 预设、一键导入 Kimi Code 订阅）；星标索引 37,985（2026-10-10）；作者 X 账号 @musistudio2026。Kimi 赞助为第三方快照口径，与 [9] 互证但非独立权威，按 partial 处理。",
           "claims": [
-            "信源： 成功迹象（时点值） GitHub 星标 38,127、Fork 3,206（2026-11-13 API 实测） ；第三方目录 MeshKore 2026-10-10 索引值 37,985★、EveryDev.ai 记录 36,000+★，量级互证 ；Kimi（Moonshot AI）曾以具",
-            "成功迹象（时点值） GitHub 星标 38,127、Fork 3,206（2026-11-13 API 实测） ；第三方目录 MeshKore 2026-10-10 索引值 37,985★、EveryDev.ai 记录 36,000+★，量级互证 ；Kimi（Moonshot AI）曾以具名赞助方身份出现并作为内置 provider 预设 。"
+            "信源： 成功迹象（时点值） GitHub 星标 38,558、Fork 3,259（2026-12-10 API 实测） ；第三方目录 MeshKore 2026-10-10 索引值 37,985★、EveryDev.ai 记录 36,000+★，量级互证 ；Kimi（Moonshot AI）曾以具",
+            "成功迹象（时点值） GitHub 星标 38,558、Fork 3,259（2026-12-10 API 实测） ；第三方目录 MeshKore 2026-10-10 索引值 37,985★、EveryDev.ai 记录 36,000+★，量级互证 ；Kimi（Moonshot AI）曾以具名赞助方身份出现并作为内置 provider 预设 。"
           ],
           "cited": true
         },
@@ -15519,7 +15519,7 @@
           "domain": "everydev.ai",
           "note": "事实核查：记录「创建于 2025 年 2 月、36,000+ stars、3,000 forks、Kimi（Moonshot K3）listed as a named sponsor and built-in provider preset」——与 [1][8] 量级互证；页面本次直连受限，标注核验方式。",
           "claims": [
-            "信源： 成功迹象（时点值） GitHub 星标 38,127、Fork 3,206（2026-11-13 API 实测） ；第三方目录 MeshKore 2026-10-10 索引值 37,985★、EveryDev.ai 记录 36,000+★，量级互证 ；Kimi（Moonshot AI）曾以具名赞助方身份出现并作为内置 provider 预设 。",
+            "信源： 成功迹象（时点值） GitHub 星标 38,558、Fork 3,259（2026-12-10 API 实测） ；第三方目录 MeshKore 2026-10-10 索引值 37,985★、EveryDev.ai 记录 36,000+★，量级互证 ；Kimi（Moonshot AI）曾以具名赞助方身份出现并作为内置 provider 预设 。",
             "2026-09 → 10 生态左右互搏：厂商官方通道上线 vs CCR 升级「控制平面」 Kimi 开放平台官方文档给出 Claude Code 直连 Kimi 的 Anthropic 兼容端点配置 ；极客公园梳理终端 Agent 替代方案时亦以「Claude Code 国内使用局限」为背景命题 。"
           ],
           "cited": true
@@ -17287,7 +17287,7 @@
       "track": "内容创作",
       "report_url": "https://opc-story.top/report/hivision-idphotos/",
       "source_count": 10,
-      "sources_hash": "ed5bb0768abb5da9",
+      "sources_hash": "a5d3a88524223622",
       "sources": [
         {
           "ref": 1,
@@ -17300,7 +17300,7 @@
           "date_iso": null,
           "url": "https://github.com/Zeyi-Lin/HivisionIDPhotos",
           "domain": "github.com",
-          "note": "事实核查：API 实测 stars 21,721 / forks 2,532 / watch 93 / Apache-2.0 / Python / created 2023-06-18 / pushed 2026-07-03；贡献者榜 Zeyi-Lin 400 commits 居首；与 HelloGitHub [6] 星数交叉一致。星标为时点值。",
+          "note": "事实核查：API 实测 stars 21,837 / forks 2,548 / watch 93 / Apache-2.0 / Python / created 2023-06-18 / pushed 2026-07-03；贡献者榜 Zeyi-Lin 400 commits 居首；与 HelloGitHub [6] 星数交叉一致。星标为时点值。",
           "claims": [
             "信源： 创业者 林泽毅（网名 Zeyi-Lin / ZeYiLin），西安电子科技大学电子工程学院 2023 级博士研究生（2024-09 时为博一，师从吴家骥教授），隶属学校极创工作室；同时是 SwanLab 与 SwanHub 开源社区的创始人之一，热衷全栈、机器学习、UI/UX 与产品顶层设计。",
             "信源： 贰 来龙去脉 · 时间线 Timeline 开源前（大赛时期） 「互联网+」大赛成果 → 闭源小程序「焕影一新」 证件照制作算法为参赛成果；基于该代码的小程序在国内已被接近 100 万人使用（作者知乎自述）。"
@@ -17374,8 +17374,8 @@
           "domain": "hub.docker.com",
           "note": "事实核查：页面显示 100K+ 拉取量、最新 tag v1.3.1、镜像 905.5MB、约 9 个月未更新。核验过程说明：Docker Hub API 直连失败（HTTP 000，沙箱网络限制），改经网页端核验成功。",
           "claims": [
-            "2025 → 2026 作者重心转向 SwanLab 生态，本项目进入维护态 SwanLab 官网显示林泽毅以「CPO，情感机器」署名；HivisionIDPhotos 仓库最后 push 为 2026-07-03（API 实测），Docker 镜像约 9 个月未更新，v1.3.1 成为最新 tag。",
-            "2026-11-13 本报告实测：星标 21,721、fork 2,532、仍在活跃 Star 增长曲线中 HelloGitHub 页面近 6 天新增 21 星；贡献者 24 人，主创 400 commits 一骑绝尘。"
+            "2025 → 2026 作者重心转向 SwanLab 生态，本项目进入维护态 SwanLab 官网显示林泽毅以「CPO，情感机器」署名；HivisionIDPhotos 仓库最后 push 为 2026-12-10（API 实测），Docker 镜像约 9 个月未更新，v1.3.1 成为最新 tag。",
+            "2026-12-10 本报告实测：星标 21,837、fork 2,548、仍在活跃 Star 增长曲线中 HelloGitHub 页面近 6 天新增 21 星；贡献者 24 人，主创 400 commits 一骑绝尘。"
           ],
           "cited": true
         },
@@ -17393,7 +17393,7 @@
           "note": "事实核查：评分 9.8（16 人评分）、星数 21.7k 与 GitHub API [1] 交叉一致、24 贡献者、Apache-2.0、近 6 天 +21 星；作者 Ze-Yi LIN 本人在评论区回应迭代方向（换正装等）。",
           "claims": [
             "叁 创业路径复盘 Key Turns 转折一：先闭源验证需求，再开源收割开发者心智 与多数「先开源再找场景」的学生项目相反，林泽毅的顺序是反过来的：算法先在「互联网+」大赛里打磨，再以小程序「焕影一新」完成百万级用户的闭源商业验证，然后才把算法层开源 [2] [3] 。",
-            "测） GitHub Trending 热榜第一（9 月 5 日趋势榜截图） 2024-09-05 GitHub Forks / Watch 2,532 / 93 2026-11-13 实测 贡献者结构 24 人；主创 Zeyi-Lin 400 commits（第二名 12 次） 2026-11-13 实测 Docker 拉取量 100K+（镜像 linzeyi/hivision…"
+            "测） GitHub Trending 热榜第一（9 月 5 日趋势榜截图） 2024-09-05 GitHub Forks / Watch 2,532 / 93 2026-12-10 实测 贡献者结构 24 人；主创 Zeyi-Lin 400 commits（第二名 12 次） 2026-12-10 实测 Docker 拉取量 100K+（镜像 linzeyi/hivision…"
           ],
           "cited": true
         },
@@ -17410,7 +17410,7 @@
           "domain": "huggingface.co",
           "note": "事实核查：Space 状态 Running、211 likes；Demo 页显示 v1.3、人脸检测模型 retinaface-resnet50、抠图模型 modnet_photographic_portrait_matting，与 README [4] 及量子位稿 [2] 的技术路线描述交叉。",
           "claims": [
-            "2025 → 2026 作者重心转向 SwanLab 生态，本项目进入维护态 SwanLab 官网显示林泽毅以「CPO，情感机器」署名；HivisionIDPhotos 仓库最后 push 为 2026-07-03（API 实测），Docker 镜像约 9 个月未更新，v1.3.1 成为最新 tag。",
+            "2025 → 2026 作者重心转向 SwanLab 生态，本项目进入维护态 SwanLab 官网显示林泽毅以「CPO，情感机器」署名；HivisionIDPhotos 仓库最后 push 为 2026-12-10（API 实测），Docker 镜像约 9 个月未更新，v1.3.1 成为最新 tag。",
             "[3]] 转折二：以「CPU-only 纯离线」的技术选型击中爆点 2024 年开源 AI 项目的主流叙事是参数量与 GPU 军备竞赛，HivisionIDPhotos 反其道而行：抠图模型（MODNet + 证件照数据微调）与人脸检测模型（早期 MTCNN，v1.3 升级为 retinaface-resnet50）全部转 ONNX，在无 GPU 的普通电脑上秒级推理 [2] …"
           ],
           "cited": true
@@ -17429,7 +17429,7 @@
           "note": "事实核查：官网推荐语署名「林泽毅 CPO，情感机器」，证实作者当前身份与 SwanLab 生态的承接；GitHub 仓库主体为 SwanHubX 组织。「情感机器」公司与西电学生项目的承接关系未披露，按待证处理。",
           "claims": [
             "信源： 贰 来龙去脉 · 时间线 Timeline 开源前（大赛时期） 「互联网+」大赛成果 → 闭源小程序「焕影一新」 证件照制作算法为参赛成果；基于该代码的小程序在国内已被接近 100 万人使用（作者知乎自述）。",
-            "2026-11-13 本报告实测：星标 21,721、fork 2,532、仍在活跃 Star 增长曲线中 HelloGitHub 页面近 6 天新增 21 星；贡献者 24 人，主创 400 commits 一骑绝尘。"
+            "2026-12-10 本报告实测：星标 21,837、fork 2,548、仍在活跃 Star 增长曲线中 HelloGitHub 页面近 6 天新增 21 星；贡献者 24 人，主创 400 commits 一骑绝尘。"
           ],
           "cited": true
         },
@@ -17476,7 +17476,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/pdf2zh/",
       "source_count": 14,
-      "sources_hash": "e41faac935b879d1",
+      "sources_hash": "16c9b1d2c7e454f3",
       "sources": [
         {
           "ref": 1,
@@ -17507,7 +17507,7 @@
           "date_iso": null,
           "url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate",
           "domain": "api.github.com",
-          "note": "事实核查：stargazers_count=38,398、forks=3,441、AGPL-3.0、created_at=2024-09-06T06:56Z、homepage=pdf2zh.com、描述含「[EMNLP 2025 Demo]」；星标值与 HelloGitHub [7]、掘金 [10]、案例墙底稿 [9] 多源交叉。",
+          "note": "事实核查：stargazers_count=38,962、forks=3,490、AGPL-3.0、created_at=2024-09-06T06:56Z、homepage=pdf2zh.com、描述含「[EMNLP 2025 Demo]」；星标值与 HelloGitHub [7]、掘金 [10]、案例墙底稿 [9] 多源交叉。",
           "claims": [
             "它以 GitHub ID「Byaidu」的个人项目起步，两年内长成 Python 生态最主流的学术 PDF 翻译基础设施之一 。",
             "信源： 创业者 Byaidu——GitHub ID，真名未公开：资料 name/location/bio 均空（API 实测），2016-08 注册，博客指向博客园「algonote」。"
@@ -17599,7 +17599,7 @@
           "note": "事实核查：38.3k 星、59 贡献者、评分 10.0（8 人）、周增 +151、AGPL-3.0、演示链接 pdf2zh.com；星标与 [2] 交叉；「效果比较一般」「字都叠在一起了」等差评为平台用户评论原文（约两年前），如实收录。",
           "claims": [
             "信源： 公司 / 投资状态 公司注册、融资、投资方均未检索到公开信息。",
-            "rics 指标 数值 时点 信源 GitHub 星标 / Forks 38,398 / 3,441（底稿 38.3k 一致） 2026-11-13 API 实测 爆发期增速 单周 +3.8k★（总量 8k，Python 热榜） 2024-12-17 前一周 近期增速 周增 +151★（38,170 → 38,321） 2026-11 查询 累计下载量 222k+（论文摘要口径）…"
+            "rics 指标 数值 时点 信源 GitHub 星标 / Forks 38,962 / 3,441（底稿 38.3k 一致） 2026-12-10 API 实测 爆发期增速 单周 +3.8k★（总量 8k，Python 热榜） 2024-12-17 前一周 近期增速 周增 +151★（38,170 → 38,321） 2026-11 查询 累计下载量 222k+（论文摘要口径）…"
           ],
           "cited": true
         },
@@ -17653,7 +17653,7 @@
           "note": "事实核查：当周星标 8k、周增 3.8k、Python 热榜、与 aisuite 同期为 2024-12 爆发节点的直接记录；发布方与 HelloGitHub [7] 同源（同一运营方），增长曲线与星标总量自洽。",
           "claims": [
             "2025-01-14 社区开发者发布 Zotero 插件，生态化关键一步 用户 guaguastandup 创建 zotero-pdf2zh 仓库（后达 8,296★，实测），把 pdf2zh 接入文献管理工作流；README 与论文均列为社区贡献接口。",
-            "伍 数据表现 Metrics 指标 数值 时点 信源 GitHub 星标 / Forks 38,398 / 3,441（底稿 38.3k 一致） 2026-11-13 API 实测 爆发期增速 单周 +3.8k★（总量 8k，Python 热榜） 2024-12-17 前一周 近期增速 周增 +151★（38,170 → 38,321） 2026-11 查询 累计下载量 222…"
+            "伍 数据表现 Metrics 指标 数值 时点 信源 GitHub 星标 / Forks 38,962 / 3,441（底稿 38.3k 一致） 2026-12-10 API 实测 爆发期增速 单周 +3.8k★（总量 8k，Python 热榜） 2024-12-17 前一周 近期增速 周增 +151★（38,170 → 38,321） 2026-11 查询 累计下载量 222…"
           ],
           "cited": true
         },
@@ -17689,7 +17689,7 @@
           "note": "事实核查：保留公式/图表/目录/注释、pdf2zh.com 公共免费服务、BabelDOC/HF/ModelScope Demo、Zotero 插件指引、五家云一键部署、MCP 模式、2.0 Preview（2025-05-09 #586）与 2026 年更新记录、EMNLP 引用块均为一手自述口径。",
           "claims": [
             "2025-07-02 论文上传 arXiv，PyPI 1.x 线收束 论文经 v1→v4 四轮修订（终版 2025-09-22）；PyPI 旧包终止于 1.9.11（2025-07-11），主仓库 fast 模式仍持续维护。",
-            "2026-11-13 本报告实测：38,398★ / 3,441 forks / AGPL-3.0 与案例墙底稿「38.3k stars」一致；仓库最后推送为实测当日——上线两年多仍高频活跃。"
+            "2026-12-10 本报告实测：38,962★ / 3,490 forks / AGPL-3.0 与案例墙底稿「38.3k stars」一致；仓库最后推送为实测当日——上线两年多仍高频活跃。"
           ],
           "cited": true
         },
@@ -17737,7 +17737,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/xiaozhi-esp32/",
       "source_count": 5,
-      "sources_hash": "7311cbd5eac74055",
+      "sources_hash": "0774809f0ab62d08",
       "sources": [
         {
           "ref": 1,
@@ -17750,9 +17750,9 @@
           "date_iso": null,
           "url": "https://api.github.com/repos/78/xiaozhi-esp32",
           "domain": "api.github.com",
-          "note": "事实核查：stargazers_count 34,071、forks_count 8,243、created_at 2024-08-31、license MIT；contributors 端点实测虾哥（78）561 次、第二名 goodtft 64 次。星标数为时点值会随时间变动。",
+          "note": "事实核查：stargazers_count 34,452、forks_count 8,374、created_at 2024-08-31、license MIT；contributors 端点实测虾哥（78）561 次、第二名 goodtft 64 次。星标数为时点值会随时间变动。",
           "claims": [
-            "信源： 成功迹象（时点值） GitHub 34,071★ / 8,243 fork（2026-12-01 API 实测） ；2025-04 极客公园报道：两个月接入设备增长 10 万台、每月翻倍、官方语音盒子仅一千多台，日活 1.5-2 万、月活超 9.4 万、生态内 4 万开发者 ；2026-11 平台方口径：相关产品累计销量破 50 万台、全球开发者与创客超 15 万、累计…",
+            "信源： 成功迹象（时点值） GitHub 34,452★ / 8,374 fork（2026-12-10 API 实测） ；2025-04 极客公园报道：两个月接入设备增长 10 万台、每月翻倍、官方语音盒子仅一千多台，日活 1.5-2 万、月活超 9.4 万、生态内 4 万开发者 ；2026-11 平台方口径：相关产品累计销量破 50 万台、全球开发者与创客超 15 万、累计…",
             "信源： 在案例墙中的位置 案例库既有案例全部为纯软件方向（工具、客户端、平台）；本案是唯一的 AI 硬件配套软件 样本——软件本身免费开源不直接收费，但生态里跑出了可量化的实体出货数据（语音盒子、DIY 套件、第三方成品），并带动芯片厂商反向适配（思澈、全志、移远） 。"
           ],
           "cited": true
@@ -17806,7 +17806,7 @@
           "domain": "m.bjnews.com.cn",
           "note": "事实核查：全文回溯完成；属企业资讯稿而非独立采编，数据均为「据平台方面介绍」口径，按 partial 处理。「搭载小智AI的相关产品上市不到半年，累计销量已突破50万台」、全球开发者与创客超 15 万、累计接入设备突破 200 万台、日对话量超 900 万条、日处理 token 约 2000 亿、星标 3 万余颗、138 板卡目录、39 种界面语言与 20 余种方言均出自此稿；星标口径与 [1] API 实测量级互证。",
           "claims": [
-            "1★ / 8,243 fork（2026-12-01 API 实测） ；2025-04 极客公园报道：两个月接入设备增长 10 万台、每月翻倍、官方语音盒子仅一千多台，日活 1.5-2 万、月活超 9.4 万、生态内 4 万开发者 ；2026-11 平台方口径：相关产品累计销量破 50 万台、全球开发者与创客超 15 万、累计接入设备突破 200 万台 。",
+            "2★ / 8,374 fork（2026-12-10 API 实测） ；2025-04 极客公园报道：两个月接入设备增长 10 万台、每月翻倍、官方语音盒子仅一千多台，日活 1.5-2 万、月活超 9.4 万、生态内 4 万开发者 ；2026-11 平台方口径：相关产品累计销量破 50 万台、全球开发者与创客超 15 万、累计接入设备突破 200 万台 。",
             "信源： 在案例墙中的位置 案例库既有案例全部为纯软件方向（工具、客户端、平台）；本案是唯一的 AI 硬件配套软件 样本——软件本身免费开源不直接收费，但生态里跑出了可量化的实体出货数据（语音盒子、DIY 套件、第三方成品），并带动芯片厂商反向适配（思澈、全志、移远） 。"
           ],
           "cited": true
@@ -17838,7 +17838,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/new-api/",
       "source_count": 15,
-      "sources_hash": "e7e2bdfa5d07ca23",
+      "sources_hash": "8e95e5fc60713704",
       "sources": [
         {
           "ref": 1,
@@ -17869,7 +17869,7 @@
           "date_iso": null,
           "url": "https://github.com/QuantumNous/new-api",
           "domain": "github.com",
-          "note": "事实核查：51,840★ / 12,645 forks / 1,466 open issues / license AGPL-3.0 / created_at 2023-11-10 / homepage newapi.ai / owner type=Organization 均为 API 一手实测；Calcium-Ion/new-api 老路径经 HTTP 301 重定向核验指向同一仓库（id 717197250）；fork=false、parent=null（fork 元数据已解除）如实记录。",
+          "note": "事实核查：53,298★ / 12,645 forks / 1,466 open issues / license AGPL-3.0 / created_at 2023-11-10 / homepage newapi.ai / owner type=Organization 均为 API 一手实测；Calcium-Ion/new-api 老路径经 HTTP 301 重定向核验指向同一仓库（id 717197250）；fork=false、parent=null（fork 元数据已解除）如实记录。",
           "claims": [
             "壹 案例档案 Case Profile new-api 是国内「fork 超越上游」的标志性样本：Calcium-Ion 以个人账户在 one-api（songquanpeng 开源的 LLM API 管理 & 分发系统）基础上二次开发，功能广度与维护活跃度全面反超原版，成为大量商用 API 中转站的搭建底座 ；项目后转入 QuantumNous 组织维护 。",
             "PI 自托管 AI 网关（新一代大模型网关与 AI 资产管理系统） ：将 OpenAI、Anthropic、Google Gemini、Azure OpenAI、AWS Bedrock、Vertex AI、DeepSeek、通义千问等上游模型服务接入统一入口，在同一套控制台中管理渠道、访问权限、用量与成本 ；官网 newapi.ai，AGPLv3 开源 。"
@@ -17998,7 +17998,7 @@
           "note": "事实核查：37,419★ / 6,895 forks / created_at 2023-04-22 / homepage oneapi.justsong.cn；与案例墙核验值 37.3k★ 一致。作者 songquanpeng（JustSong）身份另经其 GitHub 档案核验。",
           "claims": [
             "2023-11-10 new-api 仓库在 GitHub 创建 API 实测仓库 created_at 为 2023-11-10——早于 fork 锚点，彼时仓库形态未检索到更细公开信息；与 2024-07-24 fork 锚点并存辨析（见捌章）。",
-            "GitHub Forks 12,645 2026-11-13 实测 Open Issues 1,466 2026-11-13 实测 贡献者规模 约 361 名（首贡献者 Calcium-Ion 3,113 次居首） 2026-11-13 实测 上游 one-api 星标 37,419（fork 反超约 38%） 2026-11-13 实测 发版活跃度 v1.0.0-rc.50（…"
+            "GitHub Forks 12,645 2026-12-10 实测 Open Issues 1,466 2026-12-10 实测 贡献者规模 约 361 名（首贡献者 Calcium-Ion 3,113 次居首） 2026-12-10 实测 上游 one-api 星标 37,419（fork 反超约 38%） 2026-12-10 实测 发版活跃度 v1.0.0-rc.50（…"
           ],
           "cited": true
         },
@@ -18051,7 +18051,7 @@
           "domain": "finance.sina.com.cn",
           "note": "事实核查：智谱《用户协议》禁止「出租、出借、出售、分销、转售、转让、共享账号、转授权、二次封装、服务中转、聚合中转或其他变相方式」等条款表述出自此稿（协议原文转述口径）。",
           "claims": [
-            "2026-11-12 / 11-13（本次实测） 仍处高频活跃维护 v1.0.0-rc.50 于 2026-11-12 发布（rc.49 为 11-08、rc.48 为 11-04），周更级发版；实测 51,840★ / 12,645 forks / 1,466 open issues。",
+            "2026-11-12 / 11-13（本次实测） 仍处高频活跃维护 v1.0.0-rc.50 于 2026-11-12 发布（rc.49 为 11-08、rc.48 为 11-04），周更级发版；实测 53,298★ / 12,645 forks / 1,466 open issues。",
             "—OpenAI 与 Anthropic 服务条款均明确禁止 API 转售，账号池轮询违反平台协议，封号风险由站长承担 ； ② 国内监管 ——国家安全部 2026 年 4 月、6 月两度发文提示中转站乱象，上海一站长因「反向代理+账号池」涉嫌非法经营罪被刑拘，一批中转站停摆 ； ③ 国产厂商封堵 ——智谱协议明确禁止转售、二次封装、服务中转、聚合中转 。"
           ],
           "cited": true
@@ -18220,7 +18220,7 @@
       "track": "内容创作",
       "report_url": "https://opc-story.top/report/moneyprinter-turbo/",
       "source_count": 15,
-      "sources_hash": "30aca9a6e2d09fa1",
+      "sources_hash": "9bf653ef3b6c9645",
       "sources": [
         {
           "ref": 1,
@@ -18233,9 +18233,9 @@
           "date_iso": null,
           "url": "https://github.com/harry0703/MoneyPrinterTurbo",
           "domain": "github.com",
-          "note": "事实核查：星标 142,973、fork 22,883、watchers 842、open issues 85、MIT、Python、created 2024-03-11、pushed 2026-11-12、贡献者 commits 分布（harry0703 413 / rudycelekli 209 / c020627 37）与最早提交（2024-03-18）均出自本条实测。",
+          "note": "事实核查：星标 148,668、fork 22,883、watchers 862、open issues 85、MIT、Python、created 2024-03-11、pushed 2026-12-09、贡献者 commits 分布（harry0703 413 / rudycelekli 209 / c020627 37）与最早提交（2024-03-18）均出自本条实测。",
           "claims": [
-            "信源： 核心数据快照（2026-11-13 实测） GitHub 星标 142,973、fork 22,883、watchers 842、open issues 85；仓库创建于 2024-03-11，最后推送 2026-11-12（本报告检索前一日仍在维护）；累计 23 个 release，release 资产下载 17",
+            "信源： 核心数据快照（2026-12-10 实测） GitHub 星标 148,668、fork 22,883、watchers 862、open issues 85；仓库创建于 2024-03-11，最后推送 2026-12-09（实测前一日仍在维护）；累计 23 个 release，release 资产下载 178,0",
             "信源： 开发者 harry0703 GitHub 资料仅显示「Harry」，真名未公开。"
           ],
           "cited": true
@@ -18253,7 +18253,7 @@
           "domain": "raw.githubusercontent.com",
           "note": "事实核查：功能特性（文案/素材/字幕/配音/配乐/合成、四入口、批量生成）、LLM 支持清单、素材源（Pexels/Pixabay/Coverr）、Edge TTS 免费、Docker ghcr 镜像名、14 家赞助墙（Kimi 置顶）均出自此稿；「MVP.gl」全文检索 0 命中。",
           "claims": [
-            "信源： 核心数据快照（2026-11-13 实测） GitHub 星标 142,973、fork 22,883、watchers 842、open issues 85；仓库创建于 2024-03-11，最后推送 2026-11-12（本报告检索前一日仍在维护）；累计 23 个 release，release 资产下载 178,081",
+            "信源： 核心数据快照（2026-12-10 实测） GitHub 星标 148,668、fork 22,883、watchers 862、open issues 85；仓库创建于 2024-03-11，最后推送 2026-12-09（实测前一日仍在维护）；累计 23 个 release，release 资产下载 178,081 次。",
             "信源： 📌 开源健康度（一人属性核查） 贡献者榜首位 harry0703（413 commits），第二位为海外贡献者 rudycelekli（209 次），其后 c020627（37）、yyhhyyyyyy（22）、tanishqbaweja（19）——属于「单人主导 + 社区协作」的典型结构：方向、架构与主要实现由一人掌握，本地"
           ],
           "cited": true
@@ -18430,7 +18430,7 @@
           "domain": "api.github.com",
           "note": "事实核查：实测 19,224 / 5,710 / 3,315 星，与案例墙既有核验值（19k / 5.7k / 3.3k）吻合，对标表采用「墙值 → 补测值」双口径呈现。",
           "claims": [
-            "ry0703 主题→成片全自动流水线（ 批量生产范式 ） 133k+ → 142,973（2026-11-13） MIT + 赞助位 + 产品矩阵 VideoLingo Huanshere Netflix 级视频本地化精修：字幕切割/上下文翻译/克隆配音（ 单条精修范式 ） 19k → 19,224（2026-11-13） 开源 + 文档站 红墨 RedInk 默子（HisMa…",
+            "ry0703 主题→成片全自动流水线（ 批量生产范式 ） 133k+ → 148,668（2026-11-13） MIT + 赞助位 + 产品矩阵 VideoLingo Huanshere Netflix 级视频本地化精修：字幕切割/上下文翻译/克隆配音（ 单条精修范式 ） 19k → 19,224（2026-11-13） 开源 + 文档站 红墨 RedInk 默子（HisMa…",
             "anshere Netflix 级视频本地化精修：字幕切割/上下文翻译/克隆配音（ 单条精修范式 ） 19k → 19,224（2026-11-13） 开源 + 文档站 红墨 RedInk 默子（HisMax） 一句话生成整套小红书图文（垂直品类批量） 5.7k → 5,710（2026-11-13） 开源 + 在线版会员 68 元/月起 MuMuAINovel xiamuce…"
           ],
           "cited": true
@@ -18495,7 +18495,7 @@
       "track": "内容创作",
       "report_url": "https://opc-story.top/report/videolingo/",
       "source_count": 13,
-      "sources_hash": "bfc638473f1679b1",
+      "sources_hash": "3aafe1e23a00b217",
       "sources": [
         {
           "ref": 1,
@@ -18508,10 +18508,10 @@
           "date_iso": null,
           "url": "https://api.github.com/repos/Huanshere/VideoLingo",
           "domain": "api.github.com",
-          "note": "事实核查：stargazers_count=19,225、forks=2,125、created_at=2024-08-09、pushed_at=2026-11-10、Apache-2.0、Python、homepage=docs.videolingo.io 均为 API 一手返回；与文档站展示值 [3] 交叉一致。",
+          "note": "事实核查：stargazers_count=19,569、forks=2,168、created_at=2024-08-09、pushed_at=2026-11-10、Apache-2.0、Python、homepage=docs.videolingo.io 均为 API 一手返回；与文档站展示值 [3] 交叉一致。",
           "claims": [
-            "伍 数据表现 Metrics 指标 数值 时点 信源 GitHub Stars 19,225 2026-11-13（API 实测） 官方文档站展示星标 19,225 2026-11-13 查询 GitHub Forks 2,125 2026-11-13（API 实测） Watchers / 订阅仓库人数 106 2026-11-13（API 实测） 近期增长速度 48 天 +6…",
-            "表现 Metrics 指标 数值 时点 信源 GitHub Stars 19,225 2026-11-13（API 实测） 官方文档站展示星标 19,225 2026-11-13 查询 GitHub Forks 2,125 2026-11-13（API 实测） Watchers / 订阅仓库人数 106 2026-11-13（API 实测） 近期增长速度 48 天 +629 星…"
+            "伍 数据表现 Metrics 指标 数值 时点 信源 GitHub Stars 19,569 2026-12-10（API 实测） 官方文档站展示星标 19,225 2026-11-13 查询 GitHub Forks 2,168 2026-12-10（API 实测） Watchers / 订阅仓库人数 106 2026-12-10（API 实测） 近期增长速度 48 天 +6…",
+            "表现 Metrics 指标 数值 时点 信源 GitHub Stars 19,569 2026-12-10（API 实测） 官方文档站展示星标 19,225 2026-11-13 查询 GitHub Forks 2,168 2026-12-10（API 实测） Watchers / 订阅仓库人数 106 2026-12-10（API 实测） 近期增长速度 48 天 +629 星…"
           ],
           "cited": true
         },
@@ -18538,13 +18538,13 @@
           "level": "verified",
           "rating": "A",
           "type": "一手 · 官方文档站",
-          "title": "VideoLingo 官方文档站首页（定位语/六大功能/三步翻译流程/19,225 Stars 展示/用户见证）",
+          "title": "VideoLingo 官方文档站首页（定位语/六大功能/三步翻译流程/19,569 Stars 展示/用户见证）",
           "publisher": "docs.videolingo.io",
           "date": null,
           "date_iso": null,
           "url": "https://docs.videolingo.io/",
           "domain": "docs.videolingo.io",
-          "note": "事实核查：「Netflix 级字幕切割、翻译、对齐、甚至加上配音」定位语、智能分割/上下文翻译/三步过程/词级对齐/高质量配音/开发者友好六功能、B 站·小红书·抖音三平台创作者见证均原文回溯；展示星标 19,225 与 API 实测 [1] 一致。",
+          "note": "事实核查：「Netflix 级字幕切割、翻译、对齐、甚至加上配音」定位语、智能分割/上下文翻译/三步过程/词级对齐/高质量配音/开发者友好六功能、B 站·小红书·抖音三平台创作者见证均原文回溯；展示星标 19,569 与 API 实测 [1] 一致。",
           "claims": [
             "信源： 转折三：开源资产与云服务双轨并行——个人开发者的变现闭环 本地部署免费且 Apache 2.0 允许商用 [2] ，在线服务则用「免费 15 分钟」降低试用门槛 [5] ，再以 $5 / $30 两档订阅承接愿意付费的用户，把最强的「克隆配音」能力留在 $30 专业档 [6] 。",
             "—— k，B 站 30 万粉 UP 主，VideoLingo 官方文档站首页用户见证，转引自 肆 产品与商业模式 Product & Business 维度 内容 信源 产品功能 （Netflix 级标准的三步流水线） ① 智能字幕分割：NLP + LLM 按句意切割，确保单行字幕不越界；② 上下文感知翻译：GPT 总结提取术语知识库，「直接翻译—反思—意译」三步流程，对标字幕…"
@@ -18655,7 +18655,7 @@
           "note": "事实核查：18.5k（2026-09-21）→ 19.1k（2026-11-08）、48 天 +629 的快照曲线与 API 实测 [1] 衔接一致；「仍在维护」「Apache-2.0 可商用」与其 GitHub 数据页一致；「每环都有失败模式/不适合多说话人与混合语言」为该站编辑分析观点，按 C+ 级收录。",
           "claims": [
             "macOS（Apple Silicon / Intel）与 Linux 面向客群 个人视频创作者（官方见证用户为 B 站 30 万粉、小红书 10 万粉、抖音日涨 7 千粉量级的 UP 主）与本地化团队/小团队——第三方分析将其适用面描述为「想要本地一键出字幕与配音的创作者和小团队」，应用场景覆盖在线教育、企业培训、自媒体搬运、国际营销等 解决痛点 传统字幕翻译的三大顽疾：机翻…",
-            "测） 官方文档站展示星标 19,225 2026-11-13 查询 GitHub Forks 2,125 2026-11-13（API 实测） Watchers / 订阅仓库人数 106 2026-11-13（API 实测） 近期增长速度 48 天 +629 星（18.5k → 19.1k） 2026-09-21 → 11-08 第三方观测中间点 18,808 星 / 2,07…"
+            "测） 官方文档站展示星标 19,225 2026-11-13 查询 GitHub Forks 2,168 2026-12-10（API 实测） Watchers / 订阅仓库人数 106 2026-12-10（API 实测） 近期增长速度 48 天 +629 星（18.5k → 19.1k） 2026-09-21 → 11-08 第三方观测中间点 18,808 星 / 2,07…"
           ],
           "cited": true
         },
@@ -18672,7 +18672,7 @@
           "domain": "ross.abutalabs.com",
           "note": "事实核查：快照值 18,808/2,077 落在 [9] 曲线与 [1] 实测之间，时序自洽；页面为 AI 自动提取生成，仅作增长曲线辅助点位，不作独立事实来源。",
           "claims": [
-            "tHub Forks 2,125 2026-11-13（API 实测） Watchers / 订阅仓库人数 106 2026-11-13（API 实测） 近期增长速度 48 天 +629 星（18.5k → 19.1k） 2026-09-21 → 11-08 第三方观测中间点 18,808 星 / 2,077 Fork 2026-10-16 开放 Issue / 维护状态 25…",
+            "tHub Forks 2,168 2026-12-10（API 实测） Watchers / 订阅仓库人数 106 2026-12-10（API 实测） 近期增长速度 48 天 +629 星（18.5k → 19.1k） 2026-09-21 → 11-08 第三方观测中间点 18,808 星 / 2,077 Fork 2026-10-16 开放 Issue / 维护状态 25…",
             "-SoVITS、Qwen3-ASR、yt-dlp 等上游开源生态（README 致谢清单），自身也成为下游内容搬运生态的底座组件 6. 市场评价 社区正评价为主：官方见证中 B 站/小红书/抖音三平台创作者给出「一小时替代一整天」「配音比我说得还准」等反馈 [3] ；英文技术社区将其列为「告别付费配音」的开源替代方案并追踪其 GitHub 趋势榜表现（C 级口径） ；第三方项目…"
           ],
           "cited": true
@@ -18690,7 +18690,7 @@
           "domain": "hellogithub.com",
           "note": "事实核查：pyvideotrans 19.7k★/GPL-3.0/53 贡献者为 HelloGitHub 页面一手数据；MoneyPrinterTurbo 133k+★、pdf2zh 38.3k★、沉浸式翻译 3,000 万激活用户为案例墙既有核验值（2026-10/11 时点），本报告未重复实测，以 † 标注转引口径。",
           "claims": [
-            "数据表现 数据口径 VideoLingo（本案） Huanshere 视频本地化：字幕切割/上下文翻译/克隆配音，开源 + 云订阅 GitHub 19,225★ 本报告 2026-11-13 API 实测 MoneyPrinterTurbo harry0703 输入主题自动生成高清短视频（文案/素材/字幕/配音/合成） GitHub 133k+★ 案例墙既有核验值 pdf2zh…",
+            "数据表现 数据口径 VideoLingo（本案） Huanshere 视频本地化：字幕切割/上下文翻译/克隆配音，开源 + 云订阅 GitHub 19,569★ 本报告 2026-12-10 API 实测 MoneyPrinterTurbo harry0703 输入主题自动生成高清短视频（文案/素材/字幕/配音/合成） GitHub 133k+★ 案例墙既有核验值 pdf2zh…",
             "1]] MoneyPrinterTurbo harry0703 输入主题自动生成高清短视频（文案/素材/字幕/配音/合成） GitHub 133k+★ 案例墙既有核验值 pdf2zh（PDFMathTranslate） Byaidu 保留排版的 PDF 学术文档 AI 全文双语翻译，另有在线服务 pdf2zh.com GitHub 38.3k★ 案例墙既有核验值 沉浸式翻译 I…"
           ],
           "cited": true
@@ -18931,7 +18931,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/cherry-studio/",
       "source_count": 13,
-      "sources_hash": "767b013fafd12209",
+      "sources_hash": "7bf3b938927a8dad",
       "sources": [
         {
           "ref": 1,
@@ -18980,7 +18980,7 @@
           "date_iso": null,
           "url": "https://api.github.com/repos/CherryHQ/cherry-studio",
           "domain": "api.github.com",
-          "note": "事实核查：stargazers_count 53,465、forks 5,216、open_issues 2,686、subscribers 204、created_at 2024-05-24、license AGPL-3.0、homepage cherryai.com、pushed_at 2026-11-13（当日仍活跃）。与第三方聚合站（AgentIndex 53.4k★/AGPL-3.0、aitools.coffee 53,203★）交叉一致。",
+          "note": "事实核查：stargazers_count 54,309、forks 5,216、open_issues 2,686、subscribers 204、created_at 2024-05-24、license AGPL-3.0、homepage cherryai.com、pushed_at 2026-11-13（当日仍活跃）。与第三方聚合站（AgentIndex 53.4k★/AGPL-3.0、aitools.coffee 53,203★）交叉一致。",
           "claims": [
             "本案例是案例墙中\"一人属性\"最需要诚实降级的样本——项目长期以\"两人兼职团队\"口径自述起步，随后经开源社区共创走向公司化融资；案例墙收录的是其 2024 年（▲年锚点）个人/双人副业起步阶段的早期形态 。",
             "2024 年（自媒体口径：7 月） 创始团队从大厂离职、项目进入认真开发期 自媒体长文称王新铭 2024 年 7 月从字节跳动离职、合伙人王谦加入（大学同学、住同镇）；注意与仓库 5 月创建的时点存在先后交织，早期为业余开发形态。"
@@ -19071,7 +19071,7 @@
           "domain": "m.toutiao.com",
           "note": "事实核查：创始人王新铭/合伙人王谦身份与履历、2024-07 离职字节、\"白天各有各的工作晚上全职扑在项目上\"\"每天只睡四五个小时\"、Issue 挂三个月、服务器账单透支信用卡、2024 年底数千 Star、2025-01-20 DeepSeek R1 引爆（周末访问量翻 20 倍）、核心贡献者多为研究生/报销 Cursor 订阅约 70 美元/美团外卖激励、2025 年中转全职、团队 2→9 人、\"贡献第一是 Claude\"叙事等出自此稿。 性质为自媒体转述创始人播客访谈，C 级收录 ；其中\"贡献第一是 Claude\"与 GitHub API 实测（kangfenmao 第一）冲突，按 [6] 为准；履历与工商 [7] 交叉一致。",
           "claims": [
-            "信源： 开源社区 GitHub 实测 417 名贡献者（2026-11-13，API 分页计数）：第一贡献者 kangfenmao 累计 2444 次提交、第二 DeJeune 1247 次、第三 0xfullex 1014 次；社区生态含 Discord/Telegram/QQ 群、主题市场（cherrycss.com）",
+            "信源： 开源社区 GitHub 实测 417 名贡献者（2026-12-10，API 分页计数）：第一贡献者 kangfenmao 累计 2444 次提交、第二 DeJeune 1247 次、第三 0xfullex 1014 次；社区生态含 Discord/Telegram/QQ 群、主题市场（cherrycss.com）",
             "2024 年底 数千颗 Star、数千名社群活跃用户 第一批用户中大量为非技术背景用户（老师、销售、自由职业者），奠定了\"零门槛工具\"而非\"程序员玩具\"的产品方向。"
           ],
           "cited": true
@@ -19089,7 +19089,7 @@
           "domain": "career.shiep.edu.cn",
           "note": "事实核查：\"GitHub 45k+ Star、服务超百万使用者\"\"已获得五源、光合等知名美元基金数百万美元投资\"\"团队背景包括连续创业者、顶级名校和字节、腾讯、依图等一线大厂与 AI 初代公司\"\"一个入口、连接所有 AI\"。两处第三方页面同文，内容为公司自述口径，融资细节无独立印证。",
           "claims": [
-            "信源： 开源社区 GitHub 实测 417 名贡献者（2026-11-13，API 分页计数）：第一贡献者 kangfenmao 累计 2444 次提交、第二 DeJeune 1247 次、第三 0xfullex 1014 次；社区生态含 Discord/Telegram/QQ 群、主题市场（cherrycss.com）、多语言翻译",
+            "信源： 开源社区 GitHub 实测 417 名贡献者（2026-12-10，API 分页计数）：第一贡献者 kangfenmao 累计 2444 次提交、第二 DeJeune 1247 次、第三 0xfullex 1014 次；社区生态含 Discord/Telegram/QQ 群、主题市场（cherrycss.com）、多语言翻译",
             "信源： 📌 为什么收录进\"一人公司\"案例墙？"
           ],
           "cited": true
@@ -19108,7 +19108,7 @@
           "note": "事实核查：嘉宾署名 Yinsen（Cherry Studio 创始人）、Steven（五源资本投资人）；议题含\"开源在 AI 时代的新意义（生态契约→非对称迭代）\"\"被'套壳'二字掩盖的独立价值\"\"Sell Work 替代 SaaS\"等。创始人自述口径，B 级；五源投资人参与间接印证投资关系，与 [9] 自述交叉。",
           "claims": [
             "信源： 📌 为什么收录进\"一人公司\"案例墙？",
-            "2026-11-13（本次实测） GitHub 53,465★、5,216 forks、417 名贡献者 仓库持续高频更新（pushed_at 同日）；官网渠道在售版本 v1.9.6；联想应用商店渠道 v2.2.0（40 万次下载）。"
+            "2026-12-10（本次实测） GitHub 54,309★、5,216 forks、417 名贡献者 仓库持续高频更新（pushed_at 同日）；官网渠道在售版本 v1.9.6；联想应用商店渠道 v2.2.0（40 万次下载）。"
           ],
           "cited": true
         },
@@ -19144,7 +19144,7 @@
           "note": "事实核查：单渠道下载数据（40 万次）、版本 2.2.0、大小 293.52MB。渠道页实测值，仅代表单一分发渠道，不能推算全网累计下载。",
           "claims": [
             "叁 创业路径复盘 Key Turns 转折一：产品老兵的\"聚合\"执念——不造模型，造入口 创始人（王新铭，工商口径）的履历横跨喜马拉雅、依图科技、字节跳动与新能源创业公司——依图经历让他\"第一次意识到 AI 真的要改变世界\"，字节经历让他思考\"AI 的 C 端产品应该长什么样\"（自媒体转述其播客访谈口径）。",
-            "名；第一贡献者 kangfenmao 2,444 次提交、DeJeune 1,247 次、0xfullex 1,014 次 2026-11-13 API 实测 累计下载量 案例墙底稿口径\"超 1000 万次\"； 本次检索未回溯到可公开验证的累计下载信源 ，仅获单渠道数据：联想应用商店 v2.2.0 40 万次下载（2026-11-11 更新） 底稿口径未注明时点 使用者规模 \"…"
+            "名；第一贡献者 kangfenmao 2,444 次提交、DeJeune 1,247 次、0xfullex 1,014 次 2026-12-10 API 实测 累计下载量 案例墙底稿口径\"超 1000 万次\"； 本次检索未回溯到可公开验证的累计下载信源 ，仅获单渠道数据：联想应用商店 v2.2.0 40 万次下载（2026-11-11 更新） 底稿口径未注明时点 使用者规模 \"…"
           ],
           "cited": true
         },
@@ -19161,7 +19161,7 @@
           "domain": null,
           "note": "事实核查：ChatWise（egoist，锚点 2024-11-15，多模态+MCP，BYOK 买断制，Pro $29 买断持续销售，案例墙信源 29 条）；NextChat（Yidadaa，锚点 2023-03-15，GitHub 88.8k★，案例墙信源 44 条）；LobeChat（arvinxx，8.4 万★，双人起步、已公司化融资，列观察名单）。 本报告仅横向引用上述既有核验值，未重新核验。",
           "claims": [
-            ".0）+ 商业授权 + 企业版 2024 年（▲；仓库 2024-05-24） 53.4k★（2026-11-13 实测）、417 名贡献者 2 人兼职 → 社区共创 → 公司化融资（种子轮） NextChat Yidadaa（单人） 开源：一键免费部署的私人 ChatGPT 跨平台客户端 2023-03-15 ✓ GitHub 88.8k★ 单人维护 ChatWise ego…",
+            ".0）+ 商业授权 + 企业版 2024 年（▲；仓库 2024-05-24） 53.4k★（2026-12-10 实测）、417 名贡献者 2 人兼职 → 社区共创 → 公司化融资（种子轮） NextChat Yidadaa（单人） 开源：一键免费部署的私人 ChatGPT 跨平台客户端 2023-03-15 ✓ GitHub 88.8k★ 单人维护 ChatWise ego…",
             "资（种子轮） NextChat Yidadaa（单人） 开源：一键免费部署的私人 ChatGPT 跨平台客户端 2023-03-15 ✓ GitHub 88.8k★ 单人维护 ChatWise egoist（单人） 闭源买断：多模态 + MCP，BYOK 买断制 2024-11-15 ✓ Pro $29 买断持续销售 单人 + 直接现金流 LobeChat arvinxx 等（…"
           ],
           "cited": true
@@ -19975,7 +19975,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/obsidian-copilot/",
       "source_count": 9,
-      "sources_hash": "95621596d88955b3",
+      "sources_hash": "f8efd9df53dec71b",
       "sources": [
         {
           "ref": 1,
@@ -19990,7 +19990,7 @@
           "domain": "obsidiancopilot.com",
           "note": "事实核查：原文回溯完成。「下载破 100 万」为官方自述口径；Self-Host Mode 发布、Believer Plan 停售（2026-02-16 截止、老用户保留权益）、Partner Program、桌面 App 预告、「file-over-app but for AI」「模型不再是护城河、所有权才是」等宣言均出自此稿；转型事实与定价页 [4] 互证。",
           "claims": [
-            "信源： 成功迹象 下载量突破 100 万（2026-02 官方 newsletter 自述口径）；GitHub 星标 7.7k★（2026-09-12 第三方评测记录）→ 7,983★（2026-11-13 API 实测），771 forks；官网以「No. 1 Obsidian AI Integration by Downloads",
+            "信源： 成功迹象 下载量突破 100 万（2026-02 官方 newsletter 自述口径）；GitHub 星标 7.7k★（2026-09-12 第三方评测记录）→ 7,983★（2026-12-10 API 实测），771 forks；官网以「No. 1 Obsidian AI Integration by Downloads",
             "信源： 定位与理念 「file-over-app, but for AI」：把 Obsidian 的本地文件主权哲学延伸到 AI 时代——用户应当端到端拥有自己的 AI 技术栈与数据。"
           ],
           "cited": true
@@ -20006,7 +20006,7 @@
           "date_iso": null,
           "url": "https://github.com/logancyang/obsidian-copilot",
           "domain": "github.com",
-          "note": "事实核查：stargazers_count 7,983、forks_count 771、created_at 2023-03-31、pushed_at 2026-11-13（持续活跃推送）、描述「Run agents in Obsidian - OpenCode, Codex, Claude Code etc.」均为 API 实测；星标数与第三方评测 [7] 的 7,700★（2026-09-12）构成时间序列交叉，标签 verified。",
+          "note": "事实核查：stargazers_count 8,103、forks_count 771、created_at 2023-03-31、pushed_at 2026-11-13（持续活跃推送）、描述「Run agents in Obsidian - OpenCode, Codex, Claude Code etc.」均为 API 实测；星标数与第三方评测 [7] 的 7,700★（2026-09-12）构成时间序列交叉，标签 verified。",
           "claims": [
             "信源： 定位与理念 「file-over-app, but for AI」：把 Obsidian 的本地文件主权哲学延伸到 AI 时代——用户应当端到端拥有自己的 AI 技术栈与数据。",
             "2023 → 2024（首年起步期） 零推广的自然增长：Obsidian 本身是条大河 第一年几乎不做推广、极少发视频，流量来自插件商店分发与用户自发在 Medium/博客写评测；官网至今最大流量来源仍是 Obsidian 官方插件商店。"
@@ -20044,7 +20044,7 @@
           "domain": "obsidiancopilot.com",
           "note": "事实核查：原文回溯完成。Free（BYOK 免注册）/ Plus $14.99/月（年付 $139.99）/ Self-Host Supporter $349.99 终身（含 2 年 Plus）三档结构、Believer 计划已 grandfathered、14 天无理由退款均为页面实测；与 newsletter [1] 的转型声明互证。",
           "claims": [
-            "信源： 成功迹象 下载量突破 100 万（2026-02 官方 newsletter 自述口径）；GitHub 星标 7.7k★（2026-09-12 第三方评测记录）→ 7,983★（2026-11-13 API 实测），771 forks；官网以「No. 1 Obsidian AI Integration by Dow",
+            "信源： 成功迹象 下载量突破 100 万（2026-02 官方 newsletter 自述口径）；GitHub 星标 7.7k★（2026-09-12 第三方评测记录）→ 7,983★（2026-12-10 API 实测），771 forks；官网以「No. 1 Obsidian AI Integration by Dow",
             "叁 创业路径复盘 Key Turns 转折一：非科班的逆势——「这个插件基本上是 GPT 写的」 创始人不懂前端、起初连 Obsidian 有插件系统都不知道，唯一会做的是把想法清楚地喂给 GPT-4。"
           ],
           "cited": true
@@ -20134,7 +20134,7 @@
           "note": "事实核查：对标表中《Chat Memo》（一泽 Eze，20,000+ 用户、Chrome 4.9 分 Google 精选）、《ChatWise》（egoist，Pro $29 买断、第三方评测「made by one developer」）、《Easydict》（tisfeng，GitHub 15.2k★）均为案例墙既有核验值；本案底稿口径（下载破 100 万、GitHub 7.8k★、付费订阅、锚点 2023）与本报告实测值一致。",
           "claims": [
             "陆 同期同类案例横向对标 Peer Benchmark 将本案放入案例墙「AI 周边工具」坐标系（对标数据均为案例墙既有核验值，2026-11 快照 ）： 对标项目 创业者 形态 商业模式 数据表现 数据出处 Copilot for Obsidian Logan Yang（Brevilabs） Obsidian 笔记库 AI 副驾插件 免费 BYOK + 订阅 $14.99/月…",
-            "349.99 终身（历经开源赞助→Believer→订阅的完整迭代） 下载 100 万+（官方自述）、GitHub 7,983★（实测） 《Chat Memo》 一泽 Eze 跨 AI 平台对话存档「记忆中枢」浏览器插件 插件工具 20,000+ 用户、Chrome 4.9 分 Google 精选（锚点 2025-06-30） 案例墙核验值 《ChatWise》 egoist（…"
+            "349.99 终身（历经开源赞助→Believer→订阅的完整迭代） 下载 100 万+（官方自述）、GitHub 8,103★（实测） 《Chat Memo》 一泽 Eze 跨 AI 平台对话存档「记忆中枢」浏览器插件 插件工具 20,000+ 用户、Chrome 4.9 分 Google 精选（锚点 2025-06-30） 案例墙核验值 《ChatWise》 egoist（…"
           ],
           "cited": true
         }
@@ -20635,7 +20635,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/easydict/",
       "source_count": 14,
-      "sources_hash": "ce0e845ce41a44b6",
+      "sources_hash": "d330d2d722813602",
       "sources": [
         {
           "ref": 1,
@@ -20648,7 +20648,7 @@
           "date_iso": null,
           "url": "https://api.github.com/repos/tisfeng/Easydict",
           "domain": "api.github.com",
-          "note": "事实核查：星标 15,296、fork 812、open issue 198、watch 47、Swift、GPL-3.0、创建于 2022-11-15、推送于 2026-11-11、中文功能描述（有道/苹果/OpenAI/Gemini/DeepL 等）均为 API 原始返回；星标数与 HelloGitHub [13]（15.3k）、Spineye [6]（14.2k，2026-08 时点）交叉吻合。",
+          "note": "事实核查：星标 15,589、fork 812、open issue 198、watch 46、Swift、GPL-3.0、创建于 2022-11-15、推送于 2026-11-11、中文功能描述（有道/苹果/OpenAI/Gemini/DeepL 等）均为 API 原始返回；星标数与 HelloGitHub [13]（15.3k）、Spineye [6]（14.2k，2026-08 时点）交叉吻合。",
           "claims": [
             "信源： 创业者 tisfeng（真名未公开，GitHub 显示名与 V2EX 账号 isfeng 同源），GitHub 资料显示位于中国，2017 年 1 月注册，57 个公开仓库、403 名关注者，bio 为「null & void」 [3] 。",
             "2023 年初 1.x 版本迭代，README 使用演示截图录制于 2023-01-20 项目灵感来自 saladict 与 Bob，初始版本即基于 Bob（GPL-3.0）的一个分支开发，大量功能与 UI 参考 Bob。"
@@ -20704,7 +20704,7 @@
           "note": "事实核查：收录版本 2.25.0、要求 macOS≥13、安装命令 brew install --cask easydict 、365 天安装 10,277 / 90 天 2,715 / 30 天 1,192，均为官方页一手数据；与 README [2] 推荐安装方式一致。",
           "claims": [
             "信源： 商业化状态 完全免费，无付费版本、无内购、无功能墙（第三方评测口径「Free — no tiers, no trial, no paywalled features」） [6] 。",
-            "11-13 API 实测 GitHub Fork / Open Issues / Watch 812 / 198 / 47 2026-11-13 实测 贡献者规模 79 人 2026-11 查询 Homebrew 安装量 30 天 1,192 · 90 天 2,715 · 365 天 10,277 2026-11-13 实测 Raycast 扩展安装量 41,844 2026-…"
+            "12-10 API 实测 GitHub Fork / Open Issues / Watch 812 / 198 / 47 2026-12-10 实测 贡献者规模 79 人 2026-11 查询 Homebrew 安装量 30 天 1,192 · 90 天 2,715 · 365 天 10,277 2026-12-10 实测 Raycast 扩展安装量 41,844 2026-…"
           ],
           "cited": true
         },
@@ -20740,7 +20740,7 @@
           "note": "事实核查：评分 8.2/10、「Free — no tiers, no trial, no paywalled features」、时点数据 14.2k 星 / 715 fork / 4,058 commits、Ollama 本地隐私论证、r/macapps 用户引用（334 赞推荐帖）、缺点清单（BYOK、中文优先文档、快捷键冲突、仅 macOS）；其数据可回溯至 GitHub 仓库一手文档 [1][2]。",
           "claims": [
             "信源： 贰 来龙去脉 · 时间线 Timeline 2022-11-15 GitHub 仓库 tisfeng/Easydict 创建 语言为 Swift，协议 GPL-3.0。",
-            "2026-11-13 GitHub API 实测 15,296 星、812 fork、198 个 open issue 最近一次代码推送为 2026-11-11，四年后仍处于高频维护状态。"
+            "2026-12-10 GitHub API 实测 15,589 星、812 fork、198 个 open issue 最近一次代码推送为 2026-11-11，四年后仍处于高频维护状态。"
           ],
           "cited": true
         },
@@ -20810,7 +20810,7 @@
           "note": "事实核查：近 30 个 release 覆盖 2025-11-16（2.16.2）至 2026-11-09（2.27.0，预发布），一年 12 个正式版本；发布者均为 tisfeng 或其协作者，为 API 原始返回。",
           "claims": [
             "2026-08 独立评测给出 8.2/10：「免费工具在能力而非价格上超越付费竞品」 英文独立评测站 Spineye 称其为 macOS 上能力最强的免费翻译工具，时点记录 14.2k 星、4,058 次 commits。",
-            "人 2026-11 查询 Homebrew 安装量 30 天 1,192 · 90 天 2,715 · 365 天 10,277 2026-11-13 实测 Raycast 扩展安装量 41,844 2026-11-13 实测 发版节奏 一年 12 个版本（2.16.2 → 2.27.0） 2025-11-16 → 2026-11-09 Commit 总量 4,058 次 20…"
+            "人 2026-11 查询 Homebrew 安装量 30 天 1,192 · 90 天 2,715 · 365 天 10,277 2026-12-10 实测 Raycast 扩展安装量 41,844 2026-12-10 实测 发版节奏 一年 12 个版本（2.16.2 → 2.27.0） 2025-11-16 → 2026-11-09 Commit 总量 4,058 次 20…"
           ],
           "cited": true
         },
@@ -20857,9 +20857,9 @@
           "date_iso": null,
           "url": "https://hellogithub.com/repository/b31e644406564929856c7a3529e873f2",
           "domain": "hellogithub.com",
-          "note": "事实核查：15.3k 星、79 贡献者、195 issues、810 forks、活跃标记、GPL-3.0；与 GitHub API [1] 实测值（15,296 / 812）交叉吻合，贡献者 79 人为该页独立数据。",
+          "note": "事实核查：15.3k 星、79 贡献者、195 issues、810 forks、活跃标记、GPL-3.0；与 GitHub API [1] 实测值（15,589 / 812）交叉吻合，贡献者 79 人为该页独立数据。",
           "claims": [
-            "伍 数据表现 Metrics 指标 数值 时点 信源 GitHub 星标 15,296 2026-11-13 API 实测 GitHub Fork / Open Issues / Watch 812 / 198 / 47 2026-11-13 实测 贡献者规模 79 人 2026-11 查询 Homebrew 安装量 30 天 1,192 · 90 天 2,715 · 365 …"
+            "伍 数据表现 Metrics 指标 数值 时点 信源 GitHub 星标 15,589 2026-12-10 API 实测 GitHub Fork / Open Issues / Watch 812 / 198 / 47 2026-12-10 实测 贡献者规模 79 人 2026-11 查询 Homebrew 安装量 30 天 1,192 · 90 天 2,715 · 365 …"
           ],
           "cited": true
         },
@@ -21825,7 +21825,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/avante-nvim/",
       "source_count": 15,
-      "sources_hash": "0d5f81306ae5c7a2",
+      "sources_hash": "f84c161548a4b58d",
       "sources": [
         {
           "ref": 1,
@@ -21840,7 +21840,7 @@
           "domain": "github.com",
           "note": "事实核查：name 字段显示「yetone」，无真名信息，故正文注明「真名未公开」；magpie/cumora 星标为同批 API 实测。",
           "claims": [
-            "信源： 双产品 ① openai-translator ：基于 ChatGPT API 的划词翻译浏览器插件 + 跨平台桌面应用（Tauri），2023-03-04 仓库创建，现星标 25,046★，AGPL-3.0，已转移至 nextai-translator 组织并更名 NextAI Translator。",
+            "信源： 双产品 ① openai-translator ：基于 ChatGPT API 的划词翻译浏览器插件 + 跨平台桌面应用（Tauri），2023-03-04 仓库创建，现星标 25,112★，AGPL-3.0，已转移至 nextai-translator 组织并更名 NextAI Translator。",
             "2023-03 上旬 先有 Bob 插件，再有跨平台版：openai-translator 仓库创建 3-04 仓库创建。"
           ],
           "cited": true
@@ -21850,7 +21850,7 @@
           "level": "verified",
           "rating": "A",
           "type": "GitHub API（一手）",
-          "title": "avante.nvim 仓库元数据（18,191★ / 856 forks / Apache-2.0 / 创建 2024-08-14 / 最近推送 2026-11-12）",
+          "title": "avante.nvim 仓库元数据（18,218★ / 856 forks / Apache-2.0 / 创建 2024-08-14 / 最近推送 2026-12-08）",
           "publisher": "GitHub API 实测（原址 github.com/yetone/avante.nvim，现 301 至 avante-corp 组织）",
           "date": null,
           "date_iso": null,
@@ -21859,7 +21859,7 @@
           "note": "事实核查：创建时间与 Product Hunt [9]、Habr [10]、HN [11] 交叉一致；星标为 API 单源时点值。",
           "claims": [
             "信源： 产品定位 avante.nvim 自述「designed to emulate the behaviour of the Cursor AI IDE」——提供 AI 代码问答、建议一键应用、avante.md 项目级指令、ACP Agent 协议（codex/gemini 等）、多 provider 接入（Open",
-            "信源： 📌 时点值说明 本案双仓库星标为 2026-11-13 GitHub API 实测值 ：avante.nvim 18,191★（案例墙底稿时点约 17.8k★）、openai-translator 25,046★（底稿口径「数万 stars」）。"
+            "信源： 📌 时点值说明 本案双仓库星标为 2026-12-10 GitHub API 实测值 ：avante.nvim 18,218★（案例墙底稿时点约 17.8k★）、openai-translator 25,112★（底稿口径「数万 stars」）。"
           ],
           "cited": true
         },
@@ -21868,7 +21868,7 @@
           "level": "verified",
           "rating": "A",
           "type": "GitHub API（一手）",
-          "title": "openai-translator 仓库元数据（25,046★ / 1,853 forks / AGPL-3.0 / 创建 2023-03-04 / 最近推送 2026-11-12 / 现名 nextai-translator）",
+          "title": "openai-translator 仓库元数据（25,112★ / 1,853 forks / AGPL-3.0 / 创建 2023-03-04 / 最近推送 2026-12-08 / 现名 nextai-translator）",
           "publisher": "GitHub API 实测（原址 github.com/yetone/openai-translator，现 301 至 nextai-translator 组织）",
           "date": null,
           "date_iso": null,
@@ -21877,7 +21877,7 @@
           "note": "事实核查：创建时间与日媒报道 [7]、掘金 9.7k★ 记录 [8] 的时间线吻合；转移组织与更名仅 API 单源佐证。",
           "claims": [
             "信源： 产品定位 avante.nvim 自述「designed to emulate the behaviour of the Cursor AI IDE」——提供 AI 代码问答、建议一键应用、avante.md 项目级指令、ACP Agent 协议（codex/gemini 等）、多 provider 接入（OpenAI/Ant",
-            "信源： 📌 时点值说明 本案双仓库星标为 2026-11-13 GitHub API 实测值 ：avante.nvim 18,191★（案例墙底稿时点约 17.8k★）、openai-translator 25,046★（底稿口径「数万 stars」）。"
+            "信源： 📌 时点值说明 本案双仓库星标为 2026-12-10 GitHub API 实测值 ：avante.nvim 18,218★（案例墙底稿时点约 17.8k★）、openai-translator 25,112★（底稿口径「数万 stars」）。"
           ],
           "cited": true
         },
@@ -21895,7 +21895,7 @@
           "note": "事实核查：「emulate the behaviour of the Cursor AI IDE」原文确认；Patreon 赞助引导原文「helps me to continue maintaining and improving it」确认。",
           "claims": [
             "信源： 商业与状态 两产品均 开源免费、BYOK（用户自带 API Key） ，avante.nvim 仅通过 Patreon 接受赞助以支撑维护；openai-translator 曾被 36氪列入「普通人用得上的 GPT 免费工具」推荐清单。",
-            "信源： 📌 时点值说明 本案双仓库星标为 2026-11-13 GitHub API 实测值 ：avante.nvim 18,191★（案例墙底稿时点约 17.8k★）、openai-translator 25,046★（底稿口径「数万 stars」）。"
+            "信源： 📌 时点值说明 本案双仓库星标为 2026-12-10 GitHub API 实测值 ：avante.nvim 18,218★（案例墙底稿时点约 17.8k★）、openai-translator 25,112★（底稿口径「数万 stars」）。"
           ],
           "cited": true
         },
@@ -21912,7 +21912,7 @@
           "domain": "m.36kr.com",
           "note": "事实核查：将 OpenAI Translator 描述为「界面优雅的多端划词翻译应用，拥有浏览器插件和全平台（Windows + macOS + Linux）桌面客户端」；与 README [6] 功能描述一致。HTTP 200 已核验可达。",
           "claims": [
-            "信源： 📌 时点值说明 本案双仓库星标为 2026-11-13 GitHub API 实测值 ：avante.nvim 18,191★（案例墙底稿时点约 17.8k★）、openai-translator 25,046★（底稿口径「数万 stars」）。",
+            "信源： 📌 时点值说明 本案双仓库星标为 2026-12-10 GitHub API 实测值 ：avante.nvim 18,218★（案例墙底稿时点约 17.8k★）、openai-translator 25,112★（底稿口径「数万 stars」）。",
             "开源许可 AGPL-3.0 Apache-2.0 爆火速度 发布约 3 周内 9.7k★（2023-03-28 记录） 发布约 12 天后登 HN 前台 社区热度峰值 开发者社区多篇推荐文（掘金/36氪/日媒） HN 前台 300 points / 87 comments（2024-08-26） 双仓库星标合计 43,237★（同一开发者名下两个过万星项目，2026-11-13…"
           ],
           "cited": true
@@ -21931,7 +21931,7 @@
           "note": "事实核查：起因段与 SourceForge 镜像、GeekRepos 等历史镜像文本一致；插件已随仓库更名为 NextAI Translator。",
           "claims": [
             "2023-03-15（案例墙锚点） 发布爆火周 仓库创建（3-04）后约十天内完成首版 Chrome 插件发布并快速冲榜；3-20 日本苹果资讯网即发布产品报道，3-28 中文开发者社区记录其「短时间内 star 冲到 9.7k」。",
-            "2026-11-12 → 11-13 双仓库保持活跃，个人仍在高频输出 双仓库最近一次推送均在 2026-11-12，项目仍处活跃维护状态；11-13 实测星标 18,191★ / 25,046★。"
+            "2026-11-12 → 11-13 双仓库保持活跃，个人仍在高频输出 双仓库最近一次推送均在 2026-12-08，项目仍处活跃维护状态；12-10 实测星标 18,218★ / 25,112★。"
           ],
           "cited": true
         },
@@ -22296,7 +22296,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/chatgpt-on-wechat/",
       "source_count": 18,
-      "sources_hash": "dad4affb378e8a31",
+      "sources_hash": "921a1b9f1e5a16f0",
       "sources": [
         {
           "ref": 1,
@@ -22309,7 +22309,7 @@
           "date_iso": null,
           "url": "https://api.github.com/repos/zhayujie/chatgpt-on-wechat",
           "domain": "api.github.com",
-          "note": "事实核查：实测 created_at=2022-08-07、stargazers_count=47,834、forks=10,420、subscribers=309、pushed_at=2026-11-07、MIT、Python；星标与官网标示（46k）及案例墙底稿（47.7k）三方互证 → verified。",
+          "note": "事实核查：实测 created_at=2022-08-07、stargazers_count=48,297、forks=10,462、subscribers=309、pushed_at=2026-11-07、MIT、Python；星标与官网标示（46k）及案例墙底稿（47.7k）三方互证 → verified。",
           "claims": [
             "项目 两块资产：① 开源框架 CowAgent（原名 chatgpt-on-wechat，2022-08-07 创建，Python / MIT），定位「开源超级 AI 助理 / Agent Harness 工程最佳实践」；② SaaS 平台 LinkAI（零代码搭建智能体、知识库、工作流，一键接入主流 IM）。",
             "信源： 创业者 查雨捷，网名 zhayujie（GitHub ID 与个人博客一致），LinkAI 创始人；36氪《智能涌现》2026-10 报道确认为「从大厂出来创业」的工程型创业者，团队位于深圳。"
@@ -22492,7 +22492,7 @@
           "note": "事实核查：基础版（免费体验）/标准版/专业版/企业版四档、「1积分 = 0.0016～0.0019元」、插件按执行次数收费、知识库 embedding 检索免费均命中原文；具体档位金额需登录控制台查看。",
           "claims": [
             "场 LinkAI 平台化 零代码 Agent / 订阅计费 官网：应用、工作流、知识库、数据库、插件、模型管理、渠道接入、对话管理、企业空间九大模块，「零代码快速开发各类对话式智能应用」；官方计费文档：基础版（免费）/ 标准版 / 专业版 / 企业版四档订阅，模型调用积分按量计费（1 积分 ≈ 0.0016–0.0019 元），插件按次收费 面向客群 企微运营者 / 开发者 /…",
-            "伍 数据表现 Metrics 指标 数值 时点 信源 GitHub 星标 47,834（API 实测）；案例墙底稿时点值 47.7k★；官网标示 46k★ 2026-11-13 GitHub Forks 10,420 2026-11-13 仓库创建 / 最近推送 2022-08"
+            "伍 数据表现 Metrics 指标 数值 时点 信源 GitHub 星标 48,297（API 实测）；案例墙底稿时点值 47.7k★；官网标示 46k★ 2026-12-10 GitHub Forks 10,420 2026-12-10 仓库创建 / 最近推送 2022-08"
           ],
           "cited": true
         },
@@ -22626,7 +22626,7 @@
       "track": "开发者工具",
       "report_url": "https://opc-story.top/report/umi-ocr/",
       "source_count": 16,
-      "sources_hash": "c3069c6a16c75766",
+      "sources_hash": "285577608c783920",
       "sources": [
         {
           "ref": 1,
@@ -22639,7 +22639,7 @@
           "date_iso": null,
           "url": "https://api.github.com/repos/hiroi-sora/Umi-OCR",
           "domain": "api.github.com",
-          "note": "事实核查：星标 48,626、fork 4,743、open issue 370、watch 229、Python、MIT 协议、创建于 2022-03-28、最后推送 2025-11-20、仓库描述（截图/批量/PDF/二维码/内置多国语言库）均为 API 原始返回；Commits API 显示 2025-05-31（新增 click screenshot）后仅剩两条 Weblate 翻译更新（2025-11-12、2025-11-20）。",
+          "note": "事实核查：星标 49,352、fork 4,743、open issue 370、watch 231、Python、MIT 协议、创建于 2022-03-28、最后推送 2025-11-20、仓库描述（截图/批量/PDF/二维码/内置多国语言库）均为 API 原始返回；Commits API 显示 2025-05-31（新增 click screenshot）后仅剩两条 Weblate 翻译更新（2025-11-12、2025-11-20）。",
           "claims": [
             "信源： 贰 来龙去脉 · 时间线 Timeline 2022-03-28 GitHub 仓库 hiroi-sora/Umi-OCR 创建，当日发布 v1.0.0 Repo API 实测 created_at 2022-03-28，CHANGE_LOG 记录 v1.0.0 发布于 2022.3.28、次日连发 v1.1.0/v1.1.1",
             "2022-03-29 同日开源引擎仓 PaddleOCR-json 创建：把百度 PaddleOCR 编译为独立命令行引擎 仓库自述「OCR 离线图片文字识别命令行程序，以 JSON 字符串输出结果……由 PaddleOCR C++ 编译」，实测 1,557★——Umi-OCR 的引擎底座从第一天起就是自研封装的百"
@@ -22696,7 +22696,7 @@
           "note": "事实核查：name 字段为空（真名未公开）、无 bio、location「TORISHIRO JIMA」（无法核验真实性，按匿名处理）、2019-10-10 注册、25 个公开仓库、1,267 关注者，均为 API 原始返回；身份匿名结论据此成立，不作任何身份推断。",
           "claims": [
             "信源： 分发与安装 官方下载渠道四路并行：蓝奏云（标注「国内推荐，免注册/无限速」）、GitHub Releases、SourceForge、Scoop（extras 桶提供 Rapid 引擎版与 Paddle 引擎版两个包） [2] ；另维护 Gitee 官方镜像（2024-01 创建，32★，主要作为国内访问通道） [",
-            "像 32★ / 13 fork（通道价值为主，非热度口径） 2026-11 查询 引擎生态仓 PaddleOCR-json 1,557★ · Umi-OCR_plugins 621★ · RapidOCR-json 362★ 2026-11 查询 作者影响力 GitHub 1,267 关注者 · 25 个公开仓库 2026-11-13 实测 📌 数据口径说明 ① 星标为时点值…"
+            "像 32★ / 13 fork（通道价值为主，非热度口径） 2026-11 查询 引擎生态仓 PaddleOCR-json 1,557★ · Umi-OCR_plugins 621★ · RapidOCR-json 362★ 2026-11 查询 作者影响力 GitHub 1,267 关注者 · 25 个公开仓库 2026-12-10 实测 📌 数据口径说明 ① 星标为时点值…"
           ],
           "cited": true
         },
@@ -22786,7 +22786,7 @@
           "note": "事实核查：生态仓实测——Umi-OCR_plugins 621★（插件库，支持切换不同 OCR 引擎）、RapidOCR-json 362★（基于 RapidOcrOnnx 的兼容引擎）、Umi-CUT 361★、Umi-OCR_runtime_linux 210★、GapTree_Sort_Algorithm 175★（自研版面分析/阅读顺序排序算法）、tesseractOCR/chineseocr 插件仓在列。单人生态矩阵证据。",
           "claims": [
             "信源： 转折三：v2 重构与「长期项目」承诺——以及承诺之后放缓的现实 2023 年作者用近 7 个月完成 v2 重构（备份仓自述「结束和新的开始」），发布 v2.0.0 后承诺「Umi-OCR 将是一个长期的项目，我会持续维护和更新」 [8] 。",
-            "译）2025-11-20 2026-11-13 Commits API 实测 Gitee 官方镜像 32★ / 13 fork（通道价值为主，非热度口径） 2026-11 查询 引擎生态仓 PaddleOCR-json 1,557★ · Umi-OCR_plugins 621★ · RapidOCR-json 362★ 2026-11 查询 作者影响力 GitHub 1,267…"
+            "译）2025-11-20 2026-12-10 Commits API 实测 Gitee 官方镜像 32★ / 13 fork（通道价值为主，非热度口径） 2026-11 查询 引擎生态仓 PaddleOCR-json 1,557★ · Umi-OCR_plugins 621★ · RapidOCR-json 362★ 2026-11 查询 作者影响力 GitHub 1,267…"
           ],
           "cited": true
         },
@@ -23208,8 +23208,8 @@
           "domain": null,
           "note": "事实核查：底稿记录「Bob Pro ¥58 买断持续销售；GitHub 9.7k stars；置信度中；锚点 2022-07-15 ✓」——¥58 与 9.7k 均已由本次实测 [2][8] 交叉确认；锚点偏差已在贰/捌章标注。陆章对标行（Easydict 15.2k★、ChatWise $29、沉浸式翻译 3000 万激活、openai-translator）为案例墙既有核验值。",
           "claims": [
-            "翻译多开；③原生 Swift 体积小（约 20.4MB）、内存占用低；④「不收集密钥」的隐私确定性——对把 API Key 交给第三方存疑的用户是关键卖点 伍 数据表现 Metrics 指标 数值 时点 信源 GitHub Stars 9,759（案例墙底稿 9.7k ✓ 一致） 2026-11-13 API 实测 GitHub Forks / Watchers 520 / 7…",
-            "S 划词翻译 / 截图 OCR 免费下载 + ¥58 内购终身买断 GitHub 9,759★（实测）；2019 底首发，2026-11 仍在发版 Easydict tisfeng macOS 词典翻译（Bob 的免费开源对标品） 免费开源（GPL-3.0） GitHub 15,297★（2026-11-13 实测）；2022-11 立项 openai-translator y…"
+            "翻译多开；③原生 Swift 体积小（约 20.4MB）、内存占用低；④「不收集密钥」的隐私确定性——对把 API Key 交给第三方存疑的用户是关键卖点 伍 数据表现 Metrics 指标 数值 时点 信源 GitHub Stars 9,770（案例墙底稿 9.7k ✓ 一致） 2026-12-10 API 实测 GitHub Forks / Watchers 520 / 7…",
+            "S 划词翻译 / 截图 OCR 免费下载 + ¥58 内购终身买断 GitHub 9,770★（实测）；2019 底首发，2026-11 仍在发版 Easydict tisfeng macOS 词典翻译（Bob 的免费开源对标品） 免费开源（GPL-3.0） GitHub 15,297★（2026-12-10 实测）；2022-11 立项 openai-translator y…"
           ],
           "cited": true
         }
