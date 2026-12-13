@@ -346,6 +346,98 @@ function main() {
     }
   }
 
+  // 7.11 首页 CASES 必须与 cases.json 及展示层覆盖表一致
+  //
+  // 背景：首页 CASES 数组已改为由 scripts/build-home-cases.js 从 cases.json 生成，
+  // 但生成产物是提交进仓库的静态文件——若有人直接手改 index.html 而不重跑生成脚本，
+  // 数据层校验查不出来（7.65 只查条数与 slug，不查字段值）。
+  // 这里逐字段比对，任何手工篡改或漏跑生成都会立即报错。
+  {
+    const HOME_FILE = path.join(ROOT, 'site/index.html');
+    const DISPLAY_FILE = path.join(ROOT, 'site/data/home-display.json');
+    const html = fs.readFileSync(HOME_FILE, 'utf8');
+    const arrM = html.match(/const CASES = \[\n([\s\S]*?)\n\];/);
+    if (arrM) {
+      const display = fs.existsSync(DISPLAY_FILE)
+        ? JSON.parse(fs.readFileSync(DISPLAY_FILE, 'utf8'))
+        : {};
+
+      /* 解析首页条目为对象 */
+      const parseEntry = function (line) {
+        const o = {};
+        const re = /(\w+):("(?:[^"\\]|\\.)*"|true|false|-?[\d.]+|null)/g;
+        let m;
+        while ((m = re.exec(line)) !== null) {
+          let v = m[2];
+          if (v.charAt(0) === '"') v = JSON.parse(v);
+          else if (v === 'true') v = true;
+          else if (v === 'false') v = false;
+          else if (v === 'null') v = null;
+          else v = Number(v);
+          o[m[1]] = v;
+        }
+        return o;
+      };
+
+      const entries = arrM[1].split('\n').filter(Boolean).map(parseEntry);
+      const bySlug = {};
+      entries.forEach(function (e) { bySlug[e.s] = e; });
+
+      cases.forEach(function (c) {
+        const e = bySlug[c.slug];
+        if (!e) return;   /* 缺失已由 7.65 报错 */
+        const disp = display[c.slug] || {};
+
+        /* 期望值：基础字段取 cases.json，展示层字段取覆盖表 */
+        const expect = {
+          r: c.id,
+          t: disp.time_label || (c.time_anchor + (disp.time_suffix || ' ▲')),
+          n: c.name,
+          href: 'report/' + c.slug + '/',
+          c: disp.primary_source || 0,
+          cc: c.verification,
+          f: disp.founder || c.founder,
+          g: c.track,
+          d: disp.summary || c.summary,
+          res: c.evidence,
+          s: c.slug
+        };
+        if (c.revenue_cny_annualized != null && !disp.omit_revenue) {
+          expect.rv = c.revenue_cny_annualized;
+          const rn = disp.omit_revenue_note ? null : c.revenue_note;
+          if (rn) expect.rn = rn;
+        }
+        if (c.users != null && !disp.omit_users) {
+          expect.u = c.users;
+          const un = disp.omit_users_note ? null : c.users_note;
+          if (un) expect.un = un;
+        }
+
+        Object.keys(expect).forEach(function (k) {
+          if (e[k] !== expect[k]) {
+            err(c.slug, 'home-js', '首页 CASES 字段 ' + k + ' 与源数据不一致（期望 ' +
+              JSON.stringify(expect[k]) + '，实际 ' + JSON.stringify(e[k]) +
+              '）——请运行 node scripts/build-home-cases.js');
+          }
+        });
+        /* 不应出现源数据里没有的字段 */
+        ['rv', 'rn', 'u', 'un'].forEach(function (k) {
+          if (expect[k] === undefined && e[k] !== undefined) {
+            err(c.slug, 'home-js', '首页 CASES 多出字段 ' + k + '（源数据无此值）' +
+              '——请运行 node scripts/build-home-cases.js');
+          }
+        });
+      });
+
+      /* 覆盖表不得引用未知 slug */
+      Object.keys(display).forEach(function (s) {
+        if (!bySlug[s]) {
+          err(s, 'home-js', 'site/data/home-display.json 中的 slug 在首页 CASES 中不存在');
+        }
+      });
+    }
+  }
+
   // 7.7 sitemap 与实际页面一一对应，且末尾斜杠规则统一
   {
     const xml = fs.readFileSync(SITEMAP_FILE, 'utf8');

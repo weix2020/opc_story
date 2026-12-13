@@ -1,0 +1,268 @@
+{
+  "guixu": {
+    "primary_source": 1
+  },
+  "sakura-journey": {
+    "primary_source": 2
+  },
+  "sword-sect": {
+    "time_suffix": " ▲月",
+    "primary_source": 3
+  },
+  "yijing-cards": {
+    "time_suffix": " ▲月",
+    "primary_source": 4
+  },
+  "redink": {
+    "time_suffix": "（年）▲",
+    "primary_source": 5
+  },
+  "sitesfy": {
+    "time_suffix": "（年）▲",
+    "primary_source": 6
+  },
+  "mumu-ainovel": {
+    "time_suffix": "（年）▲",
+    "primary_source": 7
+  },
+  "zuowenshuo": {
+    "primary_source": 8
+  },
+  "wushi-ai": {
+    "time_suffix": " ✓",
+    "primary_source": 9
+  },
+  "xingzhi-tech": {
+    "primary_source": 10
+  },
+  "daisen-cloud": {
+    "primary_source": 11
+  },
+  "zombie-cleaner": {
+    "primary_source": 12
+  },
+  "kre-ai": {
+    "primary_source": 13
+  },
+  "smart-money": {
+    "time_suffix": " ✓",
+    "primary_source": 14
+  },
+  "shengxu-ai": {
+    "time_suffix": " ✓"
+  },
+  "hupocad": {
+    "time_suffix": " ✓",
+    "primary_source": 15
+  },
+  "tianzhiling": {
+    "time_suffix": " ✓",
+    "primary_source": 16
+  },
+  "ye-chunjun": {
+    "time_suffix": " ▲月",
+    "primary_source": 17
+  },
+  "late-ming-reborn": {
+    "time_suffix": " ✓"
+  },
+  "nuxtpro": {
+    "primary_source": 18
+  },
+  "raphael-ai": {
+    "time_suffix": "（年）▲",
+    "primary_source": 19
+  },
+  "lsaiah-music": {
+    "time_suffix": "（年）▲",
+    "primary_source": 21
+  },
+  "paywallpro": {
+    "time_suffix": "（年）▲",
+    "primary_source": 22
+  },
+  "chenyuming": {
+    "time_suffix": "（年）▲",
+    "primary_source": 23
+  },
+  "xingjing-engine": {
+    "time_suffix": "（年）▲"
+  },
+  "aiclient-2-api": {
+    "time_suffix": " ✓",
+    "primary_source": 20
+  },
+  "chat-memo": {
+    "time_suffix": " ✓"
+  },
+  "qiuzhi-jingling": {
+    "primary_source": 24
+  },
+  "weizhishu": {
+    "primary_source": 25
+  },
+  "caiyanguess": {
+    "time_suffix": " ▲推算",
+    "primary_source": 26
+  },
+  "zhang-sir": {
+    "primary_source": 27
+  },
+  "simen-ai": {
+    "time_suffix": " ✓"
+  },
+  "claude-code-router": {
+    "time_suffix": " ✓"
+  },
+  "wangteng-export": {
+    "time_suffix": " ▲约"
+  },
+  "idoubi": {
+    "time_suffix": " ✓",
+    "primary_source": 28
+  },
+  "chatwise": {
+    "time_suffix": " ✓",
+    "primary_source": 29
+  },
+  "knock-ai": {
+    "time_suffix": " ✓"
+  },
+  "hivision-idphotos": {
+    "time_suffix": " ✓",
+    "primary_source": 30
+  },
+  "pdf2zh": {
+    "time_suffix": " ✓",
+    "primary_source": 31
+  },
+  "new-api": {
+    "time_suffix": " ✓"
+  },
+  "moneyprinter-turbo": {
+    "time_suffix": "（年）▲",
+    "primary_source": 33
+  },
+  "videolingo": {
+    "time_suffix": "（年）▲",
+    "primary_source": 34
+  },
+  "cherry-studio": {
+    "time_suffix": "（年）▲",
+    "primary_source": 36
+  },
+  "gpt-sovits": {
+    "time_suffix": " ✓",
+    "primary_source": 37
+  },
+  "honghong": {
+    "time_suffix": " ✓",
+    "primary_source": 38
+  },
+  "obsidian-copilot": {
+    "time_suffix": "（年）▲"
+  },
+  "immersive-translate": {
+    "time_suffix": "（年）▲",
+    "primary_source": 40
+  },
+  "chatnio": {
+    "time_suffix": "（年）▲",
+    "primary_source": 39
+  },
+  "easydict": {
+    "time_suffix": "（年）▲",
+    "primary_source": 42
+  },
+  "chatgptbox": {
+    "time_suffix": "（年）▲",
+    "primary_source": 41
+  },
+  "one-api": {
+    "time_suffix": " ✓",
+    "primary_source": 43
+  },
+  "nextchat": {
+    "time_suffix": " ✓",
+    "primary_source": 44
+  },
+  "gpt-academic": {
+    "time_suffix": " ✓",
+    "primary_source": 45
+  },
+  "bibigpt": {
+    "primary_source": 47
+  },
+  "chatgpt-on-wechat": {
+    "primary_source": 48
+  },
+  "umi-ocr": {
+    "time_suffix": " ▲约",
+    "primary_source": 49
+  },
+  "heyi-manju": {
+    "founder": "张金慧",
+    "summary": "AI 漫剧流水线：自研智能体「和艺」承担逐帧绘制与光影渲染。"
+  },
+  "suanli-yunchao": {
+    "time_label": "2026-02 ▲"
+  },
+  "mars-wave": {
+    "time_label": "2026-01 ▲",
+    "summary": "前 MiniMax 海螺 AI 产品负责人创业：ListenHub 音频工具起家，扩展为 ColaOS Agent 平台。"
+  },
+  "gaoming": {
+    "founder": "高明（化名，年近五十，大厂 16 年）",
+    "summary": "大厂 16 年老兵转型：社区拆单做 AI 数字人视频，营收 60 万+。"
+  },
+  "yao-zhenguo": {
+    "summary": "十年财务人转型，AI 把做账 5 小时压到 15 分钟。"
+  },
+  "aiwok-wedding": {
+    "founder": "埃及（化名，本名范佳琪，96 年生，婚庆设计师）",
+    "summary": "96 年婚庆设计师用 AI 工作流压方案交付，培训年营收 200 多万。"
+  },
+  "wosheng-vocu": {
+    "founder": "谢伟铎（24 岁，2002 年生）",
+    "summary": "00 后谢伟铎三四人团队自研 TTS，盲测登顶全球第一。"
+  },
+  "lu-guozong": {
+    "founder": "卢国宗（28 岁，广西人，传统影视广告出身）",
+    "summary": "砍掉几十人团队只留一台电脑，一人 AI 剧组做广告片获纽约电影节大奖。"
+  },
+  "jiyucheng-apps": {
+    "founder": "季煜橙（2018 年起自学开发的独立开发者）",
+    "summary": "独立开发者 AI 矩阵：8 年 50+ 款 App，月入近十万。"
+  },
+  "trend-radar": {
+    "founder": "sansan0（中文署名「sansan」，真名未公开）",
+    "summary": "AI 热点雷达：聚合全网热榜+RSS+联网搜索，AI 简报直推微信。"
+  },
+  "prompt-optimizer": {
+    "founder": "linshenkx（化名「且炼时光」，Java 大数据出身）",
+    "summary": "一人全栈提示词优化工具，优化+对比测试五形态多端复用。"
+  },
+  "xiaozhi-esp32": {
+    "founder": "虾哥（GitHub ID 78；媒体报道为十方融海董事长黄冠）",
+    "summary": "ESP32 开源语音固件接大模型，两个月 10 万台设备接入。"
+  },
+  "weclone": {
+    "founder": "xming521（GitHub ID，真名未公开）",
+    "summary": "聊天记录+声音克隆训练「像你本人」的数字分身，全链路开源。"
+  },
+  "qitian-airen": {
+    "omit_users": true
+  },
+  "xiaomao-light": {
+    "summary": "拍照补光 App：可调色温背光板，用 Cursor 一小时完成 MVP。。"
+  },
+  "aixuanxiaoniao": {
+    "summary": "AI 留学选校：99 元/次输出保底/匹配/冲刺三梯度院校推荐。。"
+  },
+  "avante-nvim": {
+    "summary": "划词翻译插件 + Neovim 里的 Cursor 式 AI 编程插件。。"
+  },
+  "bob-translate": {
+    "summary": "macOS 划词翻译/截图 OCR，接入 OpenAI/DeepSeek/豆包等。。"
+  }
+}
